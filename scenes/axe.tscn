@@ -1,0 +1,30 @@
+[gd_scene load_steps=5 format=3 uid="uid://ci8q37eskot3f"]
+
+[ext_resource type="Script" path="res://scripts/axe.gd" id="1_48i0r"]
+[ext_resource type="ArrayMesh" uid="uid://c24ngiak4odud" path="res://models/main_menu_Cube_002.res" id="1_hewf2"]
+[ext_resource type="Script" path="res://system/interaction/interactable.gd" id="3_s2uxq"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_86rvv"]
+size = Vector3(3.41664, 0.169796, 1.08837)
+
+[node name="Axe" type="Node3D"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.0099566, 0, -0.000897169)
+script = ExtResource("1_48i0r")
+
+[node name="MainMenuCube002" type="MeshInstance3D" parent="."]
+transform = Transform3D(0.07, 0, 0, 0, 0.08, 0, 0, 0, 0.08, 0, 0, 0)
+mesh = ExtResource("1_hewf2")
+
+[node name="Area3D" type="Area3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.0498809, 0)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("3_s2uxq")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Area3D"]
+transform = Transform3D(0.951105, 0, 0.308868, 0, 1, 0, -0.308868, 0, 0.951105, -1.33593, -0.0548149, -0.136118)
+shape = SubResource("BoxShape3D_86rvv")
+
+[connection signal="focused" from="Area3D" to="." method="_on_area_3d_focused"]
+[connection signal="interacted" from="Area3D" to="." method="_on_area_3d_interacted"]
+[connection signal="unfocused" from="Area3D" to="." method="_on_area_3d_unfocused"]

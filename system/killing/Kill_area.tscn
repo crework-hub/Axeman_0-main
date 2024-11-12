@@ -1,0 +1,14 @@
+[gd_scene load_steps=3 format=3 uid="uid://baknj37tahf4g"]
+
+[ext_resource type="Script" path="res://system/killing/kill_area.gd" id="1_sdfcs"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_fxkip"]
+size = Vector3(0.707031, 1.26453, 0.358826)
+
+[node name="Kill_Area" type="Area3D"]
+collision_layer = 4
+collision_mask = 0
+script = ExtResource("1_sdfcs")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="."]
+shape = SubResource("BoxShape3D_fxkip")

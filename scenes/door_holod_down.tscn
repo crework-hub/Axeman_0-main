@@ -1,0 +1,114 @@
+[gd_scene load_steps=13 format=3 uid="uid://e8eu6d4gd7k6"]
+
+[ext_resource type="Script" path="res://scripts/door_holod_down.gd" id="1_107mj"]
+[ext_resource type="ArrayMesh" uid="uid://dpyu7r8yn4o55" path="res://models/room1_Cube_039.res" id="2_nylmm"]
+[ext_resource type="Script" path="res://system/interaction/interactable.gd" id="3_0r018"]
+[ext_resource type="Shader" path="res://shaders/outline.gdshader" id="4_v3adm"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_qi6xw"]
+size = Vector3(1.99603, 1.27563, 2.42041)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_55j6n"]
+size = Vector3(4.19826, 4.2749, 0.761505)
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_r2cut"]
+render_priority = 0
+shader = ExtResource("4_v3adm")
+shader_parameter/outline_color = null
+shader_parameter/outline_width = 1.0
+
+[sub_resource type="Animation" id="Animation_t57tk"]
+length = 0.001
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Cube_032:mesh:surface_0/material:next_pass")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [SubResource("ShaderMaterial_r2cut")]
+}
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_fhkcg"]
+render_priority = 0
+shader = ExtResource("4_v3adm")
+shader_parameter/outline_color = Color(1, 1, 1, 1)
+shader_parameter/outline_width = 2.0
+
+[sub_resource type="Animation" id="Animation_rcqqp"]
+resource_name = "focus"
+length = 0.1
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Cube_032:mesh:surface_0/material:next_pass")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [SubResource("ShaderMaterial_fhkcg")]
+}
+
+[sub_resource type="Animation" id="Animation_lnnx5"]
+resource_name = "unfocus"
+length = 0.1
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Cube_032:mesh:surface_0/material:next_pass")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [null]
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_yqpo2"]
+_data = {
+"RESET": SubResource("Animation_t57tk"),
+"focus": SubResource("Animation_rcqqp"),
+"unfocus": SubResource("Animation_lnnx5")
+}
+
+[node name="door_holod_down" type="Node3D"]
+script = ExtResource("1_107mj")
+
+[node name="Cube_032" type="MeshInstance3D" parent="."]
+transform = Transform3D(2.10499, 0, -0.000970606, 0, 3.355, 0, 0.00742118, 0, 0.275303, 0, 0, 0)
+mesh = ExtResource("2_nylmm")
+skeleton = NodePath("")
+
+[node name="StaticBody3D" type="StaticBody3D" parent="Cube_032"]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Cube_032/StaticBody3D"]
+transform = Transform3D(1, 0, 0, 0, 0.999979, 0, -7.45058e-09, 0, 0.999974, 0.917066, -0.32693, -0.0247208)
+shape = SubResource("BoxShape3D_qi6xw")
+
+[node name="Area3D" type="Area3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.93577, 0, 0)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("3_0r018")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Area3D"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.0105972, -1.09155, -0.0852814)
+shape = SubResource("BoxShape3D_55j6n")
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="."]
+libraries = {
+"": SubResource("AnimationLibrary_yqpo2")
+}
+
+[node name="sound" type="AudioStreamPlayer3D" parent="."]
+max_distance = 10.0
+
+[connection signal="focused" from="Area3D" to="." method="_on_area_3d_focused"]
+[connection signal="interacted" from="Area3D" to="." method="_on_area_3d_interacted"]
+[connection signal="unfocused" from="Area3D" to="." method="_on_area_3d_unfocused"]

@@ -1,0 +1,20 @@
+[gd_scene load_steps=4 format=3 uid="uid://dr66yb862p4jr"]
+
+[ext_resource type="Script" path="res://scripts/meat.gd" id="1_4xktb"]
+[ext_resource type="ArrayMesh" uid="uid://mei7qdb77esm" path="res://models/yummy/pozvonochnik_Cube.res" id="1_llyls"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_0ugi7"]
+size = Vector3(2.60783, 17.1665, 2.53613)
+
+[node name="spine" type="RigidBody3D"]
+collision_layer = 2
+freeze = true
+script = ExtResource("1_4xktb")
+
+[node name="PozvonochnikCube" type="MeshInstance3D" parent="."]
+transform = Transform3D(0.1, 0, 0, 0, 0.1, 0, 0, 0, 0.1, 0, 0, 0)
+mesh = ExtResource("1_llyls")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="."]
+transform = Transform3D(0.07, 0, 0, 0, -3.0598e-09, -0.07, 0, 0.07, -3.0598e-09, -0.0120778, -0.00377579, -0.00259324)
+shape = SubResource("BoxShape3D_0ugi7")

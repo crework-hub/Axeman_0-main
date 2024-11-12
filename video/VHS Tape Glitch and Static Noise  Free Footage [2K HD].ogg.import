@@ -1,0 +1,19 @@
+[remap]
+
+importer="oggvorbisstr"
+type="AudioStreamOggVorbis"
+uid="uid://bmugipibjsir5"
+path="res://.godot/imported/VHS Tape Glitch and Static Noise  Free Footage [2K HD].ogg-21fd69adf360459d9faf7123a738d2c7.oggvorbisstr"
+
+[deps]
+
+source_file="res://video/VHS Tape Glitch and Static Noise  Free Footage [2K HD].ogg"
+dest_files=["res://.godot/imported/VHS Tape Glitch and Static Noise  Free Footage [2K HD].ogg-21fd69adf360459d9faf7123a738d2c7.oggvorbisstr"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

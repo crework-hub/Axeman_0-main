@@ -1,0 +1,13 @@
+[gd_scene load_steps=3 format=3 uid="uid://g4ebtvbm6j1y"]
+
+[ext_resource type="Script" path="res://system/Killing/kill.gd" id="1_2il28"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_mb612"]
+
+[node name="Kill" type="Area3D"]
+collision_layer = 4
+collision_mask = 4
+script = ExtResource("1_2il28")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="."]
+shape = SubResource("BoxShape3D_mb612")

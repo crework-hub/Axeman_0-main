@@ -1,0 +1,34 @@
+[gd_scene load_steps=5 format=3 uid="uid://bqx4suj2ddb3w"]
+
+[ext_resource type="PackedScene" uid="uid://cjnatgp1su48k" path="res://models/main_menu.gltf" id="1_kmng2"]
+
+[sub_resource type="ProceduralSkyMaterial" id="ProceduralSkyMaterial_iju2o"]
+sky_top_color = Color(0, 0, 0, 1)
+sky_horizon_color = Color(0.5, 0.5, 0.5, 1)
+ground_bottom_color = Color(0, 0, 0, 1)
+ground_horizon_color = Color(0.5, 0.5, 0.5, 1)
+
+[sub_resource type="Sky" id="Sky_5mnu6"]
+sky_material = SubResource("ProceduralSkyMaterial_iju2o")
+
+[sub_resource type="Environment" id="Environment_k3j55"]
+background_mode = 1
+sky = SubResource("Sky_5mnu6")
+tonemap_mode = 2
+glow_enabled = true
+
+[node name="Node3D" type="Node3D"]
+
+[node name="WorldEnvironment" type="WorldEnvironment" parent="."]
+environment = SubResource("Environment_k3j55")
+
+[node name="main_menu" parent="." instance=ExtResource("1_kmng2")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.400198, 0, -0.216439)
+
+[node name="SpotLight3D" type="SpotLight3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, -4.37114e-08, 1, 0, -1, -4.37114e-08, -1.46689, 1.52583, -0.165989)
+light_energy = 0.192
+light_specular = 0.0
+light_bake_mode = 1
+shadow_enabled = true
+spot_angle = 25.0

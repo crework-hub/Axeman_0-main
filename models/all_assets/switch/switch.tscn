@@ -1,0 +1,164 @@
+[gd_scene load_steps=15 format=3 uid="uid://bdc6oxj2mebbc"]
+
+[ext_resource type="PackedScene" uid="uid://d0i460rcln0r0" path="res://models/all_assets/switch/switch.gltf" id="1_fljtj"]
+[ext_resource type="Script" path="res://scripts/switch.gd" id="2_2bjuc"]
+[ext_resource type="Texture2D" uid="uid://cs5s52opfpkg0" path="res://models/all_assets/switch/textures/switch2_png.png" id="3_ncsts"]
+[ext_resource type="Script" path="res://system/interaction/interactable.gd" id="3_su0g5"]
+[ext_resource type="AudioStream" uid="uid://cmga0ttur0r2g" path="res://sounds/zvuk-vklyucheniya.ogg" id="4_j3e3q"]
+[ext_resource type="Shader" path="res://shaders/outline.gdshader" id="6_tdm5u"]
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_go074"]
+render_priority = 0
+shader = ExtResource("6_tdm5u")
+shader_parameter/outline_color = Color(1, 1, 1, 1)
+shader_parameter/outline_width = 2.0
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_souon"]
+albedo_texture = ExtResource("3_ncsts")
+emission_enabled = true
+emission = Color(1, 1, 1, 1)
+emission_energy_multiplier = 0.01
+emission_texture = ExtResource("3_ncsts")
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_eqbo4"]
+albedo_texture = ExtResource("3_ncsts")
+emission_enabled = true
+emission = Color(1, 1, 1, 1)
+emission_energy_multiplier = 0.01
+emission_texture = ExtResource("3_ncsts")
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_86rvv"]
+size = Vector3(0.333252, 1.99994, 2.00586)
+
+[sub_resource type="Animation" id="Animation_n4yi1"]
+length = 0.001
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("switch:material_overlay")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [SubResource("ShaderMaterial_go074")]
+}
+
+[sub_resource type="Animation" id="Animation_g4lip"]
+resource_name = "focus"
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("switch:material_overlay")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [SubResource("ShaderMaterial_go074")]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("switch:material_overlay:shader")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [ExtResource("6_tdm5u")]
+}
+tracks/2/type = "value"
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/path = NodePath("switch:material_overlay:shader_parameter/outline_color")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Color(1, 1, 1, 1)]
+}
+tracks/3/type = "value"
+tracks/3/imported = false
+tracks/3/enabled = true
+tracks/3/path = NodePath("switch:material_overlay:shader_parameter/outline_width")
+tracks/3/interp = 1
+tracks/3/loop_wrap = true
+tracks/3/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [2.0]
+}
+
+[sub_resource type="Animation" id="Animation_23psg"]
+resource_name = "unfocus"
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("switch:material_overlay:shader")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [null]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("switch:material_overlay")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [SubResource("ShaderMaterial_go074")]
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_1w1of"]
+_data = {
+"RESET": SubResource("Animation_n4yi1"),
+"focus": SubResource("Animation_g4lip"),
+"unfocus": SubResource("Animation_23psg")
+}
+
+[node name="switch" instance=ExtResource("1_fljtj")]
+script = ExtResource("2_2bjuc")
+
+[node name="switch" parent="." index="0"]
+material_overlay = SubResource("ShaderMaterial_go074")
+surface_material_override/0 = SubResource("StandardMaterial3D_souon")
+
+[node name="button" parent="." index="1"]
+transform = Transform3D(0.997829, -0.0658618, 0, 0.0658618, 0.997829, 0, 0, 0, 1, 0, 0, 0)
+surface_material_override/0 = SubResource("StandardMaterial3D_eqbo4")
+
+[node name="Area3D" type="Area3D" parent="." index="3"]
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("3_su0g5")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Area3D" index="0"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.11731, 0.0370178, -0.0341797)
+shape = SubResource("BoxShape3D_86rvv")
+
+[node name="AudioStreamPlayer3D" type="AudioStreamPlayer3D" parent="." index="4"]
+stream = ExtResource("4_j3e3q")
+max_distance = 10.0
+
+[node name="focus_unfocus" type="AnimationPlayer" parent="." index="5"]
+libraries = {
+"": SubResource("AnimationLibrary_1w1of")
+}
+
+[connection signal="focused" from="Area3D" to="." method="_on_area_3d_focused"]
+[connection signal="interacted" from="Area3D" to="." method="_on_area_3d_interacted"]
+[connection signal="unfocused" from="Area3D" to="." method="_on_area_3d_unfocused"]

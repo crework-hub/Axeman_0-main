@@ -1,0 +1,22 @@
+[gd_scene load_steps=6 format=3 uid="uid://cxa6cbce150ot"]
+
+[ext_resource type="Shader" path="res://shaders/blood.gdshader" id="1_d4hv4"]
+[ext_resource type="Texture2D" uid="uid://bfqqxtbhdqk4g" path="res://models/yummy/textures/blood_splash_custom.png" id="2_jkb8v"]
+[ext_resource type="Script" path="res://scripts/blood_pool.gd" id="3_7ejw8"]
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_ureqs"]
+render_priority = 0
+shader = ExtResource("1_d4hv4")
+shader_parameter/blood_color = Color(0.666667, 0, 0, 1)
+shader_parameter/blood_merge_factor = 0.2
+shader_parameter/blood_density_on_heightmap = true
+shader_parameter/blood_texture = ExtResource("2_jkb8v")
+shader_parameter/positions = null
+shader_parameter/scales = null
+
+[sub_resource type="PlaneMesh" id="PlaneMesh_qw5lv"]
+material = SubResource("ShaderMaterial_ureqs")
+
+[node name="blood_pool" type="MeshInstance3D"]
+mesh = SubResource("PlaneMesh_qw5lv")
+script = ExtResource("3_7ejw8")

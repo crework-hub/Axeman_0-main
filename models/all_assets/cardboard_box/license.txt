@@ -1,0 +1,11 @@
+Model Information:
+* title:	Cardboard box PSX
+* source:	https://sketchfab.com/3d-models/cardboard-box-psx-66c449c482c64fb2a69712b3b82e0e7d
+* author:	dozdt (https://sketchfab.com/youngexyt)
+
+Model License:
+* license type:	CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
+* requirements:	Author must be credited. Commercial use is allowed.
+
+If you use this 3D model in your project be sure to copy paste this credit wherever you share it:
+This work is based on "Cardboard box PSX" (https://sketchfab.com/3d-models/cardboard-box-psx-66c449c482c64fb2a69712b3b82e0e7d) by dozdt (https://sketchfab.com/youngexyt) licensed under CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)

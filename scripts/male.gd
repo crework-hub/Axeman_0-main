@@ -1,0 +1,28 @@
+extends Node3D
+
+
+# Called when the node enters the scene tree for the first time.
+func _ready():
+	pass # Replace with function body.
+
+
+# Called every frame. 'delta' is the elapsed time since the previous frame.
+func _process(delta):
+	if is_in_group("kill1") and Global.player_kill == true :
+		$Sketchfab_model.hide()
+		await get_tree().create_timer(3.0, false).timeout
+		position.z = 25 
+
+
+func _on_area_3d_unfocused(interactor):
+	Global.crosshair_interact_people = false
+	Global.crosshair_interact = false
+
+
+func _on_area_3d_focused(interactor):
+	Global.crosshair_interact_people = true
+	Global.crosshair_interact = true
+
+
+func _on_kill_area_killing_axe(kill):
+	add_to_group("kill1")

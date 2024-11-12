@@ -1,0 +1,20 @@
+[gd_scene load_steps=4 format=3 uid="uid://jnvcecd53cbb"]
+
+[ext_resource type="ArrayMesh" uid="uid://bl827wkje4p2p" path="res://models/yummy/serdce_Cube.res" id="1_jkr88"]
+[ext_resource type="Script" path="res://scripts/serdce.gd" id="1_sjm75"]
+
+[sub_resource type="CapsuleShape3D" id="CapsuleShape3D_37jll"]
+radius = 0.247651
+height = 0.779576
+
+[node name="serdce" type="RigidBody3D"]
+collision_layer = 2
+script = ExtResource("1_sjm75")
+
+[node name="SerdceCube" type="MeshInstance3D" parent="."]
+transform = Transform3D(0.4, 0, 0, 0, 0.4, 0, 0, 0, 0.4, 0, 0, 0)
+mesh = ExtResource("1_jkr88")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.0776985, 0)
+shape = SubResource("CapsuleShape3D_37jll")

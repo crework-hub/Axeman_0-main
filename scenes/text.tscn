@@ -1,0 +1,139 @@
+[gd_scene load_steps=2 format=3 uid="uid://c37ttfhl0u5ja"]
+
+[ext_resource type="FontFile" uid="uid://n4bepq8nj5ku" path="res://shaders/ARCADECLASSIC.TTF" id="1_t7c3m"]
+
+[node name="text" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="text" type="CanvasLayer" parent="."]
+
+[node name="kill them" type="RichTextLabel" parent="text"]
+visible = false
+light_mask = 521
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -210.0
+offset_top = -50.0
+offset_right = 210.0
+offset_bottom = 50.0
+grow_horizontal = 2
+grow_vertical = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+theme_override_fonts/bold_font = ExtResource("1_t7c3m")
+theme_override_font_sizes/bold_font_size = 90
+bbcode_enabled = true
+text = "[b][shake level=1 rate20][fill][color=darkred][outline_size=5]KILL THEM"
+
+[node name="eat them" type="RichTextLabel" parent="text"]
+visible = false
+light_mask = 521
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -182.5
+offset_top = -50.0
+offset_right = 182.5
+offset_bottom = 50.0
+grow_horizontal = 2
+grow_vertical = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+theme_override_fonts/bold_font = ExtResource("1_t7c3m")
+theme_override_font_sizes/bold_font_size = 90
+bbcode_enabled = true
+text = "[b][shake level=3 rate20][fill][color=darkred][outline_size=5]EAT THEM"
+
+[node name="more kills" type="RichTextLabel" parent="text"]
+visible = false
+light_mask = 521
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -242.5
+offset_top = -50.0
+offset_right = 242.5
+offset_bottom = 50.0
+grow_horizontal = 2
+grow_vertical = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+theme_override_fonts/bold_font = ExtResource("1_t7c3m")
+theme_override_font_sizes/bold_font_size = 90
+bbcode_enabled = true
+text = "[b][shake level=5 rate20][fill][color=darkred][outline_size=5]MORE KILLS"
+
+[node name="more victims" type="RichTextLabel" parent="text"]
+visible = false
+light_mask = 521
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -287.0
+offset_top = -50.0
+offset_right = 287.0
+offset_bottom = 50.0
+grow_horizontal = 2
+grow_vertical = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+theme_override_fonts/bold_font = ExtResource("1_t7c3m")
+theme_override_font_sizes/bold_font_size = 90
+bbcode_enabled = true
+text = "[b][shake level=7 rate20][fill][color=darkred][outline_size=5]MORE VICTIMS"
+
+[node name="more" type="RichTextLabel" parent="text"]
+visible = false
+light_mask = 521
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -101.0
+offset_top = -50.0
+offset_right = 101.0
+offset_bottom = 50.0
+grow_horizontal = 2
+grow_vertical = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+theme_override_fonts/bold_font = ExtResource("1_t7c3m")
+theme_override_font_sizes/bold_font_size = 90
+bbcode_enabled = true
+text = "[b][shake level=9 rate20][fill][color=darkred][outline_size=5]MORE"
+
+[node name="kill yourself" type="RichTextLabel" parent="text"]
+visible = false
+light_mask = 521
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -309.5
+offset_top = -50.0
+offset_right = 309.5
+offset_bottom = 50.0
+grow_horizontal = 2
+grow_vertical = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+theme_override_fonts/bold_font = ExtResource("1_t7c3m")
+theme_override_font_sizes/bold_font_size = 90
+bbcode_enabled = true
+text = "[b][shake level=30 rate=20][color=darkred][outline_size=5]KILL YOURSELF"
