@@ -26,11 +26,14 @@ var cassete_level2 = 0
 var camera_move2 = false
 var location_end = 0
 var kills = 0
+var escapes = 0
 var peple_kill = false
+var anyact_victims = 0
 
 func people_kill():
 	peple_kill = true
 	Global.kills += 1
+	Global.anyact_victims += 1
 
 func _ready():
 	pass

@@ -110,4 +110,6 @@ func _on_entity_focused(visibillity):
 	state = "idle"
 	$female_01/Armature/Skeleton3D/Character_Female/exited.play("exited")
 	$scream.stop()
+	Global.escapes += 1
+	Global.anyact_victims += 1
 	

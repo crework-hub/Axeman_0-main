@@ -6,7 +6,6 @@ func _ready():
 	$player/head/eyes/Camera3D/crosshair/Task.show()
 	$player/head/eyes/Camera3D/crosshair/kills.show()
 	Global.kills = 0
-	$male_01/AnimationPlayer.play("idle")
 	Input.set_mouse_mode(Input.MOUSE_MODE_CAPTURED)
 	Global.player_blocking = true
 	Global.player_kill = false

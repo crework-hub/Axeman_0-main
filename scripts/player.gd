@@ -69,6 +69,16 @@ func Animation_end():
 	Global.player_blocking = false
  
 func _process(delta):
+	if Global.kills == 1:
+		$madness.volume_db = -35
+	if Global.kills == 2:
+		$madness.volume_db = -25
+	if Global.kills == 3:
+		$madness.volume_db = -20
+	if Global.kills == 4:
+		$madness.volume_db = -10
+	if Global.kills == 5:
+		$madness.volume_db = 0
 	if Global.after_killing == true:
 		$head/eyes/Camera3D/crosshair/CanvasLayer2/ColorRect/kill.play("kill")
 		await get_tree().create_timer(1.0, false).timeout

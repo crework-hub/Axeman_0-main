@@ -3701,9 +3701,9 @@ scale = Vector2(1.1875, 1.1875)
 texture = ExtResource("4_4oyfo")
 
 [node name="Tasktext" type="RichTextLabel" parent="head/eyes/Camera3D/crosshair/Task"]
-offset_left = 791.0
+offset_left = 922.0
 offset_top = 6.0
-offset_right = 856.0
+offset_right = 987.0
 offset_bottom = 38.0
 theme_override_fonts/bold_font = ExtResource("7_1eb0a")
 theme_override_font_sizes/bold_font_size = 22
@@ -3711,9 +3711,9 @@ bbcode_enabled = true
 text = "[b][fill][color=darkred][outline_size=5]TASK:"
 
 [node name="Tasktext2" type="RichTextLabel" parent="head/eyes/Camera3D/crosshair/Task"]
-offset_left = 696.0
+offset_left = 900.0
 offset_top = 42.0
-offset_right = 858.0
+offset_right = 1062.0
 offset_bottom = 74.0
 theme_override_fonts/bold_font = ExtResource("7_1eb0a")
 theme_override_font_sizes/bold_font_size = 22
@@ -3879,7 +3879,8 @@ offset = Vector2(10, 0)
 transform = Transform2D(1, 0, 0, 1, 10, 0)
 
 [node name="Kills" type="RichTextLabel" parent="head/eyes/Camera3D/crosshair/kills"]
-offset_right = 152.0
+offset_left = -100.0
+offset_right = 52.0
 offset_bottom = 45.0
 theme_override_fonts/bold_font = ExtResource("7_1eb0a")
 theme_override_font_sizes/bold_font_size = 22
@@ -4311,7 +4312,7 @@ libraries = {
 [node name="axe2" type="Node3D" parent="head/eyes/Hands/arms"]
 
 [node name="axe" type="MeshInstance3D" parent="head/eyes/Hands/arms/axe2"]
-transform = Transform3D(0.00208122, -0.00188306, -0.0206509, -0.00169362, 0.0264115, -0.00164623, 0.020634, 0.00235776, 0.00194781, -0.0678699, 0.397652, -0.0226517)
+transform = Transform3D(0.00208121, -0.00188306, -0.0206509, 0.00445045, 0.0259367, -0.0010005, 0.0202194, -0.00551504, 0.00234585, -0.0678699, 0.706659, -0.0226517)
 mesh = SubResource("ArrayMesh_1faj7")
 skeleton = NodePath("")
 

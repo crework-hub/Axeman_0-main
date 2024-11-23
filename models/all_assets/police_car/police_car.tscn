@@ -1,0 +1,5 @@
+[gd_scene load_steps=2 format=3 uid="uid://yydvymqffryg"]
+
+[ext_resource type="PackedScene" uid="uid://cgjl4kq4glhjr" path="res://models/all_assets/police_car/scene.gltf" id="1_ls7fs"]
+
+[node name="police_car" instance=ExtResource("1_ls7fs")]

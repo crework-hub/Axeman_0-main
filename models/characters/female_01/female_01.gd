@@ -8,12 +8,18 @@ func _ready():
 
 # Called every frame. 'delta' is the elapsed time since the previous frame.
 func _process(delta):
-	if is_in_group("kill1") and Global.player_kill == true :
+	if is_in_group("kill1") and Global.player_kill == true:
 		$Armature.hide()
-		await get_tree().create_timer(3.0, false).timeout
-		$"../Kill_Area".monitoring = false
-		$"../Area3D".monitoring = false
-		$"../Area3D".monitorable = false
+	if is_in_group("kill1"):
+		$"..".movement_speed = 0
+		$"../scream".stop()
+		$"../fright".stop()
+		$"..".state = "idle"
+		$"../RayCast3D".hide()
+		$"../Kill_Area".set_deferred("monitorable",false)
+		$"../Kill_Area".set_deferred("monitoring",false)
+		$"../Area3D".set_deferred("monitoring",false)
+		$"../Area3D".set_deferred("monitorable",false)
 
 func _on_area_3d_unfocused(interactor):
 	Global.crosshair_interact_people = false
