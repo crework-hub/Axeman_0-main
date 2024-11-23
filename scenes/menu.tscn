@@ -4,7 +4,7 @@
 [ext_resource type="Script" path="res://scripts/Control.gd" id="2_3kktw"]
 [ext_resource type="FontFile" uid="uid://n4bepq8nj5ku" path="res://shaders/ARCADECLASSIC.TTF" id="2_m6glr"]
 [ext_resource type="Shader" path="res://shaders/main_room.gdshader" id="3_2xsho"]
-[ext_resource type="AudioStream" uid="uid://dxcwgdleupexc" path="res://sounds/Amb_red.ogg" id="5_xg2lc"]
+[ext_resource type="AudioStream" uid="uid://dr2rchgb7id78" path="res://sounds/Amb.mp3" id="5_v0fxj"]
 
 [sub_resource type="ShaderMaterial" id="ShaderMaterial_1yvqc"]
 shader = ExtResource("3_2xsho")
@@ -169,7 +169,7 @@ position = Vector2(39.5, 15)
 shape = SubResource("RectangleShape2D_unw0u")
 
 [node name="ambient" type="AudioStreamPlayer" parent="."]
-stream = ExtResource("5_xg2lc")
+stream = ExtResource("5_v0fxj")
 autoplay = true
 
 [connection signal="pressed" from="Control/MarginContainer/VBoxContainer/StartButton" to="Control" method="_on_start_button_pressed"]

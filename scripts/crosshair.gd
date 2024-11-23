@@ -29,3 +29,5 @@ func _process(delta):
 		$CanvasLayer/crosshair2.hide()
 	if Global.tv_player == false:
 		$CanvasLayer/crosshair1.show()
+	
+	

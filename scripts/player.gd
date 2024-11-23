@@ -83,6 +83,9 @@ func _process(delta):
 		$head/eyes/Camera3D/crosshair/CanvasLayer2/ColorRect/kill.play("kill")
 		await get_tree().create_timer(1.0, false).timeout
 		Global.after_killing = false
+	if $head/eyes/Camera3D/crosshair/CanvasLayer2/ColorRect/kill.is_playing() and Global.after_killing == true:
+		$head/eyes/Camera3D/crosshair/CanvasLayer2/ColorRect/kill.stop()
+		$head/eyes/Camera3D/crosshair/CanvasLayer2/ColorRect/kill.play("kill")
 
 
 func _physics_process(delta):

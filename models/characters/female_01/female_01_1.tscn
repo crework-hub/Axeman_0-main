@@ -1381,6 +1381,7 @@ enabled = false
 target_position = Vector3(0, 10, 0)
 collision_mask = 8
 debug_shape_custom_color = Color(0.515203, 0.795999, 7.70092e-07, 1)
+debug_shape_thickness = 4
 
 [node name="entity" type="Area3D" parent="."]
 script = ExtResource("14_bjna8")
