@@ -1,8 +1,10 @@
 extends Node3D
 
+var axe_kick_start = false
 var one_time_1 = false
 var one_time_2 = false
 @onready var hands = $"."
+@onready var stamina: TextureProgressBar = $"../Camera3D/crosshair/CanvasLayer/Stamina"
 
 
 
@@ -27,7 +29,7 @@ func _process(delta):
 	if Global.axe_shape == false:
 		$arms/axe2/axe/Axe_Area/CollisionShape3D.disabled = true
 	if Global.player_axe:
-		if Input.is_action_just_pressed("left_click") and Global.player_blocking == false:
+		if Input.is_action_just_pressed("left_click") and Global.player_blocking == false and stamina.axe_kick == true:
 			fight()
 
 
@@ -42,3 +44,7 @@ func show_axe():
 func anim_end():
 	Global.player_blocking = false
 	Global.player_axe_interact = false
+	
+func stamina_axe():
+	$"../Camera3D/crosshair/CanvasLayer/Stamina/Timer".start()
+	axe_kick_start = true

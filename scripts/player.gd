@@ -1,5 +1,8 @@
 extends CharacterBody3D
 
+class_name Player
+
+@onready var stamina: TextureProgressBar = $head/eyes/Camera3D/crosshair/CanvasLayer/Stamina
 @onready var head = $head
 @onready var eyes = $head/eyes
 @onready var hands = $head/eyes/Hands
@@ -8,8 +11,6 @@ extends CharacterBody3D
 
 var hands_sway_amount: float = 0.1
 var hands_rotation_amount: float = 0.01
-
-
 
 var one_time = false
 
@@ -90,7 +91,7 @@ func _process(delta):
 
 func _physics_process(delta):
 	if Global.player_blocking == false:
-		if Input.is_action_pressed("sprint"):
+		if Input.is_action_pressed("sprint") and stamina.value !=0:
 			walking = false
 			sprinting = true
 			current_speed = sprinting_speed
@@ -120,9 +121,11 @@ func _physics_process(delta):
 		if direction:
 			velocity.x = direction.x * current_speed
 			velocity.z = direction.z * current_speed
+			
 		else:
 			velocity.x = move_toward(velocity.x, 0, current_speed)
 			velocity.z = move_toward(velocity.z, 0, current_speed)
+			
 	
 		if is_on_floor() && input_dir != Vector2.ZERO:
 			head_bobbing_vector.y = sin(head_bobbing_index)
@@ -148,7 +151,7 @@ func _physics_process(delta):
 	
 	if Global.player_blocking == true:
 		velocity.x = 0
-		velocity.y = 0
+		velocity.z = 0
 
 
 	move_and_slide()

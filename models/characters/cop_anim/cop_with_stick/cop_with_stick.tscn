@@ -1,0 +1,278 @@
+[gd_scene load_steps=24 format=3 uid="uid://cagfprpnibp5k"]
+
+[ext_resource type="PackedScene" uid="uid://bm4c4x6o6tfeq" path="res://models/characters/cop_anim/cop_with_stick/cop_with_stick.gltf" id="1_0qg2j"]
+[ext_resource type="Script" path="res://scripts/meats.gd" id="2_303wp"]
+[ext_resource type="ArrayMesh" uid="uid://dbhvukg8sjmu7" path="res://models/yummy/meat_Cube_cell_644.res" id="3_rkgkm"]
+[ext_resource type="ArrayMesh" uid="uid://mei7qdb77esm" path="res://models/yummy/pozvonochnik_Cube.res" id="4_w0yow"]
+[ext_resource type="ArrayMesh" uid="uid://bl827wkje4p2p" path="res://models/yummy/serdce_Cube.res" id="5_fphe2"]
+[ext_resource type="ArrayMesh" uid="uid://c5r2s6fid5oj1" path="res://models/yummy/pechen_Cube.res" id="6_swje6"]
+[ext_resource type="AudioStream" uid="uid://glyr6thjqm81" path="res://sounds/vyitekayaschaya-krov-s-kishkami_kxB4GWwc.ogg" id="7_hey6x"]
+[ext_resource type="AudioStream" uid="uid://ba1v0krgrv4r" path="res://sounds/sound-18996_dyKi0wsR.ogg" id="8_0507f"]
+[ext_resource type="Script" path="res://system/killing/kill_area.gd" id="9_vm3ly"]
+[ext_resource type="Script" path="res://system/interaction/interactable.gd" id="10_hoseq"]
+[ext_resource type="Script" path="res://system/inspection/entity.gd" id="11_fmheo"]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_127al"]
+albedo_color = Color(0, 0, 0, 1)
+metallic_specular = 0.0
+emission_enabled = true
+emission = Color(0.180842, 2.90289e-07, 3.00817e-08, 1)
+
+[sub_resource type="ParticleProcessMaterial" id="ParticleProcessMaterial_dq6hx"]
+emission_shape = 1
+emission_sphere_radius = 1.0
+direction = Vector3(1, 5, 0)
+initial_velocity_min = 2.0
+initial_velocity_max = 6.0
+scale_min = 4.0
+scale_max = 7.0
+
+[sub_resource type="BoxMesh" id="BoxMesh_2dg3v"]
+size = Vector3(0.05, 0.05, 0.05)
+
+[sub_resource type="Skin" id="Skin_g8gmt"]
+bind_count = 5
+bind/0/name = &""
+bind/0/bone = -1
+bind/0/pose = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0)
+bind/1/name = &""
+bind/1/bone = -1
+bind/1/pose = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0)
+bind/2/name = &""
+bind/2/bone = -1
+bind/2/pose = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0)
+bind/3/name = &""
+bind/3/bone = -1
+bind/3/pose = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0)
+bind/4/name = &""
+bind/4/bone = -1
+bind/4/pose = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0)
+
+[sub_resource type="ParticleProcessMaterial" id="ParticleProcessMaterial_n1086"]
+particle_flag_align_y = true
+direction = Vector3(1, 5, 0)
+initial_velocity_min = 1.0
+initial_velocity_max = 6.0
+scale_min = 0.5
+scale_max = 0.7
+
+[sub_resource type="ParticleProcessMaterial" id="ParticleProcessMaterial_68b0b"]
+particle_flag_align_y = true
+direction = Vector3(1, 5, 0)
+initial_velocity_min = 1.0
+initial_velocity_max = 6.0
+scale_min = 0.1
+scale_max = 0.1
+
+[sub_resource type="ParticleProcessMaterial" id="ParticleProcessMaterial_f3t7s"]
+particle_flag_align_y = true
+direction = Vector3(1, 5, 0)
+initial_velocity_min = 1.0
+initial_velocity_max = 6.0
+scale_min = 0.3
+scale_max = 0.3
+
+[sub_resource type="ParticleProcessMaterial" id="ParticleProcessMaterial_co3dc"]
+particle_flag_align_y = true
+direction = Vector3(1, 5, 0)
+initial_velocity_min = 1.0
+initial_velocity_max = 6.0
+scale_min = 0.2
+scale_max = 0.2
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_ic7jd"]
+size = Vector3(1.56062, 5.97403, 0.994914)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_78nla"]
+size = Vector3(1.4805, 6.10358, 0.860718)
+
+[sub_resource type="CylinderShape3D" id="CylinderShape3D_csxvr"]
+height = 169.25
+radius = 30.9224
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_jnops"]
+size = Vector3(1.61838, 6.03334, 0.972533)
+
+[node name="cop_with_stick" instance=ExtResource("1_0qg2j")]
+
+[node name="police" parent="." index="0"]
+transform = Transform3D(0.001, 0, 0, 0, -4.37114e-11, -0.001, 0, 0.001, -4.37114e-11, 0, 0, 0)
+
+[node name="Skeleton3D" parent="police" index="0"]
+transform = Transform3D(0.39, 0, 0, 0, 0.39, 0, 0, 0, 0.39, 0, 0, 0)
+bones/0/position = Vector3(3.96651, 21.3998, -9165.23)
+bones/0/rotation = Quaternion(-0.611723, -0.00120236, 0.0483475, 0.789593)
+bones/1/position = Vector3(-2.86102e-05, 866.311, -123.256)
+bones/1/rotation = Quaternion(0.0806313, 0.0117565, -0.00919488, 0.996632)
+bones/2/position = Vector3(3.81476e-06, 1020.88, 4.88758e-05)
+bones/2/rotation = Quaternion(0.0314029, 8.79174e-05, -0.0013732, 0.999506)
+bones/3/position = Vector3(-8.01086e-05, 1166.71, -0.000327587)
+bones/3/rotation = Quaternion(0.0314099, -1.29243e-05, -0.00125671, 0.999506)
+bones/4/position = Vector3(-2.28882e-05, 1312.55, 0.000595693)
+bones/4/rotation = Quaternion(-0.0193673, 0.0117659, -0.0505762, 0.998463)
+bones/5/position = Vector3(2.67029e-05, 764.024, 214.704)
+bones/5/rotation = Quaternion(-0.143836, -0.0256908, 0.0345376, 0.988665)
+bones/6/position = Vector3(6.48499e-05, 2176.98, 611.767)
+bones/7/position = Vector3(583.048, 1017.65, -41.1644)
+bones/7/rotation = Quaternion(-0.538867, -0.482864, 0.583572, -0.368658)
+bones/8/position = Vector3(0.000226425, 1321.04, -0.00119956)
+bones/8/rotation = Quaternion(0.455524, 0.156259, -0.098938, 0.8708)
+bones/9/position = Vector3(-0.000164204, 2531.02, 0.000238226)
+bones/9/rotation = Quaternion(-0.173593, 0.118133, 0.815738, 0.538964)
+bones/10/position = Vector3(0.00074603, 1983.99, 0.00149745)
+bones/10/rotation = Quaternion(-0.179794, 0.252149, 0.0794132, 0.947517)
+bones/11/position = Vector3(-226.469, 396.517, -0.000450136)
+bones/11/rotation = Quaternion(-0.0167978, -0.0068524, 0.349974, 0.936584)
+bones/12/position = Vector3(-18.7867, 364.824, 0.000708528)
+bones/12/rotation = Quaternion(0.14808, 0.00204789, -0.20536, 0.967417)
+bones/13/position = Vector3(-53.6769, 270.83, 0.000204749)
+bones/13/rotation = Quaternion(-0.0313366, -0.0201376, 0.052794, 0.99791)
+bones/14/position = Vector3(72.4643, 177.56, 0.00210571)
+bones/15/position = Vector3(0.000568135, 678.461, 30.4861)
+bones/15/rotation = Quaternion(0.0084045, -0.00730779, 0.174523, 0.98459)
+bones/16/position = Vector3(65.5303, 399.656, 3.2554e-05)
+bones/16/rotation = Quaternion(0.206568, 0.000668857, -0.0319581, 0.97791)
+bones/17/position = Vector3(-35.0092, 314.08, -0.000188551)
+bones/17/rotation = Quaternion(0.142777, 0.0157753, 0.0698443, 0.987161)
+bones/18/position = Vector3(-30.5215, 264.514, -0.000553132)
+bones/19/position = Vector3(-583.048, 1017.87, -42.7205)
+bones/19/rotation = Quaternion(0.565183, -0.446623, 0.544249, 0.429987)
+bones/20/position = Vector3(-0.000487889, 1321.04, 0.000568239)
+bones/20/rotation = Quaternion(0.429989, -0.00470696, -0.0151377, 0.902695)
+bones/21/position = Vector3(-0.000147604, 2531.01, 0.000342657)
+bones/21/rotation = Quaternion(0.105328, 0.0922497, -0.723839, 0.675613)
+bones/22/position = Vector3(-0.000726479, 1984.64, 0.000470469)
+bones/22/rotation = Quaternion(-0.0427462, -0.230314, -0.101118, 0.966904)
+bones/23/position = Vector3(262.287, 383.803, -0.0012436)
+bones/23/rotation = Quaternion(0.214698, -0.0550148, -0.361542, 0.90563)
+bones/24/position = Vector3(17.6492, 371.473, 0.000995345)
+bones/24/rotation = Quaternion(0.145182, -0.00926967, 0.333939, 0.931301)
+bones/25/position = Vector3(46.2096, 274.223, -3.76236e-06)
+bones/25/rotation = Quaternion(0.157807, 0.0883281, 0.350772, 0.918833)
+bones/26/position = Vector3(-63.8594, 176.568, -0.000518799)
+bones/27/position = Vector3(0.000854682, 725.538, 24.0755)
+bones/27/rotation = Quaternion(0.521889, 0.0430416, -0.290119, 0.801006)
+bones/28/position = Vector3(-47.0072, 362.889, -0.000619076)
+bones/28/rotation = Quaternion(0.749479, 0.0134454, -0.326959, 0.575499)
+bones/29/position = Vector3(27.958, 318.846, 0.000570651)
+bones/29/rotation = Quaternion(0.226357, -0.0193377, -0.123994, 0.965926)
+bones/30/position = Vector3(19.0522, 248.761, -0.000284195)
+bones/32/position = Vector3(854.299, -481.811, -33.0006)
+bones/32/rotation = Quaternion(0.0237084, 0.423864, 0.904284, -0.0452458)
+bones/33/position = Vector3(2.22678e-05, 4167.72, 6.20334e-05)
+bones/33/rotation = Quaternion(-0.838776, -0.0436859, 0.0666376, 0.538614)
+bones/34/position = Vector3(-4.80702e-05, 4488.43, -0.000270527)
+bones/34/rotation = Quaternion(0.508717, -0.0194826, -0.0762508, 0.857329)
+bones/35/position = Vector3(0.000116414, 1731.93, -0.000279411)
+bones/35/rotation = Quaternion(0.165937, -0.0583833, 0.0101852, 0.984354)
+bones/36/position = Vector3(-0.00016579, 829.429, 0.000182033)
+bones/37/position = Vector3(-854.3, -481.811, -34.7184)
+bones/37/rotation = Quaternion(-0.115687, 0.229745, 0.966345, 0.00325319)
+bones/38/position = Vector3(-8.9153e-06, 4166.67, 0.000191173)
+bones/38/rotation = Quaternion(-0.418056, -0.0788711, 0.0137544, 0.904886)
+bones/39/position = Vector3(-5.51988e-06, 4493.65, -0.000183051)
+bones/39/rotation = Quaternion(0.711138, -0.0710596, -0.0912989, 0.693468)
+bones/40/position = Vector3(1.61539e-05, 1767.16, -2.63977e-05)
+bones/40/rotation = Quaternion(0.324885, 0.0562898, -0.0190197, 0.943885)
+bones/41/position = Vector3(2.98172e-05, 819.567, 2.26523e-06)
+
+[node name="stick" parent="police/Skeleton3D" index="0"]
+transform = Transform3D(-91.2847, 16.3868, -37.3977, 40.5048, 24.8011, -88.0015, -5.14564, -95.4797, -29.2771, -2340.5, 2881.24, -10825.5)
+
+[node name="effect" type="Node3D" parent="." index="2"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 4.3239, 0)
+script = ExtResource("2_303wp")
+
+[node name="blood" type="GPUParticles3D" parent="effect" index="0"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.291509, 0)
+material_override = SubResource("StandardMaterial3D_127al")
+emitting = false
+amount = 100
+lifetime = 1.5
+one_shot = true
+explosiveness = 1.0
+process_material = SubResource("ParticleProcessMaterial_dq6hx")
+draw_pass_1 = SubResource("BoxMesh_2dg3v")
+draw_skin = SubResource("Skin_g8gmt")
+
+[node name="meat" type="GPUParticles3D" parent="effect" index="1"]
+emitting = false
+amount = 5
+lifetime = 1.5
+one_shot = true
+explosiveness = 1.0
+process_material = SubResource("ParticleProcessMaterial_n1086")
+draw_passes = 3
+draw_pass_1 = ExtResource("3_rkgkm")
+draw_pass_2 = null
+draw_pass_3 = null
+
+[node name="spine" type="GPUParticles3D" parent="effect" index="2"]
+emitting = false
+amount = 2
+lifetime = 1.5
+one_shot = true
+explosiveness = 1.0
+process_material = SubResource("ParticleProcessMaterial_68b0b")
+draw_pass_1 = ExtResource("4_w0yow")
+
+[node name="heart" type="GPUParticles3D" parent="effect" index="3"]
+emitting = false
+amount = 1
+lifetime = 1.5
+one_shot = true
+explosiveness = 1.0
+process_material = SubResource("ParticleProcessMaterial_f3t7s")
+draw_pass_1 = ExtResource("5_fphe2")
+
+[node name="pechen" type="GPUParticles3D" parent="effect" index="4"]
+emitting = false
+amount = 1
+lifetime = 1.5
+one_shot = true
+process_material = SubResource("ParticleProcessMaterial_co3dc")
+draw_pass_1 = ExtResource("6_swje6")
+
+[node name="AudioStreamPlayer3D" type="AudioStreamPlayer3D" parent="effect" index="5"]
+stream = ExtResource("7_hey6x")
+max_distance = 15.0
+
+[node name="AudioStreamPlayer3D2" type="AudioStreamPlayer3D" parent="effect" index="6"]
+stream = ExtResource("8_0507f")
+volume_db = -5.0
+
+[node name="Kill_Area" type="Area3D" parent="." index="3"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 3.0163, 0)
+collision_layer = 4
+collision_mask = 0
+script = ExtResource("9_vm3ly")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Kill_Area" index="0"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.0287094, -0.0393541, -0.0874883)
+shape = SubResource("BoxShape3D_ic7jd")
+
+[node name="Area3D" type="Area3D" parent="." index="4"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.01416, 0)
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("10_hoseq")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Area3D" index="0"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.0248566, 2.02005, -0.103749)
+shape = SubResource("BoxShape3D_78nla")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="." index="5"]
+transform = Transform3D(0.01, 0, 0, 0, 0.01, 0, 0, 0, 0.01, -0.00114486, 0.880308, 0.105363)
+shape = SubResource("CylinderShape3D_csxvr")
+
+[node name="NavigationAgent3D" type="NavigationAgent3D" parent="." index="6" groups=["navigation_mesh_source_group"]]
+avoidance_enabled = true
+avoidance_layers = 2
+avoidance_mask = 2
+
+[node name="entity" type="Area3D" parent="." index="7"]
+script = ExtResource("11_fmheo")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="entity" index="0"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.0450282, 3.05263, -0.082581)
+shape = SubResource("BoxShape3D_jnops")

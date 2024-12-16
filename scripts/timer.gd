@@ -19,12 +19,12 @@ func _process(delta: float) -> void:
 	if minutes == 0 and seconds == 0 and one_time2 == false:
 		$Timer.stop()
 		$end.play("vis_off")
+		$start.play()
 		one_time2 = true
 	if Global.anyact_victims >= 2 and one_time == false:
 		await get_tree().create_timer(1.0, false).timeout
 		show()
 		$Timer.start()
-		$start.play()
 		one_time = true
 
 func _on_timer_timeout() -> void:

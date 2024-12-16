@@ -1,4 +1,4 @@
-[gd_scene load_steps=91 format=4 uid="uid://cir85g4gccw4t"]
+[gd_scene load_steps=92 format=4 uid="uid://cir85g4gccw4t"]
 
 [ext_resource type="PackedScene" uid="uid://dai1tcrh08b1e" path="res://models/AZS/azs.gltf" id="1_06mpx"]
 [ext_resource type="Script" path="res://scripts/azs.gd" id="2_u5w7j"]
@@ -23,6 +23,7 @@
 [ext_resource type="AudioStream" uid="uid://dk2r8p1odfylk" path="res://sounds/car_gudok.mp3" id="24_8pq05"]
 [ext_resource type="Script" path="res://system/interaction/interactable.gd" id="24_l2vx8"]
 [ext_resource type="AudioStream" uid="uid://dxned3vt6jk5v" path="res://sounds/police_siren.mp3" id="24_t0iia"]
+[ext_resource type="PackedScene" uid="uid://cvo5qcbieagof" path="res://models/characters/cop_anim/COP.tscn" id="26_h8c2r"]
 [ext_resource type="PackedScene" uid="uid://wrn4ahj34st1" path="res://models/characters/female_01/female_01_1.tscn" id="27_e8dt1"]
 [ext_resource type="PackedScene" uid="uid://b6m6v3pfemwwk" path="res://models/all_assets/exit/exit.tscn" id="28_4ot22"]
 
@@ -1398,6 +1399,9 @@ one_shot = true
 [node name="MeshInstance3D" type="MeshInstance3D" parent="." index="34"]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 9.89511, -51.4441)
 mesh = SubResource("BoxMesh_2gxcg")
+
+[node name="COP" parent="." index="35" instance=ExtResource("26_h8c2r")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.665572, 0)
 
 [connection signal="focused" from="Cube_036/Area3D" to="Cube_036" method="_on_area_3d_focused"]
 [connection signal="interacted" from="Cube_036/Area3D" to="Cube_036" method="_on_area_3d_interacted"]
