@@ -1622,6 +1622,7 @@ libraries = {
 }
 
 [node name="player" parent="." index="22" instance=ExtResource("15_3e3r2")]
+transform = Transform3D(3.3, 0, 0, 0, 3.3, 0, 0, 0, 3.3, 3, 3.416, 0.736)
 
 [node name="camera_tv" type="Camera3D" parent="." index="23"]
 transform = Transform3D(-0.389127, 0, -0.921184, 0, 1, 0, 0.921184, 0, -0.389127, 5.722, 6.1, 4.668)
@@ -1714,7 +1715,7 @@ mesh = SubResource("ArrayMesh_lp05s")
 skeleton = NodePath("")
 
 [node name="cassete_2" type="MeshInstance3D" parent="." index="31" groups=["cassete_num2"]]
-transform = Transform3D(-0.2556, 0.0796108, 6.77943e-07, 0.0795222, 0.255317, -0.0126109, -0.00375082, -0.0120402, -0.267414, 5.616, 5.137, 1.902)
+transform = Transform3D(-0.2556, 0.0796108, 6.77943e-07, 0.0795221, 0.255317, -0.0126109, -0.00375082, -0.0120402, -0.267414, 5.616, 5.137, 1.902)
 mesh = ExtResource("27_nb7ci")
 skeleton = NodePath("")
 script = ExtResource("28_6m686")

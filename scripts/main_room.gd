@@ -6,8 +6,9 @@ var number = 0
 var one_time2 = false
 
 func _ready():
+	Global.stamina = true
 	$wake_up.play()
-	$player/head/eyes/Camera3D/crosshair/black.hide()
+	$player/head/eyes/shake_camera/Camera3D/crosshair/black.hide()
 	Global.location = 1
 	Global.cassete_anim = 0
 	Global.cassete_level = 0
@@ -15,11 +16,11 @@ func _ready():
 	$switch.light_count = 1
 	if Global.location == 1:
 		$player/wake_up.play("wake_up_player")
-		$player/head/eyes/Camera3D/headmove.play("headmove")
-		$player/head/eyes/Camera3D.current = true
+		$player/head/eyes/shake_camera/Camera3D/headmove.play("headmove")
+		$player/head/eyes/shake_camera/Camera3D.current = true
 		$camera_tv.current = false
 	
-	$player/head/eyes/Camera3D/crosshair/CanvasLayer2/ColorRect/kill.play("wake_up")
+	$player/head/eyes/shake_camera/Camera3D/crosshair/CanvasLayer2/ColorRect/kill.play("wake_up")
 	
 func _process(delta):
 	if Global.rotting_room == 1 and one_time2 == false:
@@ -50,13 +51,13 @@ func _process(delta):
 	if Global.location == 1:
 		if Global.tv_player == true:
 			$camera_tv.current = true
-			$player/head/eyes/Camera3D.current = false
+			$player/head/eyes/shake_camera/Camera3D.current = false
 		if Input.is_action_just_pressed("escape"):
 			if Global.cassete_scene == 0 and Global.cassete_anim != 3:
 				if Global.tv_player == true and Global.cassete_level == 0:
 					Global.tv_player = false
 					Global.player_blocking = false
-					$player/head/eyes/Camera3D.current = true
+					$player/head/eyes/shake_camera/Camera3D.current = true
 					$camera_tv.current = false
 				else:
 					if Global.tv_player == true:

@@ -8,6 +8,7 @@ uniform float colorOffsetIntensity: hint_range(0.1, 1.5, 0.001) = 0.2;
 uniform float pixelSize: hint_range(1, 1024) = 200.0;
 uniform float grainIntensity: hint_range(0, 1) = 0.04; // Intensity of film grain
 
+
 uniform sampler2D screen_texture : hint_screen_texture, repeat_disable, filter_nearest;
 uniform sampler2D overlay_texture : hint_default_transparent;
 uniform bool use_overlay = true; // Toggle for using overlay texture
@@ -34,6 +35,7 @@ float verticalBar(float pos, float uvY, float offset)
 }
 
 void fragment() {
+	
     vec2 iResolution = 1.0 / SCREEN_PIXEL_SIZE;
     vec2 uv = FRAGCOORD.xy / iResolution.xy;
 
@@ -42,6 +44,8 @@ void fragment() {
 
     // Apply pixelation effect
     uv = floor(uv * pixelSize) / pixelSize;
+
+
 
     // Add vertical bars distortion
     for (float i = 0.0; i < 0.71; i += 0.1313)

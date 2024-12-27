@@ -1047,6 +1047,7 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.00266266, 0, 0.0839157)
 shape = SubResource("CylinderShape3D_dtlfd")
 
 [node name="player" parent="." index="17" instance=ExtResource("2_4213m")]
+transform = Transform3D(3.3, 0, 0, 0, 3.3, 0, 0, 0, 3.3, 3, 3.416, 0.736)
 
 [node name="FogVolume" type="FogVolume" parent="." index="18"]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 12.802, 6.74084, -65.2909)

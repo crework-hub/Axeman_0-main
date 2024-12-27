@@ -14,13 +14,13 @@ func _ready():
 	Input.set_mouse_mode(Input.MOUSE_MODE_CAPTURED)
 	$player/wake_up.play("stay")
 	vhs_next()
-	$player/head/eyes/Camera3D/crosshair/CanvasLayer2/ColorRect/kill.play("always")
+	$player/head/eyes/shake_camera/Camera3D/crosshair/CanvasLayer2/ColorRect/kill.play("always")
 
 func _process(delta):
 	if Global.go_to_nightmare == 1 and one_time == false and Global.rotting_room == 0 and Global.location_end == 0:
 		await get_tree().create_timer(0.8, false).timeout
-		$player/head/eyes/Camera3D/crosshair/black/black/anim.play("show")
-		$player/head/eyes/Camera3D/crosshair/black/black.show()
+		$player/head/eyes/shake_camera/Camera3D/crosshair/black/black/anim.play("show")
+		$player/head/eyes/shake_camera/Camera3D/crosshair/black/black.show()
 		get_tree().change_scene_to_file("res://models/koshmar/room.tscn")
 		one_time = true
 	if Global.location_end == 1 and Global.go_to_nightmare == 1 and one_time2 == false:
@@ -48,15 +48,15 @@ func _process(delta):
 
 
 func vhs_next():
-	$player/head/eyes/Camera3D/crosshair/CanvasLayer.hide()
-	$player/head/eyes/Camera3D/crosshair/CanvasLayer2/vhs_next.show()
-	$player/head/eyes/Camera3D/crosshair/CanvasLayer2/SubViewport/VideoStreamPlayer.play()
-	$player/head/eyes/Camera3D/crosshair/CanvasLayer2/vhs_next/AnimationPlayer.play("play")
+	$player/head/eyes/shake_camera/Camera3D/crosshair/CanvasLayer.hide()
+	$player/head/eyes/shake_camera/Camera3D/crosshair/CanvasLayer2/vhs_next.show()
+	$player/head/eyes/shake_camera/Camera3D/crosshair/CanvasLayer2/SubViewport/VideoStreamPlayer.play()
+	$player/head/eyes/shake_camera/Camera3D/crosshair/CanvasLayer2/vhs_next/AnimationPlayer.play("play")
 	await get_tree().create_timer(1.5, false).timeout
 	spawn()
-	$player/head/eyes/Camera3D/crosshair/CanvasLayer2/vhs_next/AnimationPlayer.play("stop")
-	$player/head/eyes/Camera3D/crosshair/CanvasLayer2/SubViewport/VideoStreamPlayer.stop()
-	$player/head/eyes/Camera3D/crosshair/CanvasLayer.show()
+	$player/head/eyes/shake_camera/Camera3D/crosshair/CanvasLayer2/vhs_next/AnimationPlayer.play("stop")
+	$player/head/eyes/shake_camera/Camera3D/crosshair/CanvasLayer2/SubViewport/VideoStreamPlayer.stop()
+	$player/head/eyes/shake_camera/Camera3D/crosshair/CanvasLayer.show()
 	Global.player_blocking = false
 
 

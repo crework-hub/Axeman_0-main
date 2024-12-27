@@ -29,6 +29,11 @@ var kills = 0
 var escapes = 0
 var peple_kill = false
 var anyact_victims = 0
+var stamina
+var stamina_sprint
+var health = 4
+var heal
+var player_ctsn
 
 func people_kill():
 	peple_kill = true
@@ -39,6 +44,9 @@ func _ready():
 	pass
 
 func _process(delta):
+	if health == 0:
+		get_tree().reload_current_scene()
+		health = 4
 	if location == 1:
 		if cassete_scene == 0 and cassete_anim != 3 or cassete_anim2 != 3:
 			if Input.is_action_just_pressed("escape"):

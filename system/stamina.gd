@@ -1,6 +1,7 @@
 extends TextureProgressBar
 
-@onready var player: Player = $"../../../../../.."
+@onready var player: Player = $"../../../../../../.."
+
 
 var axe_value
 var axe_kick
@@ -17,9 +18,9 @@ func _ready() -> void:
 # Called every frame. 'delta' is the elapsed time since the previous frame.
 func _process(delta: float) -> void:
 	var input_dir = Input.get_vector("left", "right", "forward", "backward")
-	if Global.player_blocking == false:
+	if Global.player_blocking == false or Global.stamina == true:
 		value -= axe_value
-		if Input.is_action_pressed("sprint") and input_dir != Vector2.ZERO:
+		if Input.is_action_pressed("sprint") and input_dir != Vector2.ZERO and player.contusion == false and Global.tv_player == false: 
 			value -= 2
 			if value == 0:
 				player.current_speed = player.walking_speed
@@ -42,12 +43,15 @@ func _process(delta: float) -> void:
 			axe_kick = false
 		if value >= 300:
 			axe_kick = true
-		if $"../../../../Hands".axe_kick_start == true:
+		if $"../../../../../Hands".axe_kick_start == true:
 			axe_value = 4
 		else:
 			axe_value = 0
-
-
+	if Global.stamina == false:
+		if Global.stamina_sprint == true:
+			value = 2000
+		if Global.stamina_sprint == false:
+			value = 0
 
 func _on_timer_timeout() -> void:
-	$"../../../../Hands".axe_kick_start = false
+	$"../../../../../Hands".axe_kick_start = false

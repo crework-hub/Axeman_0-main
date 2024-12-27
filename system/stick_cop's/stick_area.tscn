@@ -1,0 +1,16 @@
+[gd_scene load_steps=3 format=3 uid="uid://d1uj4rtqp7q57"]
+
+[ext_resource type="Script" path="res://system/stick_cop's/stick_area.gd" id="1_kvxf7"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_34mry"]
+size = Vector3(8.85886, 108.713, 20.7225)
+
+[node name="stick_area" type="Area3D"]
+collision_layer = 0
+collision_mask = 2048
+script = ExtResource("1_kvxf7")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="."]
+shape = SubResource("BoxShape3D_34mry")
+
+[connection signal="area_exited" from="." to="." method="_on_area_exited"]

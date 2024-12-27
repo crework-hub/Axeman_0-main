@@ -6256,6 +6256,7 @@ stream = ExtResource("18_ruv32")
 stream = ExtResource("21_u4l7c")
 
 [node name="player" parent="." index="17" instance=ExtResource("6_ieg6d")]
+transform = Transform3D(3.3, 0, 0, 0, 3.3, 0, 0, 0, 3.3, 3, 3.416, 0.736)
 
 [node name="nightmare_run" type="Node3D" parent="." index="18"]
 transform = Transform3D(-4.37114e-08, 0, 1, 0, 1, 0, -1, 0, -4.37114e-08, -175.23, 4.88107, 117.939)

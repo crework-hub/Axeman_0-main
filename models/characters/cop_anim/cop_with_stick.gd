@@ -10,14 +10,17 @@ func _ready():
 func _process(delta):
 	if is_in_group("kill1") and Global.player_kill == true:
 		$police.hide()
-	if is_in_group("kill1"):
+		$"../Timer".stop()
 		$"..".movement_speed = 0
 		$"..".state = "idle"
-		$"../RayCast3D".hide()
+		$"../arm_stick".enabled = false
+		$"../RayCast3D".enabled = false
 		$"../Kill_Area".set_deferred("monitorable",false)
 		$"../Kill_Area".set_deferred("monitoring",false)
 		$"../Area3D".set_deferred("monitoring",false)
 		$"../Area3D".set_deferred("monitorable",false)
+	if is_in_group("kill1") and Global.player_kill == false:
+		remove_from_group("kill1")
 
 func _on_area_3d_unfocused(interactor):
 	Global.crosshair_interact_people = false
@@ -30,4 +33,5 @@ func _on_area_3d_focused(interactor):
 
 
 func _on_kill_area_killing_axe(kill):
+	print("add_to_group")
 	add_to_group("kill1")

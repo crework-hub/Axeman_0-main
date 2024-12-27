@@ -11,7 +11,7 @@ func _ready():
 	Global.player_blocking = false
 	Input.set_mouse_mode(Input.MOUSE_MODE_CAPTURED)
 	$other/player/wake_up.play("stay")
-	$other/player/head/eyes/Camera3D/crosshair/CanvasLayer2/ColorRect/kill.play("always")
+	$other/player/head/eyes/shake_camera/Camera3D/crosshair/CanvasLayer2/ColorRect/kill.play("always")
 	
 func _input(event):
 	if Input.is_action_just_pressed("restart"):

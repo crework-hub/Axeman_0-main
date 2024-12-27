@@ -16,6 +16,7 @@ var state = "idle"
 @onready var navigation_agent: NavigationAgent3D = get_node("NavigationAgent3D")
 
 func _ready() -> void:
+	$stick_area/CollisionShape3D.disabled = true
 	await  get_tree().create_timer(2.0, false)
 	$RayCast3D.enabled = true
 	navigation_agent.velocity_computed.connect(Callable(_on_velocity_computed))
@@ -94,7 +95,6 @@ func idle():
 	$cop_with_stick/AnimationPlayer.play("idle")
 	
 func run():
-	print("run_to_player")
 	$cop_with_stick/AnimationPlayer.set_deferred("speed_scale", 1.0)
 	$cop_with_stick/AnimationPlayer.play("run")
 	set_movement_target(Vector3(Global.player.position))
@@ -150,7 +150,13 @@ func end_kick():
 
 
 func _on_timer_timeout() -> void:
+	print("timer")
 	state = "run_to_player"
 	kick_kd = false
 	one_time5 = false
-	print("timer")
+
+func show_coll_stick():
+	$stick_area/CollisionShape3D.disabled = false
+	
+func hide_coll_stick():
+	$stick_area/CollisionShape3D.disabled = true

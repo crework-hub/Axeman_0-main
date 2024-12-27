@@ -8,6 +8,12 @@ const SPEED = 3.8
 
 func _physics_process(delta):
 	look()
+	if Global.monster_move == true:
+		Global.stamina = false
+		Global.stamina_sprint = true
+	else:
+		Global.stamina = true
+		Global.stamina_sprint = false
 	var direction = Vector3(0, 0, -SPEED).rotated(Vector3.UP, rotation.y)
 	if direction and Global.monster_move == true:
 		velocity.x = direction.x * SPEED
