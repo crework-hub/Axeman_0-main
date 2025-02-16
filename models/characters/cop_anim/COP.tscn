@@ -2237,7 +2237,7 @@ bones/41/rotation = Quaternion(-5.23869e-09, -5.07571e-07, -6.97037e-09, 1)
 bones/41/scale = Vector3(1, 1, 1)
 
 [node name="stick" type="BoneAttachment3D" parent="cop_with_stick/police/Skeleton3D"]
-transform = Transform3D(-99.7738, -3.54523, -5.71139, -1.53546, 94.7356, -31.9815, 6.54454, -31.8215, -94.5757, -2580.16, -519.368, -8758.52)
+transform = Transform3D(-99.7738, -3.5452, -5.71139, -1.53544, 94.7356, -31.9815, 6.54452, -31.8215, -94.5757, -2580.16, -519.368, -8758.53)
 bone_name = "stick"
 bone_idx = 31
 

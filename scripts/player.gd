@@ -53,7 +53,6 @@ var head_bobbing_current_intensity = 0.0
 var axe_bobbing_current_intensity = 0.0
 
 func _ready():
-	
 	Global.health = 4
 	$head/eyes/shake_camera/Camera3D/crosshair/Task.hide()
 	$head/eyes/shake_camera/Camera3D/crosshair/kills.hide()
@@ -203,4 +202,3 @@ func _on_player_area_kick_stick(kick: Kick) -> void:
 	trauma_timer = trauma_timer_max
 	contusion_timer = contusion_timer_max
 	Global.health -= 1
-	

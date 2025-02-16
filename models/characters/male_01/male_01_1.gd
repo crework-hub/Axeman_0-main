@@ -14,6 +14,7 @@ var state = "idle"
 @onready var navigation_agent: NavigationAgent3D = get_node("NavigationAgent3D")
 
 func _ready() -> void:
+	
 	$male_01/Armature/Skeleton3D/Character_Male_01/exited.play("RESET")
 	await  get_tree().create_timer(2.0, false)
 	$RayCast3D.enabled = true

@@ -1,7 +1,7 @@
 extends Node3D
 
 var one_time = false
-
+var eatting_meat = false
 
 func _ready():
 	show()
@@ -20,4 +20,4 @@ func _process(delta):
 		Global.after_killing = true
 		Global.people_kill()
 		one_time = true
-		print("kill")
+		print("kill_male")
