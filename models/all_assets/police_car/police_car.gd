@@ -22,3 +22,13 @@ func _on_timer_timeout() -> void:
 		$engine.play()
 		$light/flashing_light/change_light.play("change_light")
 		$movement.play("arrived")
+
+func cop_out():
+	$"../COP".position.x = -4.716
+	$"../COP".position.y = 0.666
+	$"../COP".position.z = -37.88
+	$"../COP".state = "fright"
+	$"../COP2".position.x = -11.70
+	$"../COP2".position.y = 0.666
+	$"../COP2".position.z = -35.25
+	$"../COP2".state = "fright"

@@ -1,9 +1,9 @@
 [gd_scene load_steps=20 format=3 uid="uid://dj0v76febhbsl"]
 
 [ext_resource type="PackedScene" uid="uid://bqx4suj2ddb3w" path="res://scenes/main_menu.tscn" id="1_bsx3f"]
-[ext_resource type="Script" path="res://scripts/Control.gd" id="2_3kktw"]
+[ext_resource type="Script" uid="uid://dc82d0i3vprpj" path="res://scripts/Control.gd" id="2_3kktw"]
 [ext_resource type="FontFile" uid="uid://n4bepq8nj5ku" path="res://shaders/ARCADECLASSIC.TTF" id="2_m6glr"]
-[ext_resource type="Shader" path="res://shaders/main_room.gdshader" id="3_2xsho"]
+[ext_resource type="Shader" uid="uid://d204hpc83qy6l" path="res://shaders/main_room.gdshader" id="3_2xsho"]
 [ext_resource type="AudioStream" uid="uid://dr2rchgb7id78" path="res://sounds/Amb.mp3" id="5_v0fxj"]
 
 [sub_resource type="ShaderMaterial" id="ShaderMaterial_1yvqc"]

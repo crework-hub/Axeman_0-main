@@ -5,17 +5,22 @@ var one_time = false
 
 # Called when the node enters the scene tree for the first time.
 func _ready():
-		$meat.freeze = true
-		$meat/move.play("up_down")
+	$meat.freeze = true
+	$meat/move.play("up_down")
+	hide()
 
-# Called every frame. 'delta' is the elapsed time since the previous frame.
 func _physics_process(delta: float) -> void:
-	show()
 	$meat.rotation_degrees.y += 30.0 * delta
 
 func _process(delta: float) -> void:
-	if $"..".heal_meat == true and Global.health < 4:
+	if $"..".is_in_group("kill1") and $"..".heal_meat == true and Global.health != 4:
 		show()
+		$meat/MeatCubeCell644/Area3D.set_deferred("monitoring", true)
+		$meat/MeatCubeCell644/Area3D.set_deferred("monitorable", true)
+	if $"..".is_in_group("kill1") and $"..".heal_meat == false and Global.health == 4:
+		$meat/MeatCubeCell644/Area3D.set_deferred("monitoring", false)
+		$meat/MeatCubeCell644/Area3D.set_deferred("monitorable", false)
+		hide()
 
 
 func _on_area_3d_focused(interactor: Interactor) -> void:
@@ -32,5 +37,7 @@ func _on_area_3d_unfocused(interactor: Interactor) -> void:
 
 func _on_area_3d_interacted(interactor: Interactor) -> void:
 	$AudioStreamPlayer.play()
-	queue_free()
+	$meat/MeatCubeCell644/Area3D.set_deferred("monitoring", false)
+	$meat/MeatCubeCell644/Area3D.set_deferred("monitorable", false)
+	hide()
 	Global.health += 1

@@ -1,6 +1,6 @@
 [gd_scene load_steps=2 format=3 uid="uid://6v4bk5qp7df"]
 
-[ext_resource type="Script" path="res://scripts/trauma_causer.gd" id="1_rhxot"]
+[ext_resource type="Script" uid="uid://bn6a8bubhqyk1" path="res://scripts/trauma_causer.gd" id="1_rhxot"]
 
 [node name="trauma_causer" type="Area3D"]
 script = ExtResource("1_rhxot")

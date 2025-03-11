@@ -1,16 +1,16 @@
 [gd_scene load_steps=23 format=3 uid="uid://bbkgxhf32nbla"]
 
 [ext_resource type="PackedScene" uid="uid://27ri3i461a0r" path="res://models/characters/female_01/female_01.gltf" id="1_fqv2b"]
-[ext_resource type="Script" path="res://models/characters/female_01/female_01.gd" id="2_8lkxe"]
-[ext_resource type="Script" path="res://scripts/meats.gd" id="3_jxxn0"]
+[ext_resource type="Script" uid="uid://dubpg6ukn3fe5" path="res://models/characters/female_01/female_01.gd" id="2_8lkxe"]
+[ext_resource type="Script" uid="uid://cy3w12rfunb06" path="res://scripts/meats.gd" id="3_jxxn0"]
 [ext_resource type="ArrayMesh" uid="uid://dbhvukg8sjmu7" path="res://models/yummy/meat_Cube_cell_644.res" id="4_oyxje"]
 [ext_resource type="ArrayMesh" uid="uid://mei7qdb77esm" path="res://models/yummy/pozvonochnik_Cube.res" id="5_u87hu"]
 [ext_resource type="ArrayMesh" uid="uid://bl827wkje4p2p" path="res://models/yummy/serdce_Cube.res" id="6_31nru"]
 [ext_resource type="ArrayMesh" uid="uid://c5r2s6fid5oj1" path="res://models/yummy/pechen_Cube.res" id="7_v7g8c"]
 [ext_resource type="AudioStream" uid="uid://glyr6thjqm81" path="res://sounds/vyitekayaschaya-krov-s-kishkami_kxB4GWwc.ogg" id="8_exaua"]
 [ext_resource type="AudioStream" uid="uid://ba1v0krgrv4r" path="res://sounds/sound-18996_dyKi0wsR.ogg" id="9_ybaks"]
-[ext_resource type="Script" path="res://system/killing/kill_area.gd" id="10_2ojf4"]
-[ext_resource type="Script" path="res://system/interaction/interactable.gd" id="11_i5lhq"]
+[ext_resource type="Script" uid="uid://6kaj0bkftqhg" path="res://system/killing/kill_area.gd" id="10_2ojf4"]
+[ext_resource type="Script" uid="uid://3ordo8fwp06e" path="res://system/interaction/interactable.gd" id="11_i5lhq"]
 
 [sub_resource type="BoxShape3D" id="BoxShape3D_7qblr"]
 size = Vector3(52.5207, 19.1519, 177.062)

@@ -3,6 +3,9 @@ extends Node3D
 var one_time = false
 
 func _ready():
+	$exit/Area3D.set_deferred("monitoring",false)
+	$exit/Area3D.set_deferred("monitorable",false)
+	Global.escapes = 0
 	Global.anyact_victims = 0
 	Global.stamina = true
 	$player/head/eyes/shake_camera/Camera3D/crosshair/Task.show()
@@ -27,6 +30,7 @@ func _ready():
 	$wind.play()
 
 func vhs_next():
+	print("vhs_next")
 	$player/head/eyes/shake_camera/Camera3D/crosshair/CanvasLayer.hide()
 	$player/head/eyes/shake_camera/Camera3D/crosshair/CanvasLayer2/vhs_next.show()
 	$player/head/eyes/shake_camera/Camera3D/crosshair/CanvasLayer2/SubViewport/VideoStreamPlayer.play()
@@ -38,11 +42,12 @@ func vhs_next():
 	$player/head/eyes/shake_camera/Camera3D/crosshair/CanvasLayer.show()
 	$song.play()
 	task()
-	await $player/head/eyes/Hands/arms/AnimationPlayer.animation_finished
-	Global.player_blocking = false
 
 func spawn():
-	$player.position = Vector3(0.842, 3.912, -43.09)
+	print("vhs_next")
+	$player.position.x = 0.842
+	$player.position.y = 3.912
+	$player.position.z = -43.09
 	$player.rotation.y = deg_to_rad(180)
 
 func task():
@@ -52,3 +57,24 @@ func task():
 	Global.player_axe = true
 	$player/head/eyes/shake_camera/Camera3D/crosshair/task2.show()
 	$player/head/eyes/shake_camera/Camera3D/crosshair/task2/Task/AnimationPlayer.play("enter")
+	Global.player_blocking = false
+
+func _process(delta: float) -> void:
+	if Global.timer == false:
+		$exit/Area3D.set_deferred("monitoring",false)
+		$exit/Area3D.set_deferred("monitorable",false)
+	if Global.timer == true and Global.escapes == 2:
+		$exit/Area3D.set_deferred("monitoring",true)
+		$exit/Area3D.set_deferred("monitorable",true)
+
+
+func _on_area_3d_interacted(interactor: Interactor) -> void:
+	Global.player_blocking = true
+	get_tree().change_scene_to_file("res://models/dream/dream.tscn")
+
+
+func _on_area_3d_focused(interactor: Interactor) -> void:
+	Global.crosshair_interact = true
+
+func _on_area_3d_unfocused(interactor: Interactor) -> void:
+	Global.crosshair_interact = false

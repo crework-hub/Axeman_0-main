@@ -1,16 +1,16 @@
 [gd_scene load_steps=22 format=3 uid="uid://stxhlfdq1p01"]
 
 [ext_resource type="PackedScene" uid="uid://btqgn3t2w4paa" path="res://models/characters/male_01/male_01.gltf" id="1_ox0hq"]
-[ext_resource type="Script" path="res://models/characters/male_01/male_01.gd" id="2_m55yv"]
-[ext_resource type="Script" path="res://scripts/meats.gd" id="3_0gi1e"]
+[ext_resource type="Script" uid="uid://cmgdojrppf4yw" path="res://models/characters/male_01/male_01.gd" id="2_m55yv"]
+[ext_resource type="Script" uid="uid://cy3w12rfunb06" path="res://scripts/meats.gd" id="3_0gi1e"]
 [ext_resource type="ArrayMesh" uid="uid://dbhvukg8sjmu7" path="res://models/yummy/meat_Cube_cell_644.res" id="4_c7evd"]
 [ext_resource type="ArrayMesh" uid="uid://mei7qdb77esm" path="res://models/yummy/pozvonochnik_Cube.res" id="5_5ju3h"]
 [ext_resource type="ArrayMesh" uid="uid://bl827wkje4p2p" path="res://models/yummy/serdce_Cube.res" id="6_tht87"]
 [ext_resource type="ArrayMesh" uid="uid://c5r2s6fid5oj1" path="res://models/yummy/pechen_Cube.res" id="7_0mks3"]
 [ext_resource type="AudioStream" uid="uid://glyr6thjqm81" path="res://sounds/vyitekayaschaya-krov-s-kishkami_kxB4GWwc.ogg" id="8_sdcgs"]
 [ext_resource type="AudioStream" uid="uid://ba1v0krgrv4r" path="res://sounds/sound-18996_dyKi0wsR.ogg" id="9_u4uw1"]
-[ext_resource type="Script" path="res://system/killing/kill_area.gd" id="10_mh4qs"]
-[ext_resource type="Script" path="res://system/interaction/interactable.gd" id="11_3teic"]
+[ext_resource type="Script" uid="uid://6kaj0bkftqhg" path="res://system/killing/kill_area.gd" id="10_mh4qs"]
+[ext_resource type="Script" uid="uid://3ordo8fwp06e" path="res://system/interaction/interactable.gd" id="11_3teic"]
 
 [sub_resource type="StandardMaterial3D" id="StandardMaterial3D_5b62n"]
 albedo_color = Color(0, 0, 0, 1)

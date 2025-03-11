@@ -1,8 +1,8 @@
-[gd_scene load_steps=50 format=3 uid="uid://b8rjthrt7atvr"]
+[gd_scene load_steps=35 format=3 uid="uid://b8rjthrt7atvr"]
 
-[ext_resource type="Script" path="res://models/characters/male_01/male_01_1.gd" id="1_vy0hk"]
-[ext_resource type="Script" path="res://models/characters/male_01/male_01.gd" id="2_cho5i"]
-[ext_resource type="Script" path="res://scripts/meats.gd" id="3_7ttji"]
+[ext_resource type="Script" uid="uid://df3w52ywd2nab" path="res://models/characters/male_01/male_01_1.gd" id="1_vy0hk"]
+[ext_resource type="Script" uid="uid://cmgdojrppf4yw" path="res://models/characters/male_01/male_01.gd" id="2_cho5i"]
+[ext_resource type="Script" uid="uid://cy3w12rfunb06" path="res://scripts/meats.gd" id="3_7ttji"]
 [ext_resource type="ArrayMesh" uid="uid://dbhvukg8sjmu7" path="res://models/yummy/meat_Cube_cell_644.res" id="4_1h3dl"]
 [ext_resource type="ArrayMesh" uid="uid://mei7qdb77esm" path="res://models/yummy/pozvonochnik_Cube.res" id="5_veujt"]
 [ext_resource type="ArrayMesh" uid="uid://bl827wkje4p2p" path="res://models/yummy/serdce_Cube.res" id="6_xc7iu"]
@@ -10,15 +10,11 @@
 [ext_resource type="AudioStream" uid="uid://glyr6thjqm81" path="res://sounds/vyitekayaschaya-krov-s-kishkami_kxB4GWwc.ogg" id="8_03r2k"]
 [ext_resource type="AudioStream" uid="uid://ba1v0krgrv4r" path="res://sounds/sound-18996_dyKi0wsR.ogg" id="9_p321s"]
 [ext_resource type="ArrayMesh" uid="uid://6s67200vn18m" path="res://models/characters/male_01/new_array_mesh.tres" id="10_8r7hx"]
-[ext_resource type="Script" path="res://system/killing/kill_area.gd" id="11_jfukp"]
-[ext_resource type="Script" path="res://system/interaction/interactable.gd" id="12_55gj2"]
+[ext_resource type="Script" uid="uid://6kaj0bkftqhg" path="res://system/killing/kill_area.gd" id="11_jfukp"]
+[ext_resource type="Script" uid="uid://3ordo8fwp06e" path="res://system/interaction/interactable.gd" id="12_55gj2"]
 [ext_resource type="AudioStream" uid="uid://b32gxthgtcho8" path="res://sounds/f3f29ff658c5c24.mp3" id="13_gjiwe"]
-[ext_resource type="Script" path="res://system/inspection/entity.gd" id="14_vkr2x"]
+[ext_resource type="Script" uid="uid://kmja275hh6em" path="res://system/inspection/entity.gd" id="14_vkr2x"]
 [ext_resource type="AudioStream" uid="uid://dsun1w3bdwiax" path="res://sounds/972a4240311f1fd.mp3" id="15_gr0pd"]
-[ext_resource type="Script" path="res://scripts/meat.gd" id="16_c3am6"]
-[ext_resource type="Texture2D" uid="uid://bponeq4pmgbd8" path="res://models/yummy/textures/meat-eat.png" id="17_jlobf"]
-[ext_resource type="Shader" path="res://shaders/outline.gdshader" id="18_8n6c5"]
-[ext_resource type="AudioStream" uid="uid://do0xvi0vh4sjj" path="res://sounds/eat_meat.mp3" id="19_una46"]
 
 [sub_resource type="Animation" id="Animation_12yrb"]
 resource_name = "Armature_001|mixamo_com|Layer0"
@@ -689,8 +685,8 @@ tracks/46/keys = PackedFloat32Array(0, 1, 0.370694, -0.0206485, 0.00682348, 0.92
 
 [sub_resource type="AnimationLibrary" id="AnimationLibrary_t2tv7"]
 _data = {
-"Armature_001|mixamo_com|Layer0": SubResource("Animation_12yrb"),
-"idle": SubResource("Animation_2812y")
+&"Armature_001|mixamo_com|Layer0": SubResource("Animation_12yrb"),
+&"idle": SubResource("Animation_2812y")
 }
 
 [sub_resource type="StandardMaterial3D" id="StandardMaterial3D_e8go3"]
@@ -921,184 +917,9 @@ tracks/0/keys = {
 
 [sub_resource type="AnimationLibrary" id="AnimationLibrary_4lmpc"]
 _data = {
-"RESET": SubResource("Animation_l3uqr"),
-"exited": SubResource("Animation_yjcfx")
+&"RESET": SubResource("Animation_l3uqr"),
+&"exited": SubResource("Animation_yjcfx")
 }
-
-[sub_resource type="ShaderMaterial" id="ShaderMaterial_jmwrb"]
-render_priority = 0
-shader = ExtResource("18_8n6c5")
-shader_parameter/outline_color = Color(0, 0.655565, 0.162295, 1)
-shader_parameter/outline_width = 3.0
-
-[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_vrbw4"]
-next_pass = SubResource("ShaderMaterial_jmwrb")
-albedo_color = Color(0, 0, 0, 1)
-emission_enabled = true
-emission_energy_multiplier = 0.5
-emission_texture = ExtResource("17_jlobf")
-
-[sub_resource type="BoxShape3D" id="BoxShape3D_86rvv"]
-
-[sub_resource type="Animation" id="Animation_5hkml"]
-resource_name = "focus"
-length = 0.001
-tracks/0/type = "value"
-tracks/0/imported = false
-tracks/0/enabled = true
-tracks/0/path = NodePath(".:surface_material_override/0:next_pass")
-tracks/0/interp = 1
-tracks/0/loop_wrap = true
-tracks/0/keys = {
-"times": PackedFloat32Array(0),
-"transitions": PackedFloat32Array(1),
-"update": 1,
-"values": [SubResource("ShaderMaterial_jmwrb")]
-}
-tracks/1/type = "value"
-tracks/1/imported = false
-tracks/1/enabled = true
-tracks/1/path = NodePath(".:surface_material_override/0:next_pass:shader")
-tracks/1/interp = 1
-tracks/1/loop_wrap = true
-tracks/1/keys = {
-"times": PackedFloat32Array(0),
-"transitions": PackedFloat32Array(1),
-"update": 1,
-"values": [ExtResource("18_8n6c5")]
-}
-tracks/2/type = "value"
-tracks/2/imported = false
-tracks/2/enabled = true
-tracks/2/path = NodePath(".:surface_material_override/0:next_pass:shader_parameter/outline_color")
-tracks/2/interp = 1
-tracks/2/loop_wrap = true
-tracks/2/keys = {
-"times": PackedFloat32Array(0),
-"transitions": PackedFloat32Array(1),
-"update": 0,
-"values": [Color(0, 0.655565, 0.162295, 1)]
-}
-tracks/3/type = "value"
-tracks/3/imported = false
-tracks/3/enabled = true
-tracks/3/path = NodePath(".:surface_material_override/0:next_pass:shader_parameter/outline_width")
-tracks/3/interp = 1
-tracks/3/loop_wrap = true
-tracks/3/keys = {
-"times": PackedFloat32Array(0),
-"transitions": PackedFloat32Array(1),
-"update": 0,
-"values": [3.0]
-}
-
-[sub_resource type="Animation" id="Animation_t64je"]
-resource_name = "unfocus"
-length = 0.001
-tracks/0/type = "value"
-tracks/0/imported = false
-tracks/0/enabled = true
-tracks/0/path = NodePath(".:surface_material_override/0:next_pass")
-tracks/0/interp = 1
-tracks/0/loop_wrap = true
-tracks/0/keys = {
-"times": PackedFloat32Array(0),
-"transitions": PackedFloat32Array(1),
-"update": 1,
-"values": [null]
-}
-
-[sub_resource type="AnimationLibrary" id="AnimationLibrary_breqw"]
-_data = {
-"focus": SubResource("Animation_5hkml"),
-"unfocus": SubResource("Animation_t64je")
-}
-
-[sub_resource type="SphereShape3D" id="SphereShape3D_bp22l"]
-radius = 0.439946
-
-[sub_resource type="Animation" id="Animation_mjrva"]
-length = 0.001
-tracks/0/type = "bezier"
-tracks/0/imported = false
-tracks/0/enabled = true
-tracks/0/path = NodePath("meat:position:x")
-tracks/0/interp = 1
-tracks/0/loop_wrap = true
-tracks/0/keys = {
-"handle_modes": PackedInt32Array(0),
-"points": PackedFloat32Array(0, -0.25, 0, 0.25, 0),
-"times": PackedFloat32Array(0)
-}
-tracks/1/type = "bezier"
-tracks/1/imported = false
-tracks/1/enabled = true
-tracks/1/path = NodePath("meat:position:y")
-tracks/1/interp = 1
-tracks/1/loop_wrap = true
-tracks/1/keys = {
-"handle_modes": PackedInt32Array(0),
-"points": PackedFloat32Array(3.8, -0.25, 0, 0.25, 0),
-"times": PackedFloat32Array(0)
-}
-tracks/2/type = "bezier"
-tracks/2/imported = false
-tracks/2/enabled = true
-tracks/2/path = NodePath("meat:position:z")
-tracks/2/interp = 1
-tracks/2/loop_wrap = true
-tracks/2/keys = {
-"handle_modes": PackedInt32Array(0),
-"points": PackedFloat32Array(0, -0.25, 0, 0.25, 0),
-"times": PackedFloat32Array(0)
-}
-
-[sub_resource type="Animation" id="Animation_s6i8i"]
-resource_name = "up_down"
-length = 2.0
-loop_mode = 2
-tracks/0/type = "bezier"
-tracks/0/imported = false
-tracks/0/enabled = true
-tracks/0/path = NodePath("meat:position:x")
-tracks/0/interp = 1
-tracks/0/loop_wrap = true
-tracks/0/keys = {
-"handle_modes": PackedInt32Array(0, 0),
-"points": PackedFloat32Array(0, -0.25, 0, 0.25, 0, 0, -0.25, 0, 0.25, 0),
-"times": PackedFloat32Array(0, 2)
-}
-tracks/1/type = "bezier"
-tracks/1/imported = false
-tracks/1/enabled = true
-tracks/1/path = NodePath("meat:position:y")
-tracks/1/interp = 1
-tracks/1/loop_wrap = true
-tracks/1/keys = {
-"handle_modes": PackedInt32Array(0, 0),
-"points": PackedFloat32Array(3.5, -0.25, 0, 0.25, 0, 4, -0.25, 0, 0.25, 0),
-"times": PackedFloat32Array(0, 2)
-}
-tracks/2/type = "bezier"
-tracks/2/imported = false
-tracks/2/enabled = true
-tracks/2/path = NodePath("meat:position:z")
-tracks/2/interp = 1
-tracks/2/loop_wrap = true
-tracks/2/keys = {
-"handle_modes": PackedInt32Array(0, 0),
-"points": PackedFloat32Array(0, -0.25, 0, 0.25, 0, 0, -0.25, 0, 0.25, 0),
-"times": PackedFloat32Array(0, 2)
-}
-
-[sub_resource type="AnimationLibrary" id="AnimationLibrary_o3qgg"]
-_data = {
-"RESET": SubResource("Animation_mjrva"),
-"up_down": SubResource("Animation_s6i8i")
-}
-
-[sub_resource type="BoxShape3D" id="BoxShape3D_u747o"]
-size = Vector3(1.18726, 4.2218, 1)
 
 [sub_resource type="BoxShape3D" id="BoxShape3D_dm10v"]
 size = Vector3(1.56062, 5.97403, 0.994914)
@@ -1113,7 +934,7 @@ radius = 30.9224
 [sub_resource type="BoxShape3D" id="BoxShape3D_860h5"]
 size = Vector3(1.61838, 6.03334, 0.972533)
 
-[node name="male_01" type="CharacterBody3D"]
+[node name="male_01" type="CharacterBody3D" groups=["victim"]]
 collision_layer = 16
 collision_mask = 0
 script = ExtResource("1_vy0hk")
@@ -1124,7 +945,7 @@ script = ExtResource("2_cho5i")
 
 [node name="AnimationPlayer" type="AnimationPlayer" parent="male_01"]
 libraries = {
-"": SubResource("AnimationLibrary_t2tv7")
+&"": SubResource("AnimationLibrary_t2tv7")
 }
 
 [node name="effect" type="Node3D" parent="male_01"]
@@ -1191,7 +1012,6 @@ volume_db = -5.0
 
 [node name="Armature" type="Node3D" parent="male_01"]
 transform = Transform3D(0.01, 0, 0, 0, 0, -0.01, 0, 0.01, 0, 0, 0, 0)
-visible = false
 
 [node name="Skeleton3D" type="Skeleton3D" parent="male_01/Armature"]
 transform = Transform3D(3.5, 0, 0, 0, 3.5, 0, 0, 0, 3.5, 0, 0, 0)
@@ -1489,53 +1309,8 @@ skin = SubResource("Skin_2re70")
 
 [node name="exited" type="AnimationPlayer" parent="male_01/Armature/Skeleton3D/Character_Male_01"]
 libraries = {
-"": SubResource("AnimationLibrary_4lmpc")
+&"": SubResource("AnimationLibrary_4lmpc")
 }
-
-[node name="eatting_meat" type="RigidBody3D" parent="male_01"]
-collision_layer = 32
-collision_mask = 0
-freeze_mode = 1
-script = ExtResource("16_c3am6")
-
-[node name="meat" type="RigidBody3D" parent="male_01/eatting_meat"]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 3.8, 0)
-collision_layer = 2
-
-[node name="MeatCubeCell644" type="MeshInstance3D" parent="male_01/eatting_meat/meat"]
-transform = Transform3D(1.3, 0, 0, 0, 1.3, 0, 0, 0, 1.3, 0, 0, 0)
-mesh = ExtResource("4_1h3dl")
-surface_material_override/0 = SubResource("StandardMaterial3D_vrbw4")
-
-[node name="Area3D" type="Area3D" parent="male_01/eatting_meat/meat/MeatCubeCell644"]
-collision_layer = 2
-collision_mask = 0
-script = ExtResource("12_55gj2")
-
-[node name="CollisionShape3D" type="CollisionShape3D" parent="male_01/eatting_meat/meat/MeatCubeCell644/Area3D"]
-shape = SubResource("BoxShape3D_86rvv")
-
-[node name="foc_unfoc" type="AnimationPlayer" parent="male_01/eatting_meat/meat/MeatCubeCell644"]
-libraries = {
-"": SubResource("AnimationLibrary_breqw")
-}
-
-[node name="CollisionShape3D" type="CollisionShape3D" parent="male_01/eatting_meat/meat"]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.0181961, 0.0477647)
-shape = SubResource("SphereShape3D_bp22l")
-
-[node name="move" type="AnimationPlayer" parent="male_01/eatting_meat/meat"]
-root_node = NodePath("../..")
-libraries = {
-"": SubResource("AnimationLibrary_o3qgg")
-}
-
-[node name="AudioStreamPlayer" type="AudioStreamPlayer" parent="male_01/eatting_meat"]
-stream = ExtResource("19_una46")
-
-[node name="CollisionShape3D" type="CollisionShape3D" parent="male_01/eatting_meat"]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.0299072, 2.08305, 0)
-shape = SubResource("BoxShape3D_u747o")
 
 [node name="Kill_Area" type="Area3D" parent="."]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 3.0163, 0)
@@ -1571,15 +1346,9 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 4.14084, 0)
 stream = ExtResource("13_gjiwe")
 max_distance = 15.0
 
-[node name="RayCast3D" type="RayCast3D" parent="."]
-transform = Transform3D(298.374, 0, 0, 0, -6.03217e-08, -30, 0, 1.38, -1.31134e-06, 1.70395e-06, 5.66598, -13.2559)
-enabled = false
-target_position = Vector3(0, 10, 0)
-collision_mask = 8
-debug_shape_custom_color = Color(0.515203, 0.795999, 7.70092e-07, 1)
-debug_shape_thickness = 4
-
 [node name="entity" type="Area3D" parent="."]
+collision_layer = 134217728
+collision_mask = 134217728
 script = ExtResource("14_vkr2x")
 
 [node name="CollisionShape3D" type="CollisionShape3D" parent="entity"]
@@ -1591,13 +1360,41 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 4.13666, 0)
 stream = ExtResource("15_gr0pd")
 max_distance = 25.0
 
-[node name="Camera3D" type="Camera3D" parent="."]
-transform = Transform3D(1, 0, 0, 0, 0.931837, 0.362877, 0, -0.362877, 0.931837, 0, 5.82452, 7.82518)
-current = true
+[node name="RayCast3D" type="RayCast3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, -4.37114e-08, -1, 0, 1, -4.37114e-08, 0, 4.47328, -13.6725)
+enabled = false
+target_position = Vector3(0, 15, 0)
+collision_mask = 8
+debug_shape_thickness = 5
 
-[connection signal="focused" from="male_01/eatting_meat/meat/MeatCubeCell644/Area3D" to="male_01/eatting_meat" method="_on_area_3d_focused"]
-[connection signal="interacted" from="male_01/eatting_meat/meat/MeatCubeCell644/Area3D" to="male_01/eatting_meat" method="_on_area_3d_interacted"]
-[connection signal="unfocused" from="male_01/eatting_meat/meat/MeatCubeCell644/Area3D" to="male_01/eatting_meat" method="_on_area_3d_unfocused"]
+[node name="RayCast3D2" type="RayCast3D" parent="."]
+transform = Transform3D(0.984808, 0.173648, -7.5904e-09, 0, -4.37114e-08, -1, -0.173648, 0.984808, -4.30473e-08, -3.15362, 4.47328, -13.3028)
+enabled = false
+target_position = Vector3(0, 15, 0)
+collision_mask = 8
+debug_shape_thickness = 5
+
+[node name="RayCast3D3" type="RayCast3D" parent="."]
+transform = Transform3D(0.984808, -0.173648, 7.5904e-09, 0, -4.37114e-08, -1, 0.173648, 0.984808, -4.30473e-08, 3.02281, 4.47328, -13.3697)
+enabled = false
+target_position = Vector3(0, 15, 0)
+collision_mask = 8
+debug_shape_thickness = 5
+
+[node name="RayCast3D4" type="RayCast3D" parent="."]
+transform = Transform3D(0.939693, 0.34202, -1.49502e-08, 0, -4.37114e-08, -1, -0.34202, 0.939693, -4.10753e-08, -6.06602, 4.47328, -12.6058)
+enabled = false
+target_position = Vector3(0, 15, 0)
+collision_mask = 8
+debug_shape_thickness = 5
+
+[node name="RayCast3D5" type="RayCast3D" parent="."]
+transform = Transform3D(0.939693, -0.34202, 1.49502e-08, 0, -4.37114e-08, -1, 0.34202, 0.939693, -4.10753e-08, 5.90009, 4.47328, -12.5896)
+enabled = false
+target_position = Vector3(0, 15, 0)
+collision_mask = 8
+debug_shape_thickness = 5
+
 [connection signal="killing_axe" from="Kill_Area" to="male_01" method="_on_kill_area_killing_axe"]
 [connection signal="focused" from="Area3D" to="male_01" method="_on_area_3d_focused"]
 [connection signal="unfocused" from="Area3D" to="male_01" method="_on_area_3d_unfocused"]

@@ -1,9 +1,9 @@
 [gd_scene load_steps=13 format=3 uid="uid://e8eu6d4gd7k6"]
 
-[ext_resource type="Script" path="res://scripts/door_holod_down.gd" id="1_107mj"]
+[ext_resource type="Script" uid="uid://ccfu0ja02ev4k" path="res://scripts/door_holod_down.gd" id="1_107mj"]
 [ext_resource type="ArrayMesh" uid="uid://dpyu7r8yn4o55" path="res://models/room1_Cube_039.res" id="2_nylmm"]
-[ext_resource type="Script" path="res://system/interaction/interactable.gd" id="3_0r018"]
-[ext_resource type="Shader" path="res://shaders/outline.gdshader" id="4_v3adm"]
+[ext_resource type="Script" uid="uid://3ordo8fwp06e" path="res://system/interaction/interactable.gd" id="3_0r018"]
+[ext_resource type="Shader" uid="uid://c6u4ef8x7e81a" path="res://shaders/outline.gdshader" id="4_v3adm"]
 
 [sub_resource type="BoxShape3D" id="BoxShape3D_qi6xw"]
 size = Vector3(1.99603, 1.27563, 2.42041)
@@ -14,7 +14,7 @@ size = Vector3(4.19826, 4.2749, 0.761505)
 [sub_resource type="ShaderMaterial" id="ShaderMaterial_r2cut"]
 render_priority = 0
 shader = ExtResource("4_v3adm")
-shader_parameter/outline_color = null
+shader_parameter/outline_color = Color(0, 0, 0, 1)
 shader_parameter/outline_width = 1.0
 
 [sub_resource type="Animation" id="Animation_t57tk"]
@@ -72,9 +72,9 @@ tracks/0/keys = {
 
 [sub_resource type="AnimationLibrary" id="AnimationLibrary_yqpo2"]
 _data = {
-"RESET": SubResource("Animation_t57tk"),
-"focus": SubResource("Animation_rcqqp"),
-"unfocus": SubResource("Animation_lnnx5")
+&"RESET": SubResource("Animation_t57tk"),
+&"focus": SubResource("Animation_rcqqp"),
+&"unfocus": SubResource("Animation_lnnx5")
 }
 
 [node name="door_holod_down" type="Node3D"]

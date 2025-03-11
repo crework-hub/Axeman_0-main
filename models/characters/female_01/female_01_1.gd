@@ -1,15 +1,19 @@
 extends CharacterBody3D
 
 
-
 var one_time = false
 var one_time2 = false
 var one_time3 = false
 
+@onready var ray_cast_3d: RayCast3D = $RayCast3D
+@onready var ray_cast_3d_2: RayCast3D = $RayCast3D2
+@onready var ray_cast_3d_3: RayCast3D = $RayCast3D3
+@onready var ray_cast_3d_4: RayCast3D = $RayCast3D4
+@onready var ray_cast_3d_5: RayCast3D = $RayCast3D5
+
 
 var state = "idle"
 
-@onready var ray_cast_3d = $RayCast3D
 @export var movement_speed: float = 6.0
 @onready var navigation_agent: NavigationAgent3D = get_node("NavigationAgent3D")
 
@@ -17,6 +21,10 @@ func _ready() -> void:
 	$female_01/Armature/Skeleton3D/Character_Female/exited.play("RESET")
 	await  get_tree().create_timer(2.0, false)
 	$RayCast3D.enabled = true
+	$RayCast3D2.enabled = true
+	$RayCast3D3.enabled = true
+	$RayCast3D4.enabled = true
+	$RayCast3D5.enabled = true
 	navigation_agent.velocity_computed.connect(Callable(_on_velocity_computed))
 
 func set_movement_target(movement_target: Vector3):
@@ -47,13 +55,27 @@ func _on_velocity_computed(safe_velocity: Vector3):
 	move_and_slide()
 
 func _process(delta):
-	#обнаружение игрока
 	if ray_cast_3d.is_colliding():
-		print("colliding")
-		print(ray_cast_3d.get_collider())
 		if "player" in ray_cast_3d.get_collider().get_groups() and state !="run":
 			look()
 			state = "fright"
+	if ray_cast_3d_2.is_colliding():
+		if "player" in ray_cast_3d_2.get_collider().get_groups() and state !="run":
+			look()
+			state = "fright"
+	if ray_cast_3d_3.is_colliding():
+		if "player" in ray_cast_3d_3.get_collider().get_groups() and state !="run":
+			look()
+			state = "fright"
+	if ray_cast_3d_4.is_colliding():
+		if "player" in ray_cast_3d_4.get_collider().get_groups() and state !="run":
+			look()
+			state = "fright"
+	if ray_cast_3d_5.is_colliding():
+		if "player" in ray_cast_3d_5.get_collider().get_groups() and state !="run":
+			look()
+			state = "fright"
+	
 	#стейт машина
 	match state:
 		"idle":
@@ -106,10 +128,13 @@ func _on_entity_focused(visibillity):
 	$Kill_Area.set_deferred("monitoring",false)
 	$Area3D.set_deferred("monitoring",false)
 	$Area3D.set_deferred("monitorable",false)
+	$entity.set_deferred("monitorable",false)
+	$entity.set_deferred("monitoring",false)
 	one_time2 = false
 	state = "idle"
 	$female_01/Armature/Skeleton3D/Character_Female/exited.play("exited")
 	$scream.stop()
 	Global.escapes += 1
 	Global.anyact_victims += 1
+	
 	

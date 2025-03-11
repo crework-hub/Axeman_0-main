@@ -1,9 +1,9 @@
 [gd_scene load_steps=11 format=3 uid="uid://ck8lhroyjcpfs"]
 
 [ext_resource type="ArrayMesh" uid="uid://cndoay1fusmld" path="res://models/AZS/door.res" id="1_c278h"]
-[ext_resource type="Script" path="res://scripts/door_azs.gd" id="1_nbskl"]
-[ext_resource type="Shader" path="res://shaders/outline.gdshader" id="3_vlkxw"]
-[ext_resource type="Script" path="res://system/interaction/interactable.gd" id="4_w7qyv"]
+[ext_resource type="Script" uid="uid://bnqspplkpl3xd" path="res://scripts/door_azs.gd" id="1_nbskl"]
+[ext_resource type="Shader" uid="uid://c6u4ef8x7e81a" path="res://shaders/outline.gdshader" id="3_vlkxw"]
+[ext_resource type="Script" uid="uid://3ordo8fwp06e" path="res://system/interaction/interactable.gd" id="4_w7qyv"]
 
 [sub_resource type="BoxShape3D" id="BoxShape3D_aohrd"]
 size = Vector3(4.45514, 7.7182, 3.33261)
@@ -92,8 +92,8 @@ tracks/1/keys = {
 
 [sub_resource type="AnimationLibrary" id="AnimationLibrary_6mwug"]
 _data = {
-"focus": SubResource("Animation_m2u7p"),
-"unfocus": SubResource("Animation_imlup")
+&"focus": SubResource("Animation_m2u7p"),
+&"unfocus": SubResource("Animation_imlup")
 }
 
 [sub_resource type="BoxShape3D" id="BoxShape3D_86rvv"]

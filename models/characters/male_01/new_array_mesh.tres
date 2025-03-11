@@ -1,6 +1,6 @@
 [gd_resource type="ArrayMesh" load_steps=3 format=4 uid="uid://6s67200vn18m"]
 
-[ext_resource type="Texture2D" uid="uid://c55157nac1ula" path="res://models/characters/male_01/textures/Character_Male_01.png" id="1_6e872"]
+[ext_resource type="Texture2D" uid="uid://cysutmjhold8b" path="res://models/characters/male_01/textures/Character_Male_01.png" id="1_6e872"]
 
 [sub_resource type="StandardMaterial3D" id="StandardMaterial3D_bemrw"]
 resource_name = "Character_Male_01.001"

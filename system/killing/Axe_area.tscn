@@ -1,6 +1,6 @@
 [gd_scene load_steps=3 format=3 uid="uid://d83ndww26b3u"]
 
-[ext_resource type="Script" path="res://system/killing/axe_area.gd" id="1_ak8aa"]
+[ext_resource type="Script" uid="uid://dutubublkotf3" path="res://system/killing/axe_area.gd" id="1_ak8aa"]
 
 [sub_resource type="BoxShape3D" id="BoxShape3D_myh6p"]
 

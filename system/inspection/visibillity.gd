@@ -3,7 +3,7 @@ extends Area3D
 class_name Visibility
 
 var controller: Node3D
-
+	
 func focus(entity: Entity) -> void:
 	entity.focused.emit(self)
 
@@ -15,7 +15,7 @@ func get_closest_focus() -> Entity:
 	var distance: float
 	var closest_distance: float = INF
 	var closest: Entity = null
-
+	
 	for entity in list:
 		distance = entity.global_position.distance_to(global_position)
 

@@ -1,19 +1,19 @@
 [gd_scene load_steps=215 format=4 uid="uid://dxltfhgsit4g0"]
 
 [ext_resource type="PackedScene" uid="uid://c45kvexhypyxj" path="res://models/koshmar/room.gltf" id="1_yldbk"]
-[ext_resource type="Script" path="res://scripts/koshmar.gd" id="2_rxsak"]
+[ext_resource type="Script" uid="uid://cpgdh1frf06hk" path="res://scripts/koshmar.gd" id="2_rxsak"]
 [ext_resource type="PackedScene" uid="uid://cnhnomsvh34gx" path="res://models/koshmar/light.tscn" id="2_th04h"]
-[ext_resource type="Script" path="res://scripts/monster.gd" id="3_cwf68"]
+[ext_resource type="Script" uid="uid://cjqfwaju1j1sh" path="res://scripts/monster.gd" id="3_cwf68"]
 [ext_resource type="Texture2D" uid="uid://vsv4exefmpii" path="res://models/monster/textures/verevka.png" id="3_rsbw0"]
 [ext_resource type="Texture2D" uid="uid://cps81xo62mjl1" path="res://models/monster/textures/monstr_skin.jpg" id="4_heu8r"]
 [ext_resource type="Texture2D" uid="uid://d1mqt5ufge5gb" path="res://models/monster/textures/monst_.png" id="5_6k4l6"]
 [ext_resource type="PackedScene" uid="uid://cmx1ddh7ic0m0" path="res://scenes/player.tscn" id="6_ieg6d"]
-[ext_resource type="Script" path="res://scripts/monster_area.gd" id="7_lpl0i"]
+[ext_resource type="Script" uid="uid://boo8p6x8vx84m" path="res://scripts/monster_area.gd" id="7_lpl0i"]
 [ext_resource type="AudioStream" uid="uid://ngfbrogpxjib" path="res://sounds/bb5a86369a78482.mp3" id="7_wihyd"]
 [ext_resource type="ArrayMesh" uid="uid://dxq62cy2sxe8v" path="res://models/room1_Cube_013.res" id="8_fl0xi"]
 [ext_resource type="Texture2D" uid="uid://b1bhi6k86lo1l" path="res://models/textures/тв2.png" id="9_vq33f"]
 [ext_resource type="Texture2D" uid="uid://de53ibhy5c2lu" path="res://models/textures/тв.png" id="10_th7nm"]
-[ext_resource type="Shader" path="res://shaders/outline.gdshader" id="11_aa6gt"]
+[ext_resource type="Shader" uid="uid://c6u4ef8x7e81a" path="res://shaders/outline.gdshader" id="11_aa6gt"]
 [ext_resource type="AudioStream" uid="uid://11gkad34y6ps" path="res://video/error_tv.ogg" id="12_5p72u"]
 [ext_resource type="AudioStream" uid="uid://b0xsymrgqbnbr" path="res://sounds/projektor-vklyuchili-23660.ogg" id="14_n6506"]
 [ext_resource type="AudioStream" uid="uid://dtcs5nda23eey" path="res://sounds/Amb2.ogg" id="15_4kt6t"]
@@ -31,7 +31,7 @@
 [ext_resource type="Texture2D" uid="uid://845k8hbamo7u" path="res://models/Forest/derevo3.png" id="27_y54gd"]
 [ext_resource type="Texture2D" uid="uid://bq2ho0drxa5ar" path="res://models/Forest/matras.png" id="28_2ka78"]
 [ext_resource type="Texture2D" uid="uid://dyalw6mkqfmia" path="res://models/all_assets/metal_bar/textures/Material_baseColor.png" id="29_3pl5o"]
-[ext_resource type="Texture2D" uid="uid://lxy2no37g4ku" path="res://models/all_assets/cardboard_box/textures/material_baseColor.png" id="29_v5m5p"]
+[ext_resource type="Texture2D" uid="uid://cib78kfh3jogw" path="res://models/all_assets/cardboard_box/textures/material_baseColor.png" id="29_v5m5p"]
 [ext_resource type="Texture2D" uid="uid://b86m5kxnanksh" path="res://models/all_assets/vending_machine/textures/vending_m_baseColor.jpeg" id="30_jjtnj"]
 [ext_resource type="Texture2D" uid="uid://wn8t5lgbg4vi" path="res://models/all_assets/old_furniture/textures/OLD_FURNITURE__02_baseColor.png" id="30_qjvqe"]
 [ext_resource type="PackedScene" uid="uid://ullou38xdr1n" path="res://models/holodos.gltf" id="31_5u5oj"]
@@ -53,12 +53,12 @@
 [ext_resource type="Texture2D" uid="uid://n0yi0uyrh087" path="res://models/all_assets/fence2/textures/ambientCG_Metal024_1K_JPG_normal.jpeg" id="50_hxfy1"]
 [ext_resource type="Texture2D" uid="uid://dgyl2nm7mi48i" path="res://models/all_assets/fence2/textures/Material.005_baseColor.png" id="51_s3ybr"]
 [ext_resource type="Texture2D" uid="uid://c57xrcwiiri2" path="res://models/all_assets/dead_body/textures/DeadBodyInBag_baseColor.png" id="52_pv6g1"]
-[ext_resource type="Script" path="res://scripts/exit.gd" id="53_ipogh"]
-[ext_resource type="Script" path="res://scripts/light1_nightmare.gd" id="54_cnej7"]
-[ext_resource type="Script" path="res://scripts/light2_nightmare.gd" id="55_o3y1p"]
-[ext_resource type="Script" path="res://scripts/light3_nightmare.gd" id="56_ba8xy"]
-[ext_resource type="Script" path="res://scripts/light4_nightmare.gd" id="57_aipy2"]
-[ext_resource type="Script" path="res://scripts/light5_nightmare.gd" id="58_khk1m"]
+[ext_resource type="Script" uid="uid://buc0w1occ70o4" path="res://scripts/exit.gd" id="53_ipogh"]
+[ext_resource type="Script" uid="uid://dxyella1skl6" path="res://scripts/light1_nightmare.gd" id="54_cnej7"]
+[ext_resource type="Script" uid="uid://dlg70yo4pdbux" path="res://scripts/light2_nightmare.gd" id="55_o3y1p"]
+[ext_resource type="Script" uid="uid://n0vsl0gi1et0" path="res://scripts/light3_nightmare.gd" id="56_ba8xy"]
+[ext_resource type="Script" uid="uid://b40rn765frw6p" path="res://scripts/light4_nightmare.gd" id="57_aipy2"]
+[ext_resource type="Script" uid="uid://cggv0s4mepo3m" path="res://scripts/light5_nightmare.gd" id="58_khk1m"]
 
 [sub_resource type="ProceduralSkyMaterial" id="ProceduralSkyMaterial_n8yqb"]
 sky_horizon_color = Color(0.64625, 0.65575, 0.67075, 1)
@@ -4166,15 +4166,15 @@ tracks/60/keys = PackedFloat32Array(0, 1, 1.55134e-06, 5.73755, 1.14454e-05)
 
 [sub_resource type="AnimationLibrary" id="AnimationLibrary_wdhc6"]
 _data = {
-"Armature_001|mixamo_com|Layer0_001": SubResource("Animation_f8nw0"),
-"Armature|mixamo_com|Layer0": SubResource("Animation_7wk56"),
-"Armature|mixamo_com|Layer0_001": SubResource("Animation_7ro5n"),
-"Armature|mixamo_com|Layer0_002": SubResource("Animation_dfssw"),
-"crawl": SubResource("Animation_skj0v"),
-"dance": SubResource("Animation_mtu88"),
-"dead": SubResource("Animation_4pvp1"),
-"hanged_himself": SubResource("Animation_2f50q"),
-"tpose": SubResource("Animation_ydc8k")
+&"Armature_001|mixamo_com|Layer0_001": SubResource("Animation_f8nw0"),
+&"Armature|mixamo_com|Layer0": SubResource("Animation_7wk56"),
+&"Armature|mixamo_com|Layer0_001": SubResource("Animation_7ro5n"),
+&"Armature|mixamo_com|Layer0_002": SubResource("Animation_dfssw"),
+&"crawl": SubResource("Animation_skj0v"),
+&"dance": SubResource("Animation_mtu88"),
+&"dead": SubResource("Animation_4pvp1"),
+&"hanged_himself": SubResource("Animation_2f50q"),
+&"tpose": SubResource("Animation_ydc8k")
 }
 
 [sub_resource type="BoxShape3D" id="BoxShape3D_64xjw"]
@@ -4389,7 +4389,7 @@ shadow_mesh = SubResource("ArrayMesh_ohgl3")
 [sub_resource type="ShaderMaterial" id="ShaderMaterial_ig2ph"]
 render_priority = 0
 shader = ExtResource("11_aa6gt")
-shader_parameter/outline_color = null
+shader_parameter/outline_color = Color(0, 0, 0, 1)
 shader_parameter/outline_width = 1.0
 
 [sub_resource type="StandardMaterial3D" id="StandardMaterial3D_sd8lx"]
@@ -4481,8 +4481,8 @@ tracks/2/keys = {
 
 [sub_resource type="AnimationLibrary" id="AnimationLibrary_3re0l"]
 _data = {
-"RESET": SubResource("Animation_51o1v"),
-"camera_move": SubResource("Animation_negk8")
+&"RESET": SubResource("Animation_51o1v"),
+&"camera_move": SubResource("Animation_negk8")
 }
 
 [sub_resource type="Animation" id="Animation_pxpy3"]
@@ -4558,9 +4558,9 @@ tracks/0/keys = {
 
 [sub_resource type="AnimationLibrary" id="AnimationLibrary_heifc"]
 _data = {
-"RESET": SubResource("Animation_pxpy3"),
-"hide": SubResource("Animation_144xx"),
-"show": SubResource("Animation_hls0n")
+&"RESET": SubResource("Animation_pxpy3"),
+&"hide": SubResource("Animation_144xx"),
+&"show": SubResource("Animation_hls0n")
 }
 
 [sub_resource type="BoxShape3D" id="BoxShape3D_rdr1g"]
@@ -4942,8 +4942,8 @@ tracks/0/keys = {
 
 [sub_resource type="AnimationLibrary" id="AnimationLibrary_bmhf2"]
 _data = {
-"RESET": SubResource("Animation_7juga"),
-"on_off": SubResource("Animation_iu1f5")
+&"RESET": SubResource("Animation_7juga"),
+&"on_off": SubResource("Animation_iu1f5")
 }
 
 [sub_resource type="StandardMaterial3D" id="StandardMaterial3D_mr8hx"]

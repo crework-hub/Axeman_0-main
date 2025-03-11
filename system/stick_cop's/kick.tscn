@@ -1,6 +1,6 @@
 [gd_scene load_steps=3 format=3 uid="uid://daqygjmnt51ha"]
 
-[ext_resource type="Script" path="res://system/stick_cop's/kick.gd" id="1_jien1"]
+[ext_resource type="Script" uid="uid://cehbqbrjwehti" path="res://system/stick_cop's/kick.gd" id="1_jien1"]
 
 [sub_resource type="BoxShape3D" id="BoxShape3D_l5msx"]
 

@@ -1,6 +1,6 @@
 [gd_scene load_steps=16 format=3 uid="uid://c81hj2qqxvj1v"]
 
-[ext_resource type="Script" path="res://scripts/meats.gd" id="1_lra0g"]
+[ext_resource type="Script" uid="uid://cy3w12rfunb06" path="res://scripts/meats.gd" id="1_lra0g"]
 [ext_resource type="ArrayMesh" uid="uid://dbhvukg8sjmu7" path="res://models/yummy/meat_Cube_cell_644.res" id="2_8uub6"]
 [ext_resource type="ArrayMesh" uid="uid://mei7qdb77esm" path="res://models/yummy/pozvonochnik_Cube.res" id="3_rpo5i"]
 [ext_resource type="ArrayMesh" uid="uid://bl827wkje4p2p" path="res://models/yummy/serdce_Cube.res" id="4_nbd5f"]

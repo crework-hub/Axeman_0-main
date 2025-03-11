@@ -53,6 +53,8 @@ var head_bobbing_current_intensity = 0.0
 var axe_bobbing_current_intensity = 0.0
 
 func _ready():
+	RID($".")
+	print($".")
 	Global.health = 4
 	$head/eyes/shake_camera/Camera3D/crosshair/Task.hide()
 	$head/eyes/shake_camera/Camera3D/crosshair/kills.hide()
@@ -79,7 +81,6 @@ func Animation_end():
 	Global.player_blocking = false
  
 func _process(delta):
-	
 	if Global.kills == 1:
 		$madness.volume_db = -35
 	if Global.kills == 2:

@@ -1,6 +1,6 @@
 [gd_scene load_steps=3 format=3 uid="uid://baknj37tahf4g"]
 
-[ext_resource type="Script" path="res://system/killing/kill_area.gd" id="1_sdfcs"]
+[ext_resource type="Script" uid="uid://6kaj0bkftqhg" path="res://system/killing/kill_area.gd" id="1_sdfcs"]
 
 [sub_resource type="BoxShape3D" id="BoxShape3D_fxkip"]
 size = Vector3(0.707031, 1.26453, 0.358826)

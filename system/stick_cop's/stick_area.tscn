@@ -1,6 +1,6 @@
 [gd_scene load_steps=3 format=3 uid="uid://d1uj4rtqp7q57"]
 
-[ext_resource type="Script" path="res://system/stick_cop's/stick_area.gd" id="1_kvxf7"]
+[ext_resource type="Script" uid="uid://bc7mu84dbkqid" path="res://system/stick_cop's/stick_area.gd" id="1_kvxf7"]
 
 [sub_resource type="BoxShape3D" id="BoxShape3D_34mry"]
 size = Vector3(8.85886, 108.713, 20.7225)

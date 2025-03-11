@@ -1,6 +1,5 @@
 extends Node3D
 
-var heal_meat = false
 # Called when the node enters the scene tree for the first time.
 func _ready():
 	pass # Replace with function body.
@@ -9,16 +8,17 @@ func _ready():
 # Called every frame. 'delta' is the elapsed time since the previous frame.
 func _process(delta):
 	if is_in_group("kill1") and Global.player_kill == true:
-		heal_meat = true
 		$Armature.hide()
-	if Global.health == 4:
-		heal_meat = false
 	if is_in_group("kill1"):
 		$"..".movement_speed = 0
 		$"../scream".stop()
 		$"../fright".stop()
 		$"..".state = "idle"
 		$"../RayCast3D".enabled = false
+		$"../RayCast3D2".enabled = false
+		$"../RayCast3D3".enabled = false
+		$"../RayCast3D4".enabled = false
+		$"../RayCast3D5".enabled = false
 		$"../Kill_Area".set_deferred("monitorable",false)
 		$"../Kill_Area".set_deferred("monitoring",false)
 		$"../Area3D".set_deferred("monitoring",false)

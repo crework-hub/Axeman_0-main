@@ -1,6 +1,6 @@
 [gd_scene load_steps=4 format=3 uid="uid://cci8up0kjlcrr"]
 
-[ext_resource type="Script" path="res://scripts/meat.gd" id="1_iboin"]
+[ext_resource type="Script" uid="uid://boyxpmflbcvev" path="res://scripts/meat.gd" id="1_iboin"]
 [ext_resource type="ArrayMesh" uid="uid://dbhvukg8sjmu7" path="res://models/yummy/meat_Cube_cell_644.res" id="1_rss5t"]
 
 [sub_resource type="SphereShape3D" id="SphereShape3D_bp22l"]

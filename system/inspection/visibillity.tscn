@@ -1,6 +1,6 @@
 [gd_scene load_steps=3 format=3 uid="uid://weelynkpyew5"]
 
-[ext_resource type="Script" path="res://system/inspection/visibillity.gd" id="1_xvlxu"]
+[ext_resource type="Script" uid="uid://cbagk5e2gu033" path="res://system/inspection/visibillity.gd" id="1_xvlxu"]
 
 [sub_resource type="BoxShape3D" id="BoxShape3D_yvbg1"]
 

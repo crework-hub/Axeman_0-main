@@ -15,7 +15,11 @@ func _process(delta):
 		$"../scream".stop()
 		$"../fright".stop()
 		$"..".state = "idle"
-		$"../RayCast3D".hide()
+		$"../RayCast3D".enabled = false
+		$"../RayCast3D2".enabled = false
+		$"../RayCast3D3".enabled = false
+		$"../RayCast3D4".enabled = false
+		$"../RayCast3D5".enabled = false
 		$"../Kill_Area".set_deferred("monitorable",false)
 		$"../Kill_Area".set_deferred("monitoring",false)
 		$"../Area3D".set_deferred("monitoring",false)

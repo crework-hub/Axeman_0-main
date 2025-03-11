@@ -1,9 +1,9 @@
 [gd_scene load_steps=12 format=3 uid="uid://duueof1qo10qk"]
 
-[ext_resource type="Script" path="res://scripts/door.gd" id="1_xeyoy"]
+[ext_resource type="Script" uid="uid://b4c3jl3nywf01" path="res://scripts/door.gd" id="1_xeyoy"]
 [ext_resource type="ArrayMesh" uid="uid://dr05bllmy0xo1" path="res://models/room1_Plane_007.res" id="2_b4usy"]
-[ext_resource type="Script" path="res://system/interaction/interactable.gd" id="3_eq5kq"]
-[ext_resource type="Shader" path="res://shaders/outline.gdshader" id="4_elr5h"]
+[ext_resource type="Script" uid="uid://3ordo8fwp06e" path="res://system/interaction/interactable.gd" id="3_eq5kq"]
+[ext_resource type="Shader" uid="uid://c6u4ef8x7e81a" path="res://shaders/outline.gdshader" id="4_elr5h"]
 
 [sub_resource type="BoxShape3D" id="BoxShape3D_b633b"]
 size = Vector3(31.6587, 3.00543, 11.8992)
@@ -66,9 +66,9 @@ tracks/0/keys = {
 
 [sub_resource type="AnimationLibrary" id="AnimationLibrary_comjn"]
 _data = {
-"RESET": SubResource("Animation_vgdax"),
-"focus": SubResource("Animation_wgogj"),
-"unfocus": SubResource("Animation_2o6ph")
+&"RESET": SubResource("Animation_vgdax"),
+&"focus": SubResource("Animation_wgogj"),
+&"unfocus": SubResource("Animation_2o6ph")
 }
 
 [node name="door_holod_up" type="Node3D"]

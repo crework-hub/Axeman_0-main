@@ -2,7 +2,7 @@
 
 [ext_resource type="PackedScene" uid="uid://b3ey7f3hqlnqh" path="res://models/room1.gltf" id="1_7fcwa"]
 [ext_resource type="Texture2D" uid="uid://7b118mf6ytfa" path="res://models/textures/mag3.png" id="2_a5t1r"]
-[ext_resource type="Script" path="res://scripts/main_room.gd" id="2_ph0uq"]
+[ext_resource type="Script" uid="uid://cjrrx8djtgijr" path="res://scripts/main_room.gd" id="2_ph0uq"]
 [ext_resource type="Texture2D" uid="uid://7ppec8f4pck6" path="res://models/textures/keramika.png" id="3_lilld"]
 [ext_resource type="Texture2D" uid="uid://c6n8ocjtllpak" path="res://models/textures/wall.png" id="3_t5j1j"]
 [ext_resource type="Texture2D" uid="uid://d4msxg0d0o3ud" path="res://models/textures/mag.png" id="4_etohu"]
@@ -15,11 +15,11 @@
 [ext_resource type="PackedScene" uid="uid://e8eu6d4gd7k6" path="res://scenes/door_holod_down.tscn" id="13_31vxh"]
 [ext_resource type="AudioStream" uid="uid://3bxr517hug3y" path="res://sounds/zvuk-rabotajuschego-holodilnika.ogg" id="13_t3bqh"]
 [ext_resource type="PackedScene" uid="uid://cmx1ddh7ic0m0" path="res://scenes/player.tscn" id="15_3e3r2"]
-[ext_resource type="Script" path="res://scripts/camera_tv.gd" id="15_y8yjp"]
-[ext_resource type="Script" path="res://scripts/cassete_1.gd" id="16_beakd"]
+[ext_resource type="Script" uid="uid://brol3kv1083ux" path="res://scripts/camera_tv.gd" id="15_y8yjp"]
+[ext_resource type="Script" uid="uid://car17lo2tygoj" path="res://scripts/cassete_1.gd" id="16_beakd"]
 [ext_resource type="PackedScene" uid="uid://com3orfv5obq5" path="res://scenes/TV.tscn" id="17_ifxkm"]
 [ext_resource type="PackedScene" uid="uid://ullou38xdr1n" path="res://models/holodos.gltf" id="19_7hmhh"]
-[ext_resource type="Script" path="res://scripts/cassete_1_animation.gd" id="19_ckbkb"]
+[ext_resource type="Script" uid="uid://dsfncfknu2ntk" path="res://scripts/cassete_1_animation.gd" id="19_ckbkb"]
 [ext_resource type="ArrayMesh" uid="uid://dfxr63jckcls" path="res://models/all_assets/cassete's/CASSETE_FOREST_cassete_2.res" id="19_jqf8m"]
 [ext_resource type="AudioStream" uid="uid://cv3vgxo8njvn3" path="res://sounds/Ambient_reverb.mp3" id="21_440qp"]
 [ext_resource type="PackedScene" uid="uid://rbowmrrml2fr" path="res://models/tomato.gltf" id="22_1ea2y"]
@@ -27,8 +27,8 @@
 [ext_resource type="AudioStream" uid="uid://bftx1jjqxkbxb" path="res://sounds/416986-161_room_tone-attick-rain_on_roof_window-building_9th_floor-suburbs.mp3" id="26_3wqvy"]
 [ext_resource type="Texture2D" uid="uid://c57xrcwiiri2" path="res://models/all_assets/dead_body/textures/DeadBodyInBag_baseColor.png" id="27_hr470"]
 [ext_resource type="ArrayMesh" uid="uid://ba1e7m23xlrao" path="res://models/all_assets/cassete's/CASSETE_AZS_cassete_1.res" id="27_nb7ci"]
-[ext_resource type="Script" path="res://scripts/cassete_2.gd" id="28_6m686"]
-[ext_resource type="Script" path="res://scripts/cassete_2_animation.gd" id="29_xwack"]
+[ext_resource type="Script" uid="uid://caq38843u35fr" path="res://scripts/cassete_2.gd" id="28_6m686"]
+[ext_resource type="Script" uid="uid://cwypkgausan82" path="res://scripts/cassete_2_animation.gd" id="29_xwack"]
 [ext_resource type="AudioStream" uid="uid://cs70m6d0lmhpm" path="res://sounds/cartoon-drum-bass-01.mp3" id="30_ydiqy"]
 
 [sub_resource type="ProceduralSkyMaterial" id="ProceduralSkyMaterial_n31dl"]
@@ -87,8 +87,8 @@ tracks/0/keys = {
 
 [sub_resource type="AnimationLibrary" id="AnimationLibrary_scxdq"]
 _data = {
-"0": SubResource("Animation_n5lo7"),
-"1": SubResource("Animation_kwh60")
+&"0": SubResource("Animation_n5lo7"),
+&"1": SubResource("Animation_kwh60")
 }
 
 [sub_resource type="BoxShape3D" id="BoxShape3D_gfsql"]
@@ -341,8 +341,8 @@ tracks/0/keys = {
 
 [sub_resource type="AnimationLibrary" id="AnimationLibrary_fm7ih"]
 _data = {
-"off": SubResource("Animation_qmqkn"),
-"on": SubResource("Animation_l4vyn")
+&"off": SubResource("Animation_qmqkn"),
+&"on": SubResource("Animation_l4vyn")
 }
 
 [sub_resource type="StandardMaterial3D" id="StandardMaterial3D_w7clx"]
@@ -403,9 +403,9 @@ tracks/0/keys = {
 
 [sub_resource type="AnimationLibrary" id="AnimationLibrary_8mj6r"]
 _data = {
-"RESET": SubResource("Animation_8n1ni"),
-"off": SubResource("Animation_0gyq0"),
-"on": SubResource("Animation_kvxb5")
+&"RESET": SubResource("Animation_8n1ni"),
+&"off": SubResource("Animation_0gyq0"),
+&"on": SubResource("Animation_kvxb5")
 }
 
 [sub_resource type="Animation" id="Animation_0sylt"]
@@ -735,10 +735,10 @@ tracks/1/keys = {
 
 [sub_resource type="AnimationLibrary" id="AnimationLibrary_747ng"]
 _data = {
-"RESET": SubResource("Animation_0sylt"),
-"move_to_tv": SubResource("Animation_3iv16"),
-"move_to_tv2": SubResource("Animation_3ldoq"),
-"stay": SubResource("Animation_hbmvy")
+&"RESET": SubResource("Animation_0sylt"),
+&"move_to_tv": SubResource("Animation_3iv16"),
+&"move_to_tv2": SubResource("Animation_3ldoq"),
+&"stay": SubResource("Animation_hbmvy")
 }
 
 [sub_resource type="BoxShape3D" id="BoxShape3D_j61do"]
@@ -1094,11 +1094,11 @@ tracks/5/keys = {
 
 [sub_resource type="AnimationLibrary" id="AnimationLibrary_muxog"]
 _data = {
-"RESET": SubResource("Animation_nmn4t"),
-"choise": SubResource("Animation_tkx83"),
-"insert_1": SubResource("Animation_uqn08"),
-"lay": SubResource("Animation_vuk8d"),
-"not_choise": SubResource("Animation_p7ul7")
+&"RESET": SubResource("Animation_nmn4t"),
+&"choise": SubResource("Animation_tkx83"),
+&"insert_1": SubResource("Animation_uqn08"),
+&"lay": SubResource("Animation_vuk8d"),
+&"not_choise": SubResource("Animation_p7ul7")
 }
 
 [sub_resource type="StandardMaterial3D" id="StandardMaterial3D_cwrkw"]
@@ -1478,11 +1478,11 @@ tracks/5/keys = {
 
 [sub_resource type="AnimationLibrary" id="AnimationLibrary_5jq8u"]
 _data = {
-"RESET": SubResource("Animation_56vj3"),
-"choise": SubResource("Animation_740t1"),
-"insert_1": SubResource("Animation_i54uv"),
-"lay": SubResource("Animation_g538r"),
-"not_choise": SubResource("Animation_rqtuo")
+&"RESET": SubResource("Animation_56vj3"),
+&"choise": SubResource("Animation_740t1"),
+&"insert_1": SubResource("Animation_i54uv"),
+&"lay": SubResource("Animation_g538r"),
+&"not_choise": SubResource("Animation_rqtuo")
 }
 
 [node name="room1" instance=ExtResource("1_7fcwa")]
@@ -1515,7 +1515,7 @@ shape = SubResource("BoxShape3D_5jqaj")
 
 [node name="rotting" type="AnimationPlayer" parent="Cube_002" index="1"]
 libraries = {
-"": SubResource("AnimationLibrary_scxdq")
+&"": SubResource("AnimationLibrary_scxdq")
 }
 
 [node name="StaticBody3D" type="StaticBody3D" parent="Cube_019" index="0"]
@@ -1566,7 +1566,7 @@ surface_material_override/1 = SubResource("StandardMaterial3D_yyjpl")
 
 [node name="switch" type="AnimationPlayer" parent="Cube_010" index="0"]
 libraries = {
-"": SubResource("AnimationLibrary_fm7ih")
+&"": SubResource("AnimationLibrary_fm7ih")
 }
 
 [node name="Cube" parent="." index="15"]
@@ -1618,7 +1618,7 @@ max_distance = 10.0
 
 [node name="sound" type="AnimationPlayer" parent="holodos/sound" index="0"]
 libraries = {
-"": SubResource("AnimationLibrary_8mj6r")
+&"": SubResource("AnimationLibrary_8mj6r")
 }
 
 [node name="player" parent="." index="22" instance=ExtResource("15_3e3r2")]
@@ -1633,7 +1633,7 @@ script = ExtResource("15_y8yjp")
 
 [node name="move" type="AnimationPlayer" parent="camera_tv" index="1"]
 libraries = {
-"": SubResource("AnimationLibrary_747ng")
+&"": SubResource("AnimationLibrary_747ng")
 }
 
 [node name="Control" type="Control" parent="camera_tv" index="2"]
@@ -1673,7 +1673,7 @@ shape = SubResource("BoxShape3D_j61do")
 [node name="cassete_1" type="AnimationPlayer" parent="cassete_1" index="1"]
 root_node = NodePath(".")
 libraries = {
-"": SubResource("AnimationLibrary_muxog")
+&"": SubResource("AnimationLibrary_muxog")
 }
 script = ExtResource("19_ckbkb")
 
@@ -1728,7 +1728,7 @@ shape = SubResource("BoxShape3D_j61do")
 
 [node name="cassete_2" type="AnimationPlayer" parent="cassete_2" index="1"]
 libraries = {
-"": SubResource("AnimationLibrary_5jq8u")
+&"": SubResource("AnimationLibrary_5jq8u")
 }
 script = ExtResource("29_xwack")
 

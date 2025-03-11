@@ -1,8 +1,8 @@
 [gd_scene load_steps=5 format=3 uid="uid://ci8q37eskot3f"]
 
-[ext_resource type="Script" path="res://scripts/axe.gd" id="1_48i0r"]
-[ext_resource type="ArrayMesh" uid="uid://c24ngiak4odud" path="res://models/main_menu_Cube_002.res" id="1_hewf2"]
-[ext_resource type="Script" path="res://system/interaction/interactable.gd" id="3_s2uxq"]
+[ext_resource type="Script" uid="uid://ds1y1ftbl8r0q" path="res://scripts/axe.gd" id="1_48i0r"]
+[ext_resource type="ArrayMesh" uid="uid://b11l6ql45t4qe" path="res://models/main_menu_Cube_002.res" id="1_hewf2"]
+[ext_resource type="Script" uid="uid://3ordo8fwp06e" path="res://system/interaction/interactable.gd" id="3_s2uxq"]
 
 [sub_resource type="BoxShape3D" id="BoxShape3D_86rvv"]
 size = Vector3(3.41664, 0.169796, 1.08837)

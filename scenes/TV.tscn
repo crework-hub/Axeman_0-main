@@ -1,11 +1,11 @@
 [gd_scene load_steps=36 format=4 uid="uid://com3orfv5obq5"]
 
-[ext_resource type="Script" path="res://scripts/TV.gd" id="1_0c4xk"]
+[ext_resource type="Script" uid="uid://c02sqctxyneor" path="res://scripts/TV.gd" id="1_0c4xk"]
 [ext_resource type="Texture2D" uid="uid://b1bhi6k86lo1l" path="res://models/textures/тв2.png" id="1_hjr6p"]
 [ext_resource type="Texture2D" uid="uid://de53ibhy5c2lu" path="res://models/textures/тв.png" id="2_mxg72"]
-[ext_resource type="Shader" path="res://shaders/outline.gdshader" id="4_1t2p2"]
-[ext_resource type="Script" path="res://system/interaction/interactable.gd" id="4_wjymg"]
-[ext_resource type="Script" path="res://scripts/VideoStreamPlayer.gd" id="5_n3ffy"]
+[ext_resource type="Shader" uid="uid://c6u4ef8x7e81a" path="res://shaders/outline.gdshader" id="4_1t2p2"]
+[ext_resource type="Script" uid="uid://3ordo8fwp06e" path="res://system/interaction/interactable.gd" id="4_wjymg"]
+[ext_resource type="Script" uid="uid://to6j5y5protx" path="res://scripts/VideoStreamPlayer.gd" id="5_n3ffy"]
 
 [sub_resource type="BoxShape3D" id="BoxShape3D_5tk0i"]
 size = Vector3(2.2052, 2.3847, 2.60602)
@@ -418,9 +418,9 @@ tracks/5/keys = {
 
 [sub_resource type="AnimationLibrary" id="AnimationLibrary_ypbwu"]
 _data = {
-"RESET": SubResource("Animation_dcl7o"),
-"insert": SubResource("Animation_alreo"),
-"not_insert": SubResource("Animation_uli2l")
+&"RESET": SubResource("Animation_dcl7o"),
+&"insert": SubResource("Animation_alreo"),
+&"not_insert": SubResource("Animation_uli2l")
 }
 
 [sub_resource type="Animation" id="Animation_2ksjd"]
@@ -472,9 +472,9 @@ tracks/0/keys = {
 
 [sub_resource type="AnimationLibrary" id="AnimationLibrary_65sad"]
 _data = {
-"RESET": SubResource("Animation_2ksjd"),
-"focus": SubResource("Animation_2gnta"),
-"unfocus": SubResource("Animation_xlne8")
+&"RESET": SubResource("Animation_2ksjd"),
+&"focus": SubResource("Animation_2gnta"),
+&"unfocus": SubResource("Animation_xlne8")
 }
 
 [node name="TV" type="Area3D"]

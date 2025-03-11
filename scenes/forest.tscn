@@ -2,7 +2,7 @@
 
 [ext_resource type="PackedScene" uid="uid://bsnbl2qx4b7y2" path="res://models/Forest/FOREST.gltf" id="1_36f8b"]
 [ext_resource type="PackedScene" uid="uid://cmx1ddh7ic0m0" path="res://scenes/player.tscn" id="2_4213m"]
-[ext_resource type="Script" path="res://scripts/forest.gd" id="2_k3cyg"]
+[ext_resource type="Script" uid="uid://d0lnap6276ka4" path="res://scripts/forest.gd" id="2_k3cyg"]
 [ext_resource type="Texture2D" uid="uid://dmhquox3uq76n" path="res://models/Forest/grass.png" id="3_djv1x"]
 [ext_resource type="Texture2D" uid="uid://845k8hbamo7u" path="res://models/Forest/derevo3.png" id="4_em3hh"]
 [ext_resource type="AudioStream" uid="uid://cx020m08buqxc" path="res://sounds/Amb_morn.mp3" id="6_xnhjv"]
@@ -10,16 +10,16 @@
 [ext_resource type="Texture2D" uid="uid://dkapwga4rrv5t" path="res://models/Forest/derevo2.png" id="8_y5gol"]
 [ext_resource type="PackedScene" uid="uid://ci8q37eskot3f" path="res://scenes/axe.tscn" id="9_pnnds"]
 [ext_resource type="Texture2D" uid="uid://csnlm3q6wkgf" path="res://models/characters/textures/Character_Male_baseColor.png" id="10_5hyk2"]
-[ext_resource type="Script" path="res://scripts/male.gd" id="10_pjwxw"]
-[ext_resource type="Script" path="res://scripts/meats.gd" id="13_tblrh"]
+[ext_resource type="Script" uid="uid://cpxw0xayrj7r1" path="res://scripts/male.gd" id="10_pjwxw"]
+[ext_resource type="Script" uid="uid://cy3w12rfunb06" path="res://scripts/meats.gd" id="13_tblrh"]
 [ext_resource type="ArrayMesh" uid="uid://dbhvukg8sjmu7" path="res://models/yummy/meat_Cube_cell_644.res" id="14_he0mb"]
-[ext_resource type="Script" path="res://system/killing/kill_area.gd" id="14_uwspp"]
+[ext_resource type="Script" uid="uid://6kaj0bkftqhg" path="res://system/killing/kill_area.gd" id="14_uwspp"]
 [ext_resource type="ArrayMesh" uid="uid://mei7qdb77esm" path="res://models/yummy/pozvonochnik_Cube.res" id="15_vm3yv"]
 [ext_resource type="ArrayMesh" uid="uid://bl827wkje4p2p" path="res://models/yummy/serdce_Cube.res" id="16_k1xk6"]
 [ext_resource type="ArrayMesh" uid="uid://c5r2s6fid5oj1" path="res://models/yummy/pechen_Cube.res" id="17_13yv6"]
 [ext_resource type="AudioStream" uid="uid://glyr6thjqm81" path="res://sounds/vyitekayaschaya-krov-s-kishkami_kxB4GWwc.ogg" id="18_55iy1"]
 [ext_resource type="AudioStream" uid="uid://ba1v0krgrv4r" path="res://sounds/sound-18996_dyKi0wsR.ogg" id="19_ireyg"]
-[ext_resource type="Script" path="res://system/interaction/interactable.gd" id="20_rpfvo"]
+[ext_resource type="Script" uid="uid://3ordo8fwp06e" path="res://system/interaction/interactable.gd" id="20_rpfvo"]
 
 [sub_resource type="Environment" id="Environment_oxxsw"]
 background_mode = 1
@@ -607,7 +607,7 @@ tracks/45/keys = PackedFloat32Array(0, 1, -1.94376e-06, 1.14376e-07, -1.79086e-0
 
 [sub_resource type="AnimationLibrary" id="AnimationLibrary_1ta66"]
 _data = {
-"mixamo_com": SubResource("Animation_m3203")
+&"mixamo_com": SubResource("Animation_m3203")
 }
 
 [sub_resource type="BoxShape3D" id="BoxShape3D_fxkip"]
@@ -707,6 +707,7 @@ emission_ring_axis = Vector3(0, 0, 1)
 emission_ring_height = 1.0
 emission_ring_radius = 1.0
 emission_ring_inner_radius = 0.0
+emission_ring_cone_angle = 90.0
 velocity_pivot = Vector3(0, 0.2, 0)
 orbit_velocity_min = 9.49949e-08
 orbit_velocity_max = 1.862
@@ -813,8 +814,8 @@ tracks/0/keys = {
 
 [sub_resource type="AnimationLibrary" id="AnimationLibrary_b1gqa"]
 _data = {
-"RESET": SubResource("Animation_vm3pq"),
-"go_to_nughtmare": SubResource("Animation_p443u")
+&"RESET": SubResource("Animation_vm3pq"),
+&"go_to_nughtmare": SubResource("Animation_p443u")
 }
 
 [sub_resource type="Animation" id="Animation_3vdy0"]
@@ -837,7 +838,7 @@ tracks/0/keys = {
 
 [sub_resource type="AnimationLibrary" id="AnimationLibrary_utoam"]
 _data = {
-"location_end": SubResource("Animation_3vdy0")
+&"location_end": SubResource("Animation_3vdy0")
 }
 
 [node name="FOREST" instance=ExtResource("1_36f8b")]

@@ -1,6 +1,6 @@
 [gd_scene load_steps=3 format=3 uid="uid://g4ebtvbm6j1y"]
 
-[ext_resource type="Script" path="res://system/Killing/kill.gd" id="1_2il28"]
+[ext_resource type="Script" uid="uid://cplbnifyl2uxo" path="res://system/killing/kill.gd" id="1_2il28"]
 
 [sub_resource type="BoxShape3D" id="BoxShape3D_mb612"]
 

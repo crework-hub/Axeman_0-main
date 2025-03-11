@@ -1,16 +1,16 @@
 [gd_scene load_steps=24 format=3 uid="uid://cagfprpnibp5k"]
 
 [ext_resource type="PackedScene" uid="uid://bm4c4x6o6tfeq" path="res://models/characters/cop_anim/cop_with_stick/cop_with_stick.gltf" id="1_0qg2j"]
-[ext_resource type="Script" path="res://scripts/meats.gd" id="2_303wp"]
+[ext_resource type="Script" uid="uid://cy3w12rfunb06" path="res://scripts/meats.gd" id="2_303wp"]
 [ext_resource type="ArrayMesh" uid="uid://dbhvukg8sjmu7" path="res://models/yummy/meat_Cube_cell_644.res" id="3_rkgkm"]
 [ext_resource type="ArrayMesh" uid="uid://mei7qdb77esm" path="res://models/yummy/pozvonochnik_Cube.res" id="4_w0yow"]
 [ext_resource type="ArrayMesh" uid="uid://bl827wkje4p2p" path="res://models/yummy/serdce_Cube.res" id="5_fphe2"]
 [ext_resource type="ArrayMesh" uid="uid://c5r2s6fid5oj1" path="res://models/yummy/pechen_Cube.res" id="6_swje6"]
 [ext_resource type="AudioStream" uid="uid://glyr6thjqm81" path="res://sounds/vyitekayaschaya-krov-s-kishkami_kxB4GWwc.ogg" id="7_hey6x"]
 [ext_resource type="AudioStream" uid="uid://ba1v0krgrv4r" path="res://sounds/sound-18996_dyKi0wsR.ogg" id="8_0507f"]
-[ext_resource type="Script" path="res://system/killing/kill_area.gd" id="9_vm3ly"]
-[ext_resource type="Script" path="res://system/interaction/interactable.gd" id="10_hoseq"]
-[ext_resource type="Script" path="res://system/inspection/entity.gd" id="11_fmheo"]
+[ext_resource type="Script" uid="uid://6kaj0bkftqhg" path="res://system/killing/kill_area.gd" id="9_vm3ly"]
+[ext_resource type="Script" uid="uid://3ordo8fwp06e" path="res://system/interaction/interactable.gd" id="10_hoseq"]
+[ext_resource type="Script" uid="uid://kmja275hh6em" path="res://system/inspection/entity.gd" id="11_fmheo"]
 
 [sub_resource type="StandardMaterial3D" id="StandardMaterial3D_127al"]
 albedo_color = Color(0, 0, 0, 1)

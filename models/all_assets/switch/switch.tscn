@@ -1,11 +1,11 @@
 [gd_scene load_steps=15 format=3 uid="uid://bdc6oxj2mebbc"]
 
 [ext_resource type="PackedScene" uid="uid://d0i460rcln0r0" path="res://models/all_assets/switch/switch.gltf" id="1_fljtj"]
-[ext_resource type="Script" path="res://scripts/switch.gd" id="2_2bjuc"]
+[ext_resource type="Script" uid="uid://dd6xk8ct231e1" path="res://scripts/switch.gd" id="2_2bjuc"]
 [ext_resource type="Texture2D" uid="uid://cs5s52opfpkg0" path="res://models/all_assets/switch/textures/switch2_png.png" id="3_ncsts"]
-[ext_resource type="Script" path="res://system/interaction/interactable.gd" id="3_su0g5"]
+[ext_resource type="Script" uid="uid://3ordo8fwp06e" path="res://system/interaction/interactable.gd" id="3_su0g5"]
 [ext_resource type="AudioStream" uid="uid://cmga0ttur0r2g" path="res://sounds/zvuk-vklyucheniya.ogg" id="4_j3e3q"]
-[ext_resource type="Shader" path="res://shaders/outline.gdshader" id="6_tdm5u"]
+[ext_resource type="Shader" uid="uid://c6u4ef8x7e81a" path="res://shaders/outline.gdshader" id="6_tdm5u"]
 
 [sub_resource type="ShaderMaterial" id="ShaderMaterial_go074"]
 render_priority = 0
@@ -125,9 +125,9 @@ tracks/1/keys = {
 
 [sub_resource type="AnimationLibrary" id="AnimationLibrary_1w1of"]
 _data = {
-"RESET": SubResource("Animation_n4yi1"),
-"focus": SubResource("Animation_g4lip"),
-"unfocus": SubResource("Animation_23psg")
+&"RESET": SubResource("Animation_n4yi1"),
+&"focus": SubResource("Animation_g4lip"),
+&"unfocus": SubResource("Animation_23psg")
 }
 
 [node name="switch" instance=ExtResource("1_fljtj")]

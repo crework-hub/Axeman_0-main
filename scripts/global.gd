@@ -32,8 +32,8 @@ var anyact_victims = 0
 var stamina
 var stamina_sprint
 var health = 4
-var heal
 var player_ctsn
+var timer
 
 func people_kill():
 	peple_kill = true

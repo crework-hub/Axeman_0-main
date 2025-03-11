@@ -1,20 +1,20 @@
 [gd_scene load_steps=36 format=4 uid="uid://cb7eegd5oa2gq"]
 
 [ext_resource type="Texture2D" uid="uid://b56jdt1f0gm2j" path="res://models/test/texture_09.png" id="1_7cq2i"]
-[ext_resource type="Script" path="res://scripts/test.gd" id="1_287fw"]
+[ext_resource type="Script" uid="uid://c65vvk60b3thf" path="res://scripts/test.gd" id="1_287fw"]
 [ext_resource type="PackedScene" uid="uid://cmx1ddh7ic0m0" path="res://scenes/player.tscn" id="2_q1txj"]
 [ext_resource type="PackedScene" uid="uid://bdc6oxj2mebbc" path="res://models/all_assets/switch/switch.tscn" id="4_bagf3"]
-[ext_resource type="Script" path="res://models/characters/male_01/male_01.gd" id="5_f87g0"]
-[ext_resource type="Texture2D" uid="uid://c55157nac1ula" path="res://models/characters/male_01/textures/Character_Male_01.png" id="6_ik68j"]
-[ext_resource type="Script" path="res://scripts/meats.gd" id="7_mlaej"]
+[ext_resource type="Script" uid="uid://cmgdojrppf4yw" path="res://models/characters/male_01/male_01.gd" id="5_f87g0"]
+[ext_resource type="Texture2D" uid="uid://cysutmjhold8b" path="res://models/characters/male_01/textures/Character_Male_01.png" id="6_ik68j"]
+[ext_resource type="Script" uid="uid://cy3w12rfunb06" path="res://scripts/meats.gd" id="7_mlaej"]
 [ext_resource type="ArrayMesh" uid="uid://dbhvukg8sjmu7" path="res://models/yummy/meat_Cube_cell_644.res" id="8_cvgfc"]
 [ext_resource type="ArrayMesh" uid="uid://mei7qdb77esm" path="res://models/yummy/pozvonochnik_Cube.res" id="9_mo8r8"]
 [ext_resource type="ArrayMesh" uid="uid://bl827wkje4p2p" path="res://models/yummy/serdce_Cube.res" id="10_18bkp"]
 [ext_resource type="ArrayMesh" uid="uid://c5r2s6fid5oj1" path="res://models/yummy/pechen_Cube.res" id="11_xar2c"]
 [ext_resource type="AudioStream" uid="uid://glyr6thjqm81" path="res://sounds/vyitekayaschaya-krov-s-kishkami_kxB4GWwc.ogg" id="12_67tr2"]
 [ext_resource type="AudioStream" uid="uid://ba1v0krgrv4r" path="res://sounds/sound-18996_dyKi0wsR.ogg" id="13_57lx4"]
-[ext_resource type="Script" path="res://system/killing/kill_area.gd" id="14_0ebjy"]
-[ext_resource type="Script" path="res://system/interaction/interactable.gd" id="15_nd1qr"]
+[ext_resource type="Script" uid="uid://6kaj0bkftqhg" path="res://system/killing/kill_area.gd" id="14_0ebjy"]
+[ext_resource type="Script" uid="uid://3ordo8fwp06e" path="res://system/interaction/interactable.gd" id="15_nd1qr"]
 
 [sub_resource type="ProceduralSkyMaterial" id="ProceduralSkyMaterial_huj2s"]
 sky_horizon_color = Color(0.64625, 0.65575, 0.67075, 1)
@@ -940,8 +940,8 @@ tracks/52/keys = PackedFloat32Array(0, 1, 0.58281, 0.0151844, -0.0154049, 0.8123
 
 [sub_resource type="AnimationLibrary" id="AnimationLibrary_eiw6y"]
 _data = {
-"idle": SubResource("Animation_ogpt1"),
-"run": SubResource("Animation_l40ux")
+&"idle": SubResource("Animation_ogpt1"),
+&"run": SubResource("Animation_l40ux")
 }
 
 [sub_resource type="BoxShape3D" id="BoxShape3D_fxkip"]
