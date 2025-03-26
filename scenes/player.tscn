@@ -1,4 +1,4 @@
-[gd_scene load_steps=124 format=4 uid="uid://cmx1ddh7ic0m0"]
+[gd_scene load_steps=125 format=4 uid="uid://cmx1ddh7ic0m0"]
 
 [ext_resource type="Script" uid="uid://bgggly2yweudm" path="res://scripts/player.gd" id="1_73p5x"]
 [ext_resource type="Script" uid="uid://c4l4w8i3b4c6c" path="res://system/interaction/PlayerInteractor.gd" id="2_qpwk2"]
@@ -2058,11 +2058,28 @@ tracks/1/keys = {
 }
 tracks/1/use_blend = true
 
+[sub_resource type="Animation" id="Animation_q16q2"]
+resource_name = "show2"
+length = 0.001
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath(".:visible")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [true]
+}
+
 [sub_resource type="AnimationLibrary" id="AnimationLibrary_xklpj"]
 _data = {
 &"RESET": SubResource("Animation_jfmyj"),
 &"hide": SubResource("Animation_h7481"),
-&"show": SubResource("Animation_ggdut")
+&"show": SubResource("Animation_ggdut"),
+&"show2": SubResource("Animation_q16q2")
 }
 
 [sub_resource type="Animation" id="Animation_bd5bx"]

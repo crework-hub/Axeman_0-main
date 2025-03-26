@@ -6,6 +6,7 @@ var number = 0
 var one_time2 = false
 
 func _ready():
+	Global.player_blocking = true
 	Global.stamina = true
 	$wake_up.play()
 	$player/head/eyes/shake_camera/Camera3D/crosshair/black.hide()

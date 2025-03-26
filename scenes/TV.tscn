@@ -551,12 +551,12 @@ script = ExtResource("5_n3ffy")
 
 [node name="insert" type="AnimationPlayer" parent="."]
 libraries = {
-"": SubResource("AnimationLibrary_ypbwu")
+&"": SubResource("AnimationLibrary_ypbwu")
 }
 
 [node name="focus_unfocus" type="AnimationPlayer" parent="."]
 libraries = {
-"": SubResource("AnimationLibrary_65sad")
+&"": SubResource("AnimationLibrary_65sad")
 }
 
 [connection signal="focused" from="Area3D" to="." method="_on_area_3d_focused"]

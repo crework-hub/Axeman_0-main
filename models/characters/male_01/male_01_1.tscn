@@ -14,7 +14,7 @@
 [ext_resource type="Script" uid="uid://3ordo8fwp06e" path="res://system/interaction/interactable.gd" id="12_55gj2"]
 [ext_resource type="AudioStream" uid="uid://b32gxthgtcho8" path="res://sounds/f3f29ff658c5c24.mp3" id="13_gjiwe"]
 [ext_resource type="Script" uid="uid://kmja275hh6em" path="res://system/inspection/entity.gd" id="14_vkr2x"]
-[ext_resource type="AudioStream" uid="uid://dsun1w3bdwiax" path="res://sounds/972a4240311f1fd.mp3" id="15_gr0pd"]
+[ext_resource type="AudioStream" uid="uid://dsun1w3bdwiax" path="res://sounds/men_scream.mp3" id="15_gr0pd"]
 
 [sub_resource type="Animation" id="Animation_12yrb"]
 resource_name = "Armature_001|mixamo_com|Layer0"

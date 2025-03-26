@@ -3,6 +3,7 @@ extends Node3D
 @onready var player = $player
 @onready var zone = $"1"
 
+
 var angle = deg_to_rad(0)
 
 
@@ -87,7 +88,7 @@ func _on__body_entered(body: CharacterBody3D):
 	$player/head/eyes/shake_camera/Camera3D/headmove.play("always")
 	$player/head/eyes/shake_camera/Camera3D/crosshair/text/more.hide()
 	$player/head/eyes/shake_camera/Camera3D/crosshair/black/black.show()
-	$player/head/eyes/shake_camera/Camera3D/crosshair/black/black/anim.play("show")
+	$player/head/eyes/shake_camera/Camera3D/crosshair/black/black/anim.play("show2")
 	player.rotation.y = 0
 	$monstr.stop()
 	$monstr/white_noise.stop()
@@ -107,6 +108,7 @@ func _on__body_entered(body: CharacterBody3D):
 	await get_tree().create_timer(1.5, false).timeout
 	$player/head/eyes/shake_camera/Camera3D/crosshair/text/kill_yourself.hide()
 	$player/head/eyes/shake_camera/Camera3D/crosshair/CanvasLayer.show()
+	$player/head/eyes/shake_camera/Camera3D/crosshair/CanvasLayer2/ColorRect/kill.play("always")
 	Global.player_blocking = false
 	Global.monster_move = true
 	Global.stamina = false

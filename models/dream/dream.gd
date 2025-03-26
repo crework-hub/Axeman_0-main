@@ -21,7 +21,7 @@ func _ready() -> void:
 	Global.player_ctsn = false
 	Global.stamina_sprint = false
 	$player_pos/player/head/eyes/shake_camera/Camera3D/crosshair/black/black.show()
-	$player_pos/player/head/eyes/shake_camera/Camera3D/crosshair/black/black/anim.play("show")
+	$player_pos/player/head/eyes/shake_camera/Camera3D/crosshair/black/black/anim2.play("show")
 	$player_pos/AnimationPlayer.play("wake_up")
 
 func start():

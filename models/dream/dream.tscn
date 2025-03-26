@@ -11082,6 +11082,11 @@ libraries = {
 &"": SubResource("AnimationLibrary_xklpj")
 }
 
+[node name="anim2" type="AnimationPlayer" parent="player_pos/player/head/eyes/shake_camera/Camera3D/crosshair/black/black" index="1"]
+libraries = {
+&"": SubResource("AnimationLibrary_xklpj")
+}
+
 [node name="timer" type="CanvasLayer" parent="player_pos/player/head/eyes/shake_camera/Camera3D/crosshair" index="7"]
 
 [node name="timers" type="Control" parent="player_pos/player/head/eyes/shake_camera/Camera3D/crosshair/timer" index="0"]
