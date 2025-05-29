@@ -70,7 +70,7 @@ func _process(delta: float) -> void:
 
 func _on_area_3d_interacted(interactor: Interactor) -> void:
 	Global.player_blocking = true
-	get_tree().change_scene_to_file("res://models/dream/dream.tscn")
+	get_tree().change_scene_to_file("res://models/room_nightmare/room_nightmare.tscn")
 
 
 func _on_area_3d_focused(interactor: Interactor) -> void:

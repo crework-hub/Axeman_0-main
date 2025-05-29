@@ -1,4 +1,4 @@
-[gd_scene load_steps=125 format=4 uid="uid://cmx1ddh7ic0m0"]
+[gd_scene load_steps=126 format=4 uid="uid://cmx1ddh7ic0m0"]
 
 [ext_resource type="Script" uid="uid://bgggly2yweudm" path="res://scripts/player.gd" id="1_73p5x"]
 [ext_resource type="Script" uid="uid://c4l4w8i3b4c6c" path="res://system/interaction/PlayerInteractor.gd" id="2_qpwk2"]
@@ -18,6 +18,7 @@
 [ext_resource type="Texture2D" uid="uid://de6di8byg7cge" path="res://models/Arms/textures/metal.png" id="8_ofdnh"]
 [ext_resource type="AudioStream" uid="uid://c4u4rlaipinm3" path="res://sounds/d024491c923b299.mp3" id="9_ly02a"]
 [ext_resource type="Texture2D" uid="uid://kbckip37xo8w" path="res://models/Arms/textures/wood1.png" id="9_ot8w8"]
+[ext_resource type="FontFile" uid="uid://dq2drpeebw7k2" path="res://sprites/vcrosdmonorusbyd.ttf" id="9_wnwbv"]
 [ext_resource type="Script" uid="uid://byb0j14q2sm1v" path="res://scripts/killing.gd" id="11_e177d"]
 [ext_resource type="Script" uid="uid://dutubublkotf3" path="res://system/killing/axe_area.gd" id="11_pl1id"]
 [ext_resource type="Texture2D" uid="uid://dn7llxmh16f4" path="res://crosshair/progress_bar2.png" id="11_twfgj"]
@@ -1354,7 +1355,7 @@ tracks/0/interp = 1
 tracks/0/loop_wrap = true
 tracks/0/keys = {
 "handle_modes": PackedInt32Array(0, 0),
-"points": PackedFloat32Array(900, -0.25, 0, 0.25, 0, 769, -0.25, 0, 0.25, 0),
+"points": PackedFloat32Array(900, -0.25, 0, 0.25, 0, 736.665, -0.25, 0, 0.25, 0),
 "times": PackedFloat32Array(0, 1)
 }
 tracks/1/type = "bezier"
@@ -1376,7 +1377,7 @@ tracks/2/interp = 1
 tracks/2/loop_wrap = true
 tracks/2/keys = {
 "handle_modes": PackedInt32Array(0, 0),
-"points": PackedFloat32Array(922, -0.25, 0, 0.25, 0, 791, -0.25, 0, 0.25, 0),
+"points": PackedFloat32Array(922, -0.25, 0, 0.25, 0, 752.01, -0.25, 0, 0.25, 0),
 "times": PackedFloat32Array(0, 1)
 }
 tracks/3/type = "bezier"
@@ -1398,7 +1399,7 @@ tracks/4/interp = 1
 tracks/4/loop_wrap = true
 tracks/4/keys = {
 "handle_modes": PackedInt32Array(0, 0),
-"points": PackedFloat32Array(900, -0.25, 0, 0.25, 0, 696, -0.25, 0, 0.25, 0),
+"points": PackedFloat32Array(900, -0.25, 0, 0.25, 0, 663.695, -0.25, 0, 0.25, 0),
 "times": PackedFloat32Array(0, 1.5)
 }
 tracks/5/type = "bezier"
@@ -1781,7 +1782,7 @@ tracks/1/interp = 1
 tracks/1/loop_wrap = true
 tracks/1/keys = {
 "handle_modes": PackedInt32Array(0, 0),
-"points": PackedFloat32Array(0, -0.25, 0, 0.25, 0, 0, -0.25, 0, 0.25, 0),
+"points": PackedFloat32Array(5, -0.25, 0, 0.25, 0, 5, -0.25, 0, 0.25, 0),
 "times": PackedFloat32Array(0, 1)
 }
 tracks/2/type = "bezier"
@@ -4031,24 +4032,26 @@ scale = Vector2(1.1875, 1.1875)
 texture = ExtResource("4_4oyfo")
 
 [node name="Tasktext" type="RichTextLabel" parent="head/eyes/shake_camera/Camera3D/crosshair/Task"]
-offset_left = 922.0
+offset_left = 752.01
 offset_top = 6.0
-offset_right = 987.0
+offset_right = 877.01
 offset_bottom = 38.0
-theme_override_fonts/bold_font = ExtResource("7_1eb0a")
+scale = Vector2(0.89, 0.89)
+theme_override_fonts/bold_font = ExtResource("9_wnwbv")
 theme_override_font_sizes/bold_font_size = 22
 bbcode_enabled = true
-text = "[b][fill][color=darkred][outline_size=5]TASK:"
+text = "[b][fill][color=darkred][outline_size=5]ЗАДАЧИ:"
 
 [node name="Tasktext2" type="RichTextLabel" parent="head/eyes/shake_camera/Camera3D/crosshair/Task"]
-offset_left = 900.0
+offset_left = 663.695
 offset_top = 42.0
-offset_right = 1062.0
-offset_bottom = 74.0
-theme_override_fonts/bold_font = ExtResource("7_1eb0a")
+offset_right = 897.695
+offset_bottom = 94.0
+scale = Vector2(0.8, 0.8)
+theme_override_fonts/bold_font = ExtResource("9_wnwbv")
 theme_override_font_sizes/bold_font_size = 22
 bbcode_enabled = true
-text = "[b][fill][color=darkred][outline_size=5]KILL 2  Victims"
+text = "[b][fill][color=darkred][outline_size=5]УБИТЬ 2 ЖЕРТВЫ"
 
 [node name="AnimationPlayer" type="AnimationPlayer" parent="head/eyes/shake_camera/Camera3D/crosshair/Task/Tasktext2"]
 libraries = {
@@ -4065,18 +4068,19 @@ anchor_left = 0.5
 anchor_top = 0.5
 anchor_right = 0.5
 anchor_bottom = 0.5
-offset_left = -210.0
+offset_left = -199.0
 offset_top = -50.0
-offset_right = 210.0
+offset_right = 284.0
 offset_bottom = 50.0
 grow_horizontal = 2
 grow_vertical = 2
+scale = Vector2(0.8, 0.8)
 size_flags_horizontal = 4
 size_flags_vertical = 4
-theme_override_fonts/bold_font = ExtResource("7_1eb0a")
+theme_override_fonts/bold_font = ExtResource("9_wnwbv")
 theme_override_font_sizes/bold_font_size = 90
 bbcode_enabled = true
-text = "[b][shake level=1 rate=20][fill][color=darkred][outline_size=5]KILL THEM"
+text = "[b][shake level=1 rate=20][fill][color=darkred][outline_size=5]УБЕЙ ИХ"
 
 [node name="eat_them" type="RichTextLabel" parent="head/eyes/shake_camera/Camera3D/crosshair/text"]
 visible = false
@@ -4086,18 +4090,19 @@ anchor_left = 0.5
 anchor_top = 0.5
 anchor_right = 0.5
 anchor_bottom = 0.5
-offset_left = -182.5
+offset_left = -211.0
 offset_top = -50.0
-offset_right = 182.5
+offset_right = 332.0
 offset_bottom = 50.0
 grow_horizontal = 2
 grow_vertical = 2
+scale = Vector2(0.8, 0.8)
 size_flags_horizontal = 4
 size_flags_vertical = 4
-theme_override_fonts/bold_font = ExtResource("7_1eb0a")
+theme_override_fonts/bold_font = ExtResource("9_wnwbv")
 theme_override_font_sizes/bold_font_size = 90
 bbcode_enabled = true
-text = "[b][shake level=3 rate=20][fill][color=darkred][outline_size=5]EAT THEM"
+text = "[b][shake level=3 rate=20][fill][color=darkred][outline_size=5]СЪЕШЬ ИХ"
 
 [node name="more_kills" type="RichTextLabel" parent="head/eyes/shake_camera/Camera3D/crosshair/text"]
 visible = false
@@ -4107,18 +4112,19 @@ anchor_left = 0.5
 anchor_top = 0.5
 anchor_right = 0.5
 anchor_bottom = 0.5
-offset_left = -242.5
+offset_left = -378.0
 offset_top = -50.0
-offset_right = 242.5
+offset_right = 568.0
 offset_bottom = 50.0
 grow_horizontal = 2
 grow_vertical = 2
+scale = Vector2(0.8, 0.8)
 size_flags_horizontal = 4
 size_flags_vertical = 4
-theme_override_fonts/bold_font = ExtResource("7_1eb0a")
+theme_override_fonts/bold_font = ExtResource("9_wnwbv")
 theme_override_font_sizes/bold_font_size = 90
 bbcode_enabled = true
-text = "[b][shake level=5 rate020][fill][color=darkred][outline_size=5]MORE KILLS"
+text = "[b][shake level=5 rate020][fill][color=darkred][outline_size=5]БОЛЬШЕ УБИЙСТВ"
 
 [node name="more_victims" type="RichTextLabel" parent="head/eyes/shake_camera/Camera3D/crosshair/text"]
 visible = false
@@ -4128,18 +4134,19 @@ anchor_left = 0.5
 anchor_top = 0.5
 anchor_right = 0.5
 anchor_bottom = 0.5
-offset_left = -287.0
+offset_left = -333.0
 offset_top = -50.0
-offset_right = 287.0
+offset_right = 479.0
 offset_bottom = 50.0
 grow_horizontal = 2
 grow_vertical = 2
+scale = Vector2(0.8, 0.8)
 size_flags_horizontal = 4
 size_flags_vertical = 4
-theme_override_fonts/bold_font = ExtResource("7_1eb0a")
+theme_override_fonts/bold_font = ExtResource("9_wnwbv")
 theme_override_font_sizes/bold_font_size = 90
 bbcode_enabled = true
-text = "[b][shake level=7 rate=20][fill][color=darkred][outline_size=5]MORE VICTIMS"
+text = "[b][shake level=7 rate=20][fill][color=darkred][outline_size=5]БОЛЬШЕ ЖЕРТВ"
 
 [node name="more" type="RichTextLabel" parent="head/eyes/shake_camera/Camera3D/crosshair/text"]
 visible = false
@@ -4149,18 +4156,19 @@ anchor_left = 0.5
 anchor_top = 0.5
 anchor_right = 0.5
 anchor_bottom = 0.5
-offset_left = -101.0
-offset_top = -50.0
-offset_right = 101.0
-offset_bottom = 50.0
+offset_left = -162.0
+offset_top = -48.0
+offset_right = 253.0
+offset_bottom = 48.0
 grow_horizontal = 2
 grow_vertical = 2
+scale = Vector2(0.8, 0.8)
 size_flags_horizontal = 4
 size_flags_vertical = 4
-theme_override_fonts/bold_font = ExtResource("7_1eb0a")
+theme_override_fonts/bold_font = ExtResource("9_wnwbv")
 theme_override_font_sizes/bold_font_size = 90
 bbcode_enabled = true
-text = "[b][shake level=9 rate=20][fill][color=darkred][outline_size=5]MORE"
+text = "[b][shake level=9 rate=20][fill][color=darkred][outline_size=5]БОЛЬШЕ"
 
 [node name="kill_yourself" type="RichTextLabel" parent="head/eyes/shake_camera/Camera3D/crosshair/text"]
 visible = false
@@ -4170,18 +4178,19 @@ anchor_left = 0.5
 anchor_top = 0.5
 anchor_right = 0.5
 anchor_bottom = 0.5
-offset_left = -309.5
+offset_left = -241.0
 offset_top = -50.0
-offset_right = 309.5
+offset_right = 378.0
 offset_bottom = 50.0
 grow_horizontal = 2
 grow_vertical = 2
+scale = Vector2(0.8, 0.8)
 size_flags_horizontal = 4
 size_flags_vertical = 4
-theme_override_fonts/bold_font = ExtResource("7_1eb0a")
+theme_override_fonts/bold_font = ExtResource("9_wnwbv")
 theme_override_font_sizes/bold_font_size = 90
 bbcode_enabled = true
-text = "[b][shake level=30 rate=20][color=darkred][outline_size=5]KILL YOURSELF"
+text = "[b][shake level=30 rate=20][color=darkred][outline_size=5]УБЕЙ СЕБЯ"
 
 [node name="task2" type="CanvasLayer" parent="head/eyes/shake_camera/Camera3D/crosshair"]
 offset = Vector2(320, 190)
@@ -4189,13 +4198,15 @@ transform = Transform2D(1, 0, 0, 1, 320, 190)
 
 [node name="Task" type="RichTextLabel" parent="head/eyes/shake_camera/Camera3D/crosshair/task2"]
 self_modulate = Color(1, 1, 1, 0)
-offset_left = -49.0
-offset_right = 273.0
-offset_bottom = 104.0
-theme_override_fonts/bold_font = ExtResource("7_1eb0a")
+offset_left = -61.8268
+offset_top = 9.99798
+offset_right = 372.173
+offset_bottom = 113.998
+scale = Vector2(0.7, 0.7)
+theme_override_fonts/bold_font = ExtResource("9_wnwbv")
 theme_override_font_sizes/bold_font_size = 90
 bbcode_enabled = true
-text = "[b][color=darkred][shake level=1 rate=20][outline_size=5] HUNGRY"
+text = "[b][color=darkred][shake level=1 rate=20][outline_size=5] ГОЛОД"
 
 [node name="AnimationPlayer" type="AnimationPlayer" parent="head/eyes/shake_camera/Camera3D/crosshair/task2/Task"]
 libraries = {
@@ -4209,13 +4220,14 @@ offset = Vector2(10, 0)
 transform = Transform2D(1, 0, 0, 1, 10, 0)
 
 [node name="Kills" type="RichTextLabel" parent="head/eyes/shake_camera/Camera3D/crosshair/kills"]
-offset_left = -100.0
-offset_right = 52.0
-offset_bottom = 45.0
-theme_override_fonts/bold_font = ExtResource("7_1eb0a")
+offset_top = 5.0
+offset_right = 190.0
+offset_bottom = 50.0
+scale = Vector2(0.8, 0.8)
+theme_override_fonts/bold_font = ExtResource("9_wnwbv")
 theme_override_font_sizes/bold_font_size = 22
 bbcode_enabled = true
-text = "[b][fill][color=darkred][outline_size=5]KILLS: 0"
+text = "[b][fill][color=darkred][outline_size=5]УБИЙСТВА: 0"
 script = ExtResource("8_8mwui")
 
 [node name="AnimationPlayer" type="AnimationPlayer" parent="head/eyes/shake_camera/Camera3D/crosshair/kills"]

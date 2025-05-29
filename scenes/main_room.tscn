@@ -754,7 +754,7 @@ resource_name = "Material.037"
 cull_mode = 2
 albedo_texture = ExtResource("19_6lmn7")
 
-[sub_resource type="ArrayMesh" id="ArrayMesh_qx1k5"]
+[sub_resource type="ArrayMesh" id="ArrayMesh_f18gl"]
 _surfaces = [{
 "aabb": AABB(0.415345, -3.89579, -1, 0.584655, 4.89579, 11.8842),
 "format": 34896613377,
@@ -784,14 +784,14 @@ _surfaces = [{
 "vertex_data": PackedByteArray("AAAAAP7//78AAAAA/v//vwAAAAD+//+/AAD///7//78AAP///v///wAA///+//+/AAAAAAAA//8AAAAAAAD/vwAAAAAAAP+/AAD//wAA//8AAP//AAD//wAA//8AAP+///8AAP7//7///wAA/v//v///AAD+/1TV//////7//7///////v/////////+/1TV//8AAAAA/////wAAAAD/v///AAAAAFTV/////wAA////////AAD///////8AAFTV/////wAA/3//f/////////9//7//f////7//vwAA/3//f////7//v/9//7//f////////wAA/3+qKqoq//////9//7+qKqoq/7//vwAA/3+qKqoq/7//v/9//7+qKqoq")
 }]
 blend_shape_mode = 0
-shadow_mesh = SubResource("ArrayMesh_qx1k5")
+shadow_mesh = SubResource("ArrayMesh_f18gl")
 
 [sub_resource type="StandardMaterial3D" id="StandardMaterial3D_f5tbe"]
 resource_name = "Material.024"
 cull_mode = 2
 albedo_texture = ExtResource("19_6lmn7")
 
-[sub_resource type="ArrayMesh" id="ArrayMesh_3iuq4"]
+[sub_resource type="ArrayMesh" id="ArrayMesh_6lmn7"]
 _surfaces = [{
 "aabb": AABB(0.415345, -3.89579, -1, 0.584655, 4.89579, 11.8842),
 "format": 34896613377,
@@ -821,9 +821,9 @@ _surfaces = [{
 "vertex_data": PackedByteArray("AAAAAP7//78AAAAA/v//vwAAAAD+//+/AAD///7//78AAP///v///wAA///+//+/AAAAAAAA//8AAAAAAAD/vwAAAAAAAP+/AAD//wAA//8AAP//AAD//wAA//8AAP+///8AAP7//7///wAA/v//v///AAD+/1TV//////7//7///////v/////////+/1TV//8AAAAA/////wAAAAD/v///AAAAAFTV/////wAA////////AAD///////8AAFTV/////wAA/3//f/////////9//7//f////7//vwAA/3//f////7//v/9//7//f////////wAA/3+qKqoq//////9//7+qKqoq/7//vwAA/3+qKqoq/7//v/9//7+qKqoq")
 }]
 blend_shape_mode = 0
-shadow_mesh = SubResource("ArrayMesh_3iuq4")
+shadow_mesh = SubResource("ArrayMesh_6lmn7")
 
-[sub_resource type="ArrayMesh" id="ArrayMesh_lqfb5"]
+[sub_resource type="ArrayMesh" id="ArrayMesh_k46a0"]
 _surfaces = [{
 "aabb": AABB(-0.00182855, -0.0636292, -0.451857, 0.00763414, 0.127268, 0.903715),
 "format": 34896613377,
@@ -853,7 +853,7 @@ _surfaces = [{
 "vertex_data": PackedByteArray("qf/5/wAA//+p//n/AAD/v6n/+f8AAAUAqf/5//7//n+p//n//v//v6n/+f/+/wAAqf8AAP///n+p/wAA////v6n/AAD//wAAqP8AAAAA//+o/wAAAAD/v6j/AAAAAAUAAAD5/wAA//8AAPn/AAD/vwAA+f8AAP+/AAD5//7//n8AAPn//v//vwAA+f/+//+/AAAAAP///n8AAAAA////vwAAAAD///+/AAAAAAAA//8AAAAAAAD/vwAAAAAAAP+/////f////3/9v/t//3///////38AAP+//3///wAA/38AAP+/////fwAA/3/8v/l/////f////3/0f+n//3///////38JgPn//3///wAA/38GgPv/////fwAA/3/zf+b/")
 }]
 blend_shape_mode = 0
-shadow_mesh = SubResource("ArrayMesh_lqfb5")
+shadow_mesh = SubResource("ArrayMesh_k46a0")
 
 [sub_resource type="StandardMaterial3D" id="StandardMaterial3D_jauim"]
 resource_name = "Material.013"
@@ -867,7 +867,7 @@ cull_mode = 2
 albedo_color = Color(0.906332, 0.906332, 0.906332, 0.109091)
 roughness = 0.496063
 
-[sub_resource type="ArrayMesh" id="ArrayMesh_ohgl3"]
+[sub_resource type="ArrayMesh" id="ArrayMesh_tkud3"]
 _surfaces = [{
 "aabb": AABB(-0.75956, -1.23097, -1.27772, 2.13106, 2.30208, 2.55544),
 "format": 34359742465,
@@ -947,16 +947,16 @@ _surfaces = [{
 "vertex_data": PackedByteArray("9/8AAAAAAAD3/wAA//8AAPf/RbsAAAAA9/9Fu///AAD3/0W7MvP/v/f/AAAy8/+/9/9Fu2AN/7/3/wAAYA3/vwAAVsui8paLAABWy6LylksAAFbLovIAAAAAR/mi8paLAABH+aLyaLQAAEf5ovIAAAAAVsvJ6JYLAABWy8noaTQAAFbLyegAAAAAR/nJ6JYLAABH+cnolcsAAEf5yegAAOR5Vsui8paL5HlWy6LylkvkeUf5ovKWi+R5R/mi8mi05HlWy8nolgvkeVbLyehpNOR5R/nJ6JYL5HlH+cnolcsAAJ/Etu2WSwAAn8S27Wk0AACfxLbtAAAAAP//tu1otAAA//+27ZXLAAD//7btAADleZ/Etu2WS+V5n8S27Wk05Xn//7btaLTlef//tu2VywAAT+IT9JaLAABP4hP0losAAE/iE/QAAAAAT+JY55YLAABP4ljnlgsAAE/iWOcAAOV5T+JY55YL5XlP4ljnlgvleU/iE/SWi+V5T+IT9JaLAABP4rbtAAD3//mm6hr/v/f/+aYCk/+/9/8UWAOT/7/3/xVY6hr/v/f/oy+LMP+/9/+jLyNF/7/3/48II0X/v/f/DgiLMP+/AABWy6Lyv7gAAFbLyegiFOR5Vsui8mi05HlH+cno2CUAAP//tu2M1wAA//+27VXt5XlP4ljnPwH/P/9//z//f/8//3//P/9//3///wCA/v8HgPv/VYDT/wAA/38AAP9//z//f////3////9//z//fwAA/38AAP9//z//f////3////9//z//fwAA/38AAP9/////f////38AAP9/AAD/f////3////9/AAD/fwAA/3//P/9/////f////3//P/9/AAD/fwAA/3////9/////f////38AAP9//z//f////38AAP9//z//f////38AAP9/////fwAA/3//P/9/4X/C//9//v8DgPz/QoDd//F/4//Tf6b/83/n//1/+v8AAP9/C24K7gAA/3////9/////f92wIc8IzPWz")
 }]
 blend_shape_mode = 0
-shadow_mesh = SubResource("ArrayMesh_ohgl3")
+shadow_mesh = SubResource("ArrayMesh_tkud3")
 
 [sub_resource type="PlaneMesh" id="PlaneMesh_vxbcs"]
 
-[sub_resource type="ViewportTexture" id="ViewportTexture_f18gl"]
+[sub_resource type="ViewportTexture" id="ViewportTexture_1ek72"]
 viewport_path = NodePath("TV/Control/SubViewport")
 
 [sub_resource type="StandardMaterial3D" id="StandardMaterial3D_6lmn7"]
 resource_local_to_scene = true
-albedo_texture = SubResource("ViewportTexture_f18gl")
+albedo_texture = SubResource("ViewportTexture_1ek72")
 
 [sub_resource type="BoxShape3D" id="BoxShape3D_86rvv"]
 size = Vector3(2.07673, 2.22264, 2.44748)
@@ -2260,7 +2260,7 @@ mesh = SubResource("ArrayMesh_lp05s")
 skeleton = NodePath("")
 
 [node name="cassete_2" type="MeshInstance3D" parent="." index="31" groups=["cassete_num2"]]
-transform = Transform3D(-0.2556, 0.0796108, 6.77943e-07, 0.0795221, 0.255317, -0.0126109, -0.00375082, -0.0120402, -0.267414, 5.616, 5.137, 1.902)
+transform = Transform3D(-0.2556, 0.0796108, 6.77943e-07, 0.0795222, 0.255317, -0.0126109, -0.00375082, -0.0120402, -0.267414, 5.616, 5.137, 1.902)
 mesh = ExtResource("27_nb7ci")
 skeleton = NodePath("")
 script = ExtResource("28_6m686")

@@ -53,8 +53,6 @@ var head_bobbing_current_intensity = 0.0
 var axe_bobbing_current_intensity = 0.0
 
 func _ready():
-	RID($".")
-	print($".")
 	Global.health = 4
 	$head/eyes/shake_camera/Camera3D/crosshair/Task.hide()
 	$head/eyes/shake_camera/Camera3D/crosshair/kills.hide()

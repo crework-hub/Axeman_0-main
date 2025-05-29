@@ -2,10 +2,10 @@
 
 [ext_resource type="ArrayMesh" uid="uid://dr617nk541q7" path="res://models/main_menu_Cube.res" id="1_g3eks"]
 [ext_resource type="Script" uid="uid://dc82d0i3vprpj" path="res://scripts/Control.gd" id="2_3kktw"]
-[ext_resource type="FontFile" uid="uid://n4bepq8nj5ku" path="res://shaders/ARCADECLASSIC.TTF" id="2_m6glr"]
 [ext_resource type="ArrayMesh" uid="uid://b11l6ql45t4qe" path="res://models/main_menu_Cube_002.res" id="2_v86rl"]
 [ext_resource type="Shader" uid="uid://d204hpc83qy6l" path="res://shaders/main_room.gdshader" id="3_2xsho"]
 [ext_resource type="AudioStream" uid="uid://dr2rchgb7id78" path="res://sounds/Amb.mp3" id="5_v0fxj"]
+[ext_resource type="FontFile" uid="uid://dq2drpeebw7k2" path="res://sprites/vcrosdmonorusbyd.ttf" id="6_v86rl"]
 
 [sub_resource type="ProceduralSkyMaterial" id="ProceduralSkyMaterial_iju2o"]
 sky_top_color = Color(0, 0, 0, 1)
@@ -22,6 +22,21 @@ sky = SubResource("Sky_5mnu6")
 tonemap_mode = 2
 glow_enabled = true
 
+[sub_resource type="Animation" id="Animation_i6lef"]
+length = 0.001
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath(".:light_color")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Color(1, 1, 1, 1)]
+}
+
 [sub_resource type="Animation" id="Animation_13sgg"]
 resource_name = "light"
 length = 10.0
@@ -37,21 +52,6 @@ tracks/0/keys = {
 "transitions": PackedFloat32Array(1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1),
 "update": 0,
 "values": [Color(1, 1, 1, 1), Color(1, 1, 1, 1), Color(0.572988, 0.572988, 0.572988, 1), Color(1, 1, 1, 1), Color(1, 1, 1, 1), Color(0.501407, 0.501406, 0.501406, 1), Color(1, 1, 1, 1), Color(1, 1, 1, 1), Color(0.633757, 0.633757, 0.633757, 1), Color(1, 1, 1, 1), Color(0.637843, 0.637843, 0.637843, 1), Color(1, 1, 1, 1), Color(0.589096, 0.589096, 0.589096, 1), Color(1, 1, 1, 1), Color(0.589096, 0.589096, 0.589096, 1), Color(1, 1, 1, 1), Color(0.589096, 0.589096, 0.589096, 1), Color(1, 1, 1, 1)]
-}
-
-[sub_resource type="Animation" id="Animation_i6lef"]
-length = 0.001
-tracks/0/type = "value"
-tracks/0/imported = false
-tracks/0/enabled = true
-tracks/0/path = NodePath(".:light_color")
-tracks/0/interp = 1
-tracks/0/loop_wrap = true
-tracks/0/keys = {
-"times": PackedFloat32Array(0),
-"transitions": PackedFloat32Array(1),
-"update": 0,
-"values": [Color(1, 1, 1, 1)]
 }
 
 [sub_resource type="AnimationLibrary" id="AnimationLibrary_70i5f"]
@@ -112,7 +112,7 @@ expand_margin_left = 5.0
 [sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_n6adc"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_unw0u"]
-size = Vector2(85, 24)
+size = Vector2(89, 24)
 
 [node name="menu" type="CanvasLayer"]
 
@@ -200,10 +200,10 @@ layout_mode = 2
 [node name="Label" type="Label" parent="Control/MarginContainer/VBoxContainer"]
 layout_mode = 2
 size_flags_horizontal = 0
-theme_override_fonts/font = ExtResource("2_m6glr")
-theme_override_font_sizes/font_size = 62
+theme_override_fonts/font = ExtResource("6_v86rl")
+theme_override_font_sizes/font_size = 35
 theme_override_styles/normal = SubResource("StyleBoxEmpty_qlh1b")
-text = "Axeman"
+text = "ЧЕЛОВЕК С ТОПОРОМ"
 
 [node name="MarginContainer" type="MarginContainer" parent="Control/MarginContainer/VBoxContainer"]
 custom_minimum_size = Vector2(0, 100)
@@ -212,44 +212,44 @@ layout_mode = 2
 [node name="StartButton" type="Button" parent="Control/MarginContainer/VBoxContainer"]
 layout_mode = 2
 size_flags_horizontal = 0
-theme_override_fonts/font = ExtResource("2_m6glr")
-theme_override_font_sizes/font_size = 30
+theme_override_fonts/font = ExtResource("6_v86rl")
+theme_override_font_sizes/font_size = 20
 theme_override_styles/focus = SubResource("StyleBoxEmpty_et6ve")
 theme_override_styles/disabled = SubResource("StyleBoxEmpty_8mqc7")
 theme_override_styles/hover = SubResource("StyleBoxFlat_ivijq")
 theme_override_styles/pressed = SubResource("StyleBoxFlat_saqsh")
 theme_override_styles/normal = SubResource("StyleBoxEmpty_qy0yf")
-text = "START"
+text = "ИГРАТЬ"
 
 [node name="SettingsButton" type="Button" parent="Control/MarginContainer/VBoxContainer"]
 layout_mode = 2
 size_flags_horizontal = 0
-theme_override_fonts/font = ExtResource("2_m6glr")
-theme_override_font_sizes/font_size = 30
+theme_override_fonts/font = ExtResource("6_v86rl")
+theme_override_font_sizes/font_size = 20
 theme_override_styles/focus = SubResource("StyleBoxEmpty_5ew80")
 theme_override_styles/disabled = SubResource("StyleBoxEmpty_x4ryc")
 theme_override_styles/hover = SubResource("StyleBoxFlat_ivijq")
 theme_override_styles/pressed = SubResource("StyleBoxFlat_saqsh")
 theme_override_styles/normal = SubResource("StyleBoxEmpty_dmben")
-text = "SETTINGS"
+text = "НАСТРОЙКИ"
 
 [node name="QuitButton" type="Button" parent="Control/MarginContainer/VBoxContainer"]
 layout_mode = 2
 size_flags_horizontal = 0
-theme_override_fonts/font = ExtResource("2_m6glr")
-theme_override_font_sizes/font_size = 30
+theme_override_fonts/font = ExtResource("6_v86rl")
+theme_override_font_sizes/font_size = 20
 theme_override_styles/focus = SubResource("StyleBoxEmpty_2td2e")
 theme_override_styles/disabled = SubResource("StyleBoxEmpty_mx6pj")
 theme_override_styles/hover = SubResource("StyleBoxFlat_ivijq")
 theme_override_styles/pressed = SubResource("StyleBoxFlat_saqsh")
 theme_override_styles/normal = SubResource("StyleBoxEmpty_n6adc")
-text = "Quit"
+text = "ВЫХОД"
 
 [node name="Area2D" type="Area2D" parent="Control"]
 position = Vector2(20, 252)
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="Control/Area2D"]
-position = Vector2(39.5, 15)
+position = Vector2(45, -18)
 shape = SubResource("RectangleShape2D_unw0u")
 
 [node name="ambient" type="AudioStreamPlayer" parent="."]

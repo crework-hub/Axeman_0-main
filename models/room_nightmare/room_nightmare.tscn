@@ -1,14 +1,11 @@
-[gd_scene load_steps=237 format=4 uid="uid://dvd01forth6ru"]
+[gd_scene load_steps=231 format=4 uid="uid://dvd01forth6ru"]
 
 [ext_resource type="PackedScene" uid="uid://bqq8tper7gyxj" path="res://models/room_nightmare/room_nightmare.gltf" id="1_h88ac"]
 [ext_resource type="Script" uid="uid://depaco4e2pj5m" path="res://models/room_nightmare/room_nightmare.gd" id="2_iipc8"]
 [ext_resource type="Texture2D" uid="uid://bv4r5gqdh2k2a" path="res://models/room_nightmare/textures/keramika_nightmare.png" id="2_kv0p7"]
 [ext_resource type="Texture2D" uid="uid://b6amkd3l48g65" path="res://models/room_nightmare/textures/gryaz_keramika_nightmare.png" id="3_0462y"]
 [ext_resource type="Texture2D" uid="uid://2r7ll1siadfs" path="res://models/room_nightmare/textures/door_nightmare.png" id="4_b0qgh"]
-[ext_resource type="Script" uid="uid://ccfu0ja02ev4k" path="res://scripts/door_holod_down.gd" id="5_bsjnm"]
-[ext_resource type="Script" uid="uid://b4c3jl3nywf01" path="res://scripts/door.gd" id="8_bws0a"]
 [ext_resource type="Texture2D" uid="uid://bn1kijsrtyfvr" path="res://models/characters/monster/textures/monster_arms.png" id="8_cdm84"]
-[ext_resource type="AudioStream" uid="uid://3bxr517hug3y" path="res://sounds/zvuk-rabotajuschego-holodilnika.ogg" id="9_fw7lb"]
 [ext_resource type="Script" uid="uid://bgggly2yweudm" path="res://scripts/player.gd" id="9_iwb7i"]
 [ext_resource type="AudioStream" uid="uid://brodgg2qitbk1" path="res://sounds/knock_window.mp3" id="9_pc2cm"]
 [ext_resource type="Texture2D" uid="uid://tf5dasrg71br" path="res://models/characters/monster/textures/polka.png" id="9_skuba"]
@@ -23,10 +20,8 @@
 [ext_resource type="Shader" uid="uid://hhaaav0kl2ab" path="res://shaders/xd.gdshader" id="14_bsjnm"]
 [ext_resource type="Texture2D" uid="uid://de53ibhy5c2lu" path="res://models/textures/тв.png" id="14_m088h"]
 [ext_resource type="Script" uid="uid://dbhs8cck82q1q" path="res://scenes/health.gd" id="15_bws0a"]
-[ext_resource type="Script" uid="uid://3ordo8fwp06e" path="res://system/interaction/interactable.gd" id="15_cnloo"]
 [ext_resource type="Texture2D" uid="uid://c0e865fn1qk0j" path="res://models/images/Task.png" id="16_fw7lb"]
 [ext_resource type="FontFile" uid="uid://n4bepq8nj5ku" path="res://shaders/ARCADECLASSIC.TTF" id="17_606he"]
-[ext_resource type="Shader" uid="uid://c6u4ef8x7e81a" path="res://shaders/outline.gdshader" id="17_nx1ql"]
 [ext_resource type="AudioStream" uid="uid://c4u4rlaipinm3" path="res://sounds/d024491c923b299.mp3" id="18_atth1"]
 [ext_resource type="Script" uid="uid://ltaofs03nvww" path="res://scripts/task.gd" id="19_t8aqj"]
 [ext_resource type="Texture2D" uid="uid://crkmlp4t163iu" path="res://crosshair/crosshair.png" id="20_6m0iy"]
@@ -45,13 +40,19 @@
 [ext_resource type="AudioStream" uid="uid://cwrap5mipvfbd" path="res://sounds/human_punch.mp3" id="33_w1kce"]
 [ext_resource type="AudioStream" uid="uid://c55j7v6chw1wl" path="res://stuk-serdca-zvuk-serdcebieniya_8sWFgl9c.mp3" id="34_5ctn3"]
 [ext_resource type="Script" uid="uid://dig5l4f4k1ek6" path="res://scripts/pulse.gd" id="35_1cthq"]
+[ext_resource type="AudioStream" uid="uid://d1625g30oie3o" path="res://sounds/bed-sheet-movement_fytz-wvu.mp3" id="35_kxox5"]
 [ext_resource type="AudioStream" uid="uid://cgwp4gosp2g2c" path="res://sounds/madkill-_1_.ogg" id="36_hfpy0"]
 [ext_resource type="Script" uid="uid://bcl4cpp2j858p" path="res://system/stick_cop's/player_area.gd" id="37_k2mjw"]
 [ext_resource type="PackedScene" uid="uid://6v4bk5qp7df" path="res://scenes/trauma_causer.tscn" id="38_ckba1"]
-[ext_resource type="Texture2D" uid="uid://c7cov1nnw4s48" path="res://models/room_nightmare/textures/тв2.png" id="45_kxox5"]
 [ext_resource type="Texture2D" uid="uid://b2nu17is4v1e8" path="res://models/room_nightmare/textures/window2.png" id="47_i77jo"]
-[ext_resource type="AudioStream" uid="uid://11gkad34y6ps" path="res://video/error_tv.ogg" id="50_bsjnm"]
-[ext_resource type="Texture2D" uid="uid://bu0i4cnimvjwe" path="res://models/room_nightmare/textures/monster_angry.jpg" id="50_ujsc4"]
+[ext_resource type="AudioStream" uid="uid://my4cp5clv3mp" path="res://sounds/try_open_door_hard.mp3" id="51_bsjnm"]
+[ext_resource type="Script" uid="uid://cyd4hj4xnmx4n" path="res://models/room_nightmare/knock_door.gd" id="51_ujsc4"]
+[ext_resource type="AudioStream" uid="uid://cu2s2y5djljx0" path="res://sounds/open_door_monster.wav" id="53_606he"]
+[ext_resource type="AudioStream" uid="uid://b3bi7sdpwkspy" path="res://sounds/exit.mp3" id="53_bws0a"]
+[ext_resource type="AudioStream" uid="uid://d48jf1gaeykh" path="res://video/lv_0_20250330092337.ogg" id="53_fw7lb"]
+[ext_resource type="AudioStream" uid="uid://tsayfk3du0fj" path="res://sounds/try_open_door.wav" id="54_606he"]
+[ext_resource type="AudioStream" uid="uid://d04p1xyfnx5la" path="res://sounds/darkness.mp3" id="54_fw7lb"]
+[ext_resource type="AudioStream" uid="uid://ca5pu1yhavnw5" path="res://sounds/zatuhayuschiy-zvukovoy-udar.mp3" id="55_606he"]
 
 [sub_resource type="StandardMaterial3D" id="StandardMaterial3D_x482i"]
 
@@ -244,58 +245,8 @@ _surfaces = [{
 blend_shape_mode = 0
 shadow_mesh = SubResource("ArrayMesh_xt52b")
 
-[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_606he"]
-albedo_texture = ExtResource("2_kv0p7")
-
 [sub_resource type="BoxShape3D" id="BoxShape3D_atth1"]
 size = Vector3(4.13879, 4.38806, 0.786255)
-
-[sub_resource type="BoxShape3D" id="BoxShape3D_t8aqj"]
-size = Vector3(4.19826, 4.2749, 0.761505)
-
-[sub_resource type="ShaderMaterial" id="ShaderMaterial_6m0iy"]
-render_priority = 0
-shader = ExtResource("17_nx1ql")
-shader_parameter/outline_color = Color(1, 1, 1, 1)
-shader_parameter/outline_width = 2.0
-
-[sub_resource type="Animation" id="Animation_o07yh"]
-resource_name = "focus"
-length = 0.001
-tracks/0/type = "value"
-tracks/0/imported = false
-tracks/0/enabled = true
-tracks/0/path = NodePath("down_door:surface_material_override/0:next_pass")
-tracks/0/interp = 1
-tracks/0/loop_wrap = true
-tracks/0/keys = {
-"times": PackedFloat32Array(0),
-"transitions": PackedFloat32Array(1),
-"update": 1,
-"values": [SubResource("ShaderMaterial_6m0iy")]
-}
-
-[sub_resource type="Animation" id="Animation_hfd13"]
-resource_name = "unfocus"
-length = 0.001
-tracks/0/type = "value"
-tracks/0/imported = false
-tracks/0/enabled = true
-tracks/0/path = NodePath("down_door:surface_material_override/0:next_pass")
-tracks/0/interp = 1
-tracks/0/loop_wrap = true
-tracks/0/keys = {
-"times": PackedFloat32Array(0),
-"transitions": PackedFloat32Array(1),
-"update": 1,
-"values": [null]
-}
-
-[sub_resource type="AnimationLibrary" id="AnimationLibrary_ukcon"]
-_data = {
-&"focus": SubResource("Animation_o07yh"),
-&"unfocus": SubResource("Animation_hfd13")
-}
 
 [sub_resource type="ArrayMesh" id="ArrayMesh_lkuhm"]
 _surfaces = [{
@@ -331,112 +282,8 @@ _surfaces = [{
 blend_shape_mode = 0
 shadow_mesh = SubResource("ArrayMesh_lkuhm")
 
-[sub_resource type="ShaderMaterial" id="ShaderMaterial_g2jy4"]
-render_priority = 0
-shader = ExtResource("17_nx1ql")
-shader_parameter/outline_color = Color(1, 1, 1, 1)
-shader_parameter/outline_width = 2.0
-
-[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_l7qay"]
-next_pass = SubResource("ShaderMaterial_g2jy4")
-albedo_texture = ExtResource("2_kv0p7")
-
 [sub_resource type="BoxShape3D" id="BoxShape3D_x3k52"]
 size = Vector3(4.15289, 2.22424, 0.786987)
-
-[sub_resource type="BoxShape3D" id="BoxShape3D_86rvv"]
-size = Vector3(4.22192, 2.24539, 0.756958)
-
-[sub_resource type="Animation" id="Animation_41bti"]
-resource_name = "focus"
-length = 0.001
-tracks/0/type = "value"
-tracks/0/imported = false
-tracks/0/enabled = true
-tracks/0/path = NodePath("up_door:surface_material_override/0:next_pass")
-tracks/0/interp = 1
-tracks/0/loop_wrap = true
-tracks/0/keys = {
-"times": PackedFloat32Array(0),
-"transitions": PackedFloat32Array(1),
-"update": 1,
-"values": [SubResource("ShaderMaterial_g2jy4")]
-}
-
-[sub_resource type="Animation" id="Animation_g1ljn"]
-resource_name = "unfocus"
-length = 0.001
-tracks/0/type = "value"
-tracks/0/imported = false
-tracks/0/enabled = true
-tracks/0/path = NodePath("up_door:surface_material_override/0:next_pass")
-tracks/0/interp = 1
-tracks/0/loop_wrap = true
-tracks/0/keys = {
-"times": PackedFloat32Array(0),
-"transitions": PackedFloat32Array(1),
-"update": 1,
-"values": [null]
-}
-
-[sub_resource type="AnimationLibrary" id="AnimationLibrary_aw03c"]
-_data = {
-&"focus": SubResource("Animation_41bti"),
-&"unfocus": SubResource("Animation_g1ljn")
-}
-
-[sub_resource type="Animation" id="Animation_8n1ni"]
-length = 0.001
-tracks/0/type = "value"
-tracks/0/imported = false
-tracks/0/enabled = true
-tracks/0/path = NodePath(".:volume_db")
-tracks/0/interp = 1
-tracks/0/loop_wrap = true
-tracks/0/keys = {
-"times": PackedFloat32Array(0),
-"transitions": PackedFloat32Array(1),
-"update": 0,
-"values": [-10.0]
-}
-
-[sub_resource type="Animation" id="Animation_0gyq0"]
-resource_name = "off"
-tracks/0/type = "value"
-tracks/0/imported = false
-tracks/0/enabled = true
-tracks/0/path = NodePath(".:volume_db")
-tracks/0/interp = 1
-tracks/0/loop_wrap = true
-tracks/0/keys = {
-"times": PackedFloat32Array(0, 1),
-"transitions": PackedFloat32Array(1, 1),
-"update": 0,
-"values": [-10.0, -80.0]
-}
-
-[sub_resource type="Animation" id="Animation_kvxb5"]
-resource_name = "on"
-length = 0.001
-tracks/0/type = "value"
-tracks/0/imported = false
-tracks/0/enabled = true
-tracks/0/path = NodePath(".:volume_db")
-tracks/0/interp = 1
-tracks/0/loop_wrap = true
-tracks/0/keys = {
-"times": PackedFloat32Array(0),
-"transitions": PackedFloat32Array(1),
-"update": 0,
-"values": [-10.0]
-}
-
-[sub_resource type="AnimationLibrary" id="AnimationLibrary_8mj6r"]
-_data = {
-&"RESET": SubResource("Animation_8n1ni"),
-&"off": SubResource("Animation_0gyq0"),
-&"on": SubResource("Animation_kvxb5")
-}
 
 [sub_resource type="StandardMaterial3D" id="StandardMaterial3D_8k20m"]
 resource_name = "Material.105"
@@ -506,6 +353,67 @@ shadow_mesh = SubResource("ArrayMesh_qubb6")
 
 [sub_resource type="BoxShape3D" id="BoxShape3D_8xa1o"]
 size = Vector3(0.516113, 7.64682, 4.34131)
+
+[sub_resource type="Animation" id="Animation_hfd13"]
+length = 0.001
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath(".:position")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector3(-8.85324, 5.20236, 0.0533795)]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath(".:rotation")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector3(0, 0, 0)]
+}
+
+[sub_resource type="Animation" id="Animation_o07yh"]
+resource_name = "break"
+length = 14.0
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath(".:position")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 0.966667, 1.01, 1.1, 2.95667, 3, 3.09, 4.95667, 5, 5.09, 6.95667, 7, 7.09, 8.95667, 9, 9.09, 10.9667, 11.01, 11.1, 12.7667),
+"transitions": PackedFloat32Array(1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1),
+"update": 0,
+"values": [Vector3(-8.85324, 5.20236, 0.0533795), Vector3(-8.85324, 5.20236, 0.0533795), Vector3(-8.82994, 5.20236, 0.0533795), Vector3(-8.85324, 5.20236, 0.0533795), Vector3(-8.85324, 5.20236, 0.0533795), Vector3(-8.82994, 5.20236, 0.0533795), Vector3(-8.85324, 5.20236, 0.0533795), Vector3(-8.85324, 5.20236, 0.0533795), Vector3(-8.82994, 5.20236, 0.0533795), Vector3(-8.85324, 5.20236, 0.0533795), Vector3(-8.85324, 5.20236, 0.0533795), Vector3(-8.82994, 5.20236, 0.0533795), Vector3(-8.85324, 5.20236, 0.0533795), Vector3(-8.85324, 5.20236, 0.0533795), Vector3(-8.82994, 5.20236, 0.0533795), Vector3(-8.85324, 5.20236, 0.0533795), Vector3(-8.85324, 5.20236, 0.0533795), Vector3(-8.82994, 5.20236, 0.0533795), Vector3(-8.85324, 5.20236, 0.0533795), Vector3(-8.85324, 5.20236, 0.0533795)]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath(".:rotation")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0, 0.966667, 1, 1.1, 2.95667, 2.99, 3.09, 4.95667, 4.99, 5.09, 6.95667, 6.99, 7.09, 8.95667, 8.99, 9.09, 10.9667, 11, 11.1, 12.7667, 12.8962, 12.9962),
+"transitions": PackedFloat32Array(1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1),
+"update": 0,
+"values": [Vector3(0, 0, 0), Vector3(0, 0, 0), Vector3(0, 0.0349066, -0.0174533), Vector3(0, 0, 0), Vector3(0, 0, 0), Vector3(0, 0.0349066, -0.0174533), Vector3(0, 0, 0), Vector3(0, 0, 0), Vector3(0, 0.0349066, -0.0174533), Vector3(0, 0, 0), Vector3(0, 0, 0), Vector3(0, 0.0349066, -0.0174533), Vector3(0, 0, 0), Vector3(0, 0, 0), Vector3(0, 0.0349066, -0.0174533), Vector3(0, 0, 0), Vector3(0, 0, 0), Vector3(0, 0.0349066, -0.0174533), Vector3(0, 0, 0), Vector3(0, 0, 0), Vector3(0, 1.74533, 0), Vector3(0, 1.65806, 0)]
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_ukcon"]
+_data = {
+&"RESET": SubResource("Animation_hfd13"),
+&"break": SubResource("Animation_o07yh")
+}
 
 [sub_resource type="StandardMaterial3D" id="StandardMaterial3D_ukd4v"]
 resource_name = "Material.047"
@@ -2938,6 +2846,20 @@ tracks/101/path = NodePath("monster/Skeleton3D:mixamorig_RightToe_End")
 tracks/101/interp = 1
 tracks/101/loop_wrap = true
 tracks/101/keys = PackedFloat32Array(0, 1, 1.0672e-05, 0.193524, 1.6394e-06)
+tracks/102/type = "method"
+tracks/102/imported = false
+tracks/102/enabled = true
+tracks/102/path = NodePath("..")
+tracks/102/interp = 1
+tracks/102/loop_wrap = true
+tracks/102/keys = {
+"times": PackedFloat32Array(1.66667),
+"transitions": PackedFloat32Array(1),
+"values": [{
+"args": [],
+"method": &"hide_m"
+}]
+}
 
 [sub_resource type="AnimationLibrary" id="AnimationLibrary_fndje"]
 _data = {
@@ -2946,11 +2868,244 @@ _data = {
 &"monster_peek": SubResource("Animation_2mdqm")
 }
 
-[sub_resource type="BoxShape3D" id="BoxShape3D_bsjnm"]
-size = Vector3(1.2207, 19.8953, 24.0062)
+[sub_resource type="Animation" id="Animation_bws0a"]
+resource_name = "hide_m"
+length = 1.6667
+tracks/0/type = "method"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("../..")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0.4, 1.6, 1.66667),
+"transitions": PackedFloat32Array(1, 1, 1),
+"values": [{
+"args": [],
+"method": &"hide_m_dark"
+}, {
+"args": [],
+"method": &"kick_window"
+}, {
+"args": [],
+"method": &"hide_m"
+}]
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_fw7lb"]
+_data = {
+&"hide_m": SubResource("Animation_bws0a")
+}
 
 [sub_resource type="Environment" id="Environment_nx1ql"]
 background_mode = 1
+
+[sub_resource type="Animation" id="Animation_6m0iy"]
+resource_name = "DARK"
+length = 5.0
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath(".:omni_attenuation")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 5),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [1.0, 2.0]
+}
+tracks/1/type = "method"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("../..")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0, 0.0001),
+"transitions": PackedFloat32Array(1, 1),
+"values": [{
+"args": [],
+"method": &"horror_sound"
+}, {
+"args": [],
+"method": &"darkness"
+}]
+}
+tracks/2/type = "value"
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/path = NodePath("../../Cube_010:surface_material_override/0:albedo_color")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/keys = {
+"times": PackedFloat32Array(0, 5),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [Color(1, 1, 1, 1), Color(0, 0, 0, 1)]
+}
+tracks/3/type = "value"
+tracks/3/imported = false
+tracks/3/enabled = true
+tracks/3/path = NodePath("../../player/head/eyes/shake_camera/Camera3D/crosshair/CanvasLayer2/ColorRect:material:shader_parameter/pixelSize")
+tracks/3/interp = 1
+tracks/3/loop_wrap = true
+tracks/3/keys = {
+"times": PackedFloat32Array(0, 5),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [1024.0, 1024.0]
+}
+tracks/4/type = "value"
+tracks/4/imported = false
+tracks/4/enabled = true
+tracks/4/path = NodePath("../../player/head/eyes/shake_camera/Camera3D/crosshair/CanvasLayer2/ColorRect:material:shader_parameter/grainIntensity")
+tracks/4/interp = 1
+tracks/4/loop_wrap = true
+tracks/4/keys = {
+"times": PackedFloat32Array(0, 5),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [0.02, 0.0]
+}
+
+[sub_resource type="Animation" id="Animation_pc2cm"]
+resource_name = "DARK_2"
+length = 5.0
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath(".:omni_attenuation")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 5),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [1.0, 2.0]
+}
+tracks/1/type = "method"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("../..")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(),
+"transitions": PackedFloat32Array(),
+"values": []
+}
+tracks/2/type = "value"
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/path = NodePath("../../Cube_010:surface_material_override/0:albedo_color")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/keys = {
+"times": PackedFloat32Array(0, 5),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [Color(1, 1, 1, 1), Color(0, 0, 0, 1)]
+}
+tracks/3/type = "value"
+tracks/3/imported = false
+tracks/3/enabled = true
+tracks/3/path = NodePath("../../player/head/eyes/shake_camera/Camera3D/crosshair/CanvasLayer2/ColorRect:material:shader_parameter/pixelSize")
+tracks/3/interp = 1
+tracks/3/loop_wrap = true
+tracks/3/keys = {
+"times": PackedFloat32Array(0, 5),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [1024.0, 1024.0]
+}
+tracks/4/type = "value"
+tracks/4/imported = false
+tracks/4/enabled = true
+tracks/4/path = NodePath("../../player/head/eyes/shake_camera/Camera3D/crosshair/CanvasLayer2/ColorRect:material:shader_parameter/grainIntensity")
+tracks/4/interp = 1
+tracks/4/loop_wrap = true
+tracks/4/keys = {
+"times": PackedFloat32Array(0, 5),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [0.02, 0.0]
+}
+
+[sub_resource type="Animation" id="Animation_ukcon"]
+length = 0.001
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath(".:omni_attenuation")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [1.5]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("../../Cube_010:surface_material_override/0:albedo_color")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Color(0, 0, 0, 1)]
+}
+tracks/2/type = "value"
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/path = NodePath("../../player/head/eyes/shake_camera/Camera3D/crosshair/CanvasLayer2/ColorRect:material:shader_parameter/pixelSize")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [1024.0]
+}
+tracks/3/type = "value"
+tracks/3/imported = false
+tracks/3/enabled = true
+tracks/3/path = NodePath("../../player/head/eyes/shake_camera/Camera3D/crosshair/CanvasLayer2/ColorRect:material:shader_parameter/grainIntensity")
+tracks/3/interp = 1
+tracks/3/loop_wrap = true
+tracks/3/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [0.0]
+}
+
+[sub_resource type="Animation" id="Animation_t8aqj"]
+resource_name = "good"
+length = 0.001
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath(".:omni_attenuation")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [1.0]
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_g2jy4"]
+_data = {
+&"DARK": SubResource("Animation_6m0iy"),
+&"DARK_2": SubResource("Animation_pc2cm"),
+&"RESET": SubResource("Animation_ukcon"),
+&"good": SubResource("Animation_t8aqj")
+}
 
 [sub_resource type="BoxShape3D" id="BoxShape3D_kevok"]
 size = Vector3(18.9422, 1, 17.3431)
@@ -3088,6 +3243,54 @@ tracks/8/keys = {
 "update": 0,
 "values": [70.0]
 }
+tracks/9/type = "value"
+tracks/9/imported = false
+tracks/9/enabled = true
+tracks/9/path = NodePath("crosshair/CanvasLayer2/ColorRect:material:shader_parameter/grainIntensity")
+tracks/9/interp = 1
+tracks/9/loop_wrap = true
+tracks/9/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [0.04]
+}
+tracks/10/type = "value"
+tracks/10/imported = false
+tracks/10/enabled = true
+tracks/10/path = NodePath("crosshair/CanvasLayer2/ColorRect:material:shader_parameter/use_lens_distortion")
+tracks/10/interp = 1
+tracks/10/loop_wrap = true
+tracks/10/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [true]
+}
+tracks/11/type = "value"
+tracks/11/imported = false
+tracks/11/enabled = true
+tracks/11/path = NodePath("crosshair/CanvasLayer2/ColorRect:material:shader_parameter/lens_distortion_strength")
+tracks/11/interp = 1
+tracks/11/loop_wrap = true
+tracks/11/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [0.0]
+}
+tracks/12/type = "value"
+tracks/12/imported = false
+tracks/12/enabled = true
+tracks/12/path = NodePath("crosshair/black/black:visible")
+tracks/12/interp = 1
+tracks/12/loop_wrap = true
+tracks/12/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [true]
+}
 
 [sub_resource type="Animation" id="Animation_tgwq7"]
 resource_name = "always"
@@ -3218,6 +3421,154 @@ tracks/0/keys = {
 "values": [70.0, 65.0, 75.0]
 }
 
+[sub_resource type="Animation" id="Animation_atth1"]
+resource_name = "monster_open_door"
+length = 13.0
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath(".:fov")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 0.97, 1, 2, 2.97, 3, 4, 5, 5.03, 6.03, 7, 7.03, 8.03, 9, 9.03, 10.03, 11.0043, 11.0343, 12),
+"transitions": PackedFloat32Array(1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1),
+"update": 0,
+"values": [65.0, 70.0, 63.0, 70.0, 70.0, 63.0, 70.0, 70.0, 63.0, 70.0, 70.0, 63.0, 70.0, 70.0, 63.0, 70.0, 70.0, 63.0, 70.0]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("crosshair/CanvasLayer2/ColorRect:material:shader_parameter/shake")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [0.0]
+}
+tracks/2/type = "value"
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/path = NodePath("crosshair/CanvasLayer2/ColorRect:material:shader_parameter/noiseQuality")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [250.0]
+}
+tracks/3/type = "value"
+tracks/3/imported = false
+tracks/3/enabled = true
+tracks/3/path = NodePath("crosshair/CanvasLayer2/ColorRect:material:shader_parameter/noiseIntensity")
+tracks/3/interp = 1
+tracks/3/loop_wrap = true
+tracks/3/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [0.001]
+}
+tracks/4/type = "value"
+tracks/4/imported = false
+tracks/4/enabled = true
+tracks/4/path = NodePath("crosshair/CanvasLayer2/ColorRect:material:shader_parameter/offsetIntensity")
+tracks/4/interp = 1
+tracks/4/loop_wrap = true
+tracks/4/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [0.0045]
+}
+tracks/5/type = "value"
+tracks/5/imported = false
+tracks/5/enabled = true
+tracks/5/path = NodePath("crosshair/CanvasLayer2/ColorRect:material:shader_parameter/colorOffsetIntensity")
+tracks/5/interp = 1
+tracks/5/loop_wrap = true
+tracks/5/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [0.2]
+}
+tracks/6/type = "value"
+tracks/6/imported = false
+tracks/6/enabled = true
+tracks/6/path = NodePath("crosshair/CanvasLayer2/ColorRect:material:shader_parameter/pixelSize")
+tracks/6/interp = 1
+tracks/6/loop_wrap = true
+tracks/6/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [1024.0]
+}
+tracks/7/type = "value"
+tracks/7/imported = false
+tracks/7/enabled = true
+tracks/7/path = NodePath("crosshair/CanvasLayer2/ColorRect:material:shader_parameter/grainIntensity")
+tracks/7/interp = 1
+tracks/7/loop_wrap = true
+tracks/7/keys = {
+"times": PackedFloat32Array(0, 13),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [0.02, 0.106]
+}
+tracks/8/type = "value"
+tracks/8/imported = false
+tracks/8/enabled = true
+tracks/8/path = NodePath("crosshair/CanvasLayer2/ColorRect:material:shader_parameter/use_overlay")
+tracks/8/interp = 1
+tracks/8/loop_wrap = true
+tracks/8/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [false]
+}
+tracks/9/type = "value"
+tracks/9/imported = false
+tracks/9/enabled = true
+tracks/9/path = NodePath("crosshair/CanvasLayer2/ColorRect:material:shader_parameter/use_lens_distortion")
+tracks/9/interp = 1
+tracks/9/loop_wrap = true
+tracks/9/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [true]
+}
+tracks/10/type = "value"
+tracks/10/imported = false
+tracks/10/enabled = true
+tracks/10/path = NodePath("crosshair/CanvasLayer2/ColorRect:material:shader_parameter/lens_distortion_strength")
+tracks/10/interp = 1
+tracks/10/loop_wrap = true
+tracks/10/keys = {
+"times": PackedFloat32Array(0, 13),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [0.0, 0.065]
+}
+tracks/11/type = "value"
+tracks/11/imported = false
+tracks/11/enabled = true
+tracks/11/path = NodePath("crosshair/black/black:visible")
+tracks/11/interp = 1
+tracks/11/loop_wrap = true
+tracks/11/keys = {
+"times": PackedFloat32Array(0, 13),
+"transitions": PackedFloat32Array(1, 1),
+"update": 1,
+"values": [false, true]
+}
+
 [sub_resource type="Animation" id="Animation_atac8"]
 resource_name = "pick_up_axe"
 tracks/0/type = "bezier"
@@ -3336,6 +3687,7 @@ _data = {
 &"fight_with_axe": SubResource("Animation_lth2q"),
 &"headmove": SubResource("Animation_xftuo"),
 &"kill": SubResource("Animation_g6onl"),
+&"monster_open_door": SubResource("Animation_atth1"),
 &"pick_up_axe": SubResource("Animation_atac8"),
 &"screamer": SubResource("Animation_ga1kw")
 }
@@ -6606,6 +6958,21 @@ tracks/6/keys = {
 "method": &"Animation_end"
 }]
 }
+tracks/7/type = "audio"
+tracks/7/imported = false
+tracks/7/enabled = true
+tracks/7/path = NodePath("legs")
+tracks/7/interp = 1
+tracks/7/loop_wrap = true
+tracks/7/keys = {
+"clips": [{
+"end_offset": 0.0,
+"start_offset": 0.0,
+"stream": ExtResource("35_kxox5")
+}],
+"times": PackedFloat32Array(6.9)
+}
+tracks/7/use_blend = true
 
 [sub_resource type="AnimationLibrary" id="AnimationLibrary_kia0k"]
 _data = {
@@ -6856,12 +7223,52 @@ radius = 1.5
 [sub_resource type="SphereMesh" id="SphereMesh_m8x66"]
 
 [sub_resource type="StandardMaterial3D" id="StandardMaterial3D_epb1f"]
+albedo_color = Color(0, 0, 0, 1)
 albedo_texture = ExtResource("11_skuba")
 
 [sub_resource type="StandardMaterial3D" id="StandardMaterial3D_yyjpl"]
 albedo_color = Color(0, 0, 0, 1)
 
-[sub_resource type="BoxShape3D" id="BoxShape3D_5tk0i"]
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_8wrrn"]
+resource_name = "Material.064"
+transparency = 4
+cull_mode = 2
+albedo_color = Color(1, 1, 1, 0.821875)
+albedo_texture = ExtResource("47_i77jo")
+
+[sub_resource type="ArrayMesh" id="ArrayMesh_vseky"]
+_surfaces = [{
+"aabb": AABB(-0.00838115, -16.3059, -0.220643, 0.00838115, 32.6118, 0.441286),
+"format": 34896613377,
+"index_count": 36,
+"index_data": PackedByteArray("AAABAAIAAQADAAIAAAAEAAEAAgADAAUAAgAFAAAAAAAGAAQAAAAFAAYABAAHAAEAAQAHAAMABAAGAAcABQADAAcABQAHAAYA"),
+"name": "Material.064",
+"primitive": 3,
+"uv_scale": Vector4(0, 0, 0, 0),
+"vertex_count": 8,
+"vertex_data": PackedByteArray("/////wAAAAD//wAA//8AAP///////wAAAAD/////AAD//wAAAAAAAAAA//8AAAAAAAAAAAAAAAAAAAAA//8AAA==")
+}]
+blend_shape_mode = 0
+
+[sub_resource type="ArrayMesh" id="ArrayMesh_2roao"]
+resource_name = "window_room_001"
+_surfaces = [{
+"aabb": AABB(-0.00838115, -16.3059, -0.220643, 0.00838115, 32.6118, 0.441286),
+"attribute_data": PackedByteArray("mf0SBAMHv/yZ/b/8AwcSBJn9EgQDB7/8AwcSBJn9v/wDBxIEAwe//AMHv/wDBxIEmf2//Jn9EgSZ/RIEmf2//Jn9EgQDBxIEAwcSBJn9EgQDB7/8mf2//Jn9v/wDB7/8"),
+"format": 34896613399,
+"index_count": 36,
+"index_data": PackedByteArray("AAABAAIAAAADAAEABAAFAAYABAAHAAUACAAJAAoACAALAAkADAANAA4ADAAPAA0AEAARABIAEAATABEAFAAVABYAFAAXABUA"),
+"material": SubResource("StandardMaterial3D_8wrrn"),
+"name": "Material.064",
+"primitive": 3,
+"uv_scale": Vector4(0, 0, 0, 0),
+"vertex_count": 24,
+"vertex_data": PackedByteArray("/////wAAqir//wAA//+qKv///////6oq//8AAAAAqioAAP//AABU1QAAAAD//1TVAAAAAAAAVNUAAP////9U1f//AAAAAP+/AAAAAP///7///wAA////vwAAAAAAAP+//////////78AAP//AAD/v/////8AAP+/AAD//////7//////AAD//wAAAAAAAP////8AAAAA//8AAP//AAD/////AAD///5/AAD//////n/////////+fwAAAAD///5/qiqqKqoqqiqqKqoqqiqqKlTVVNVU1VTVVNVU1VTVVNUAAP9/AAD/fwAA/38AAP9/////f////3////9/////f////3////9/////f////3//f////3////9/////f///")
+}]
+blend_shape_mode = 0
+shadow_mesh = SubResource("ArrayMesh_vseky")
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_606he"]
 size = Vector3(2.2052, 2.3847, 2.60602)
 
 [sub_resource type="StandardMaterial3D" id="StandardMaterial3D_2bxth"]
@@ -6883,7 +7290,7 @@ _surfaces = [{
 }]
 blend_shape_mode = 0
 
-[sub_resource type="ArrayMesh" id="ArrayMesh_qybcx"]
+[sub_resource type="ArrayMesh" id="ArrayMesh_atth1"]
 resource_name = "TV_Cube_021"
 _surfaces = [{
 "aabb": AABB(0.415345, -3.89579, -1, 0.584655, 4.89579, 11.8842),
@@ -6920,7 +7327,7 @@ _surfaces = [{
 }]
 blend_shape_mode = 0
 
-[sub_resource type="ArrayMesh" id="ArrayMesh_jq5mg"]
+[sub_resource type="ArrayMesh" id="ArrayMesh_t8aqj"]
 resource_name = "TV_Cube_009"
 _surfaces = [{
 "aabb": AABB(0.415345, -3.89579, -1, 0.584655, 4.89579, 11.8842),
@@ -6952,7 +7359,7 @@ _surfaces = [{
 }]
 blend_shape_mode = 0
 
-[sub_resource type="ArrayMesh" id="ArrayMesh_secho"]
+[sub_resource type="ArrayMesh" id="ArrayMesh_6m0iy"]
 resource_name = "TV_Cube_008"
 _surfaces = [{
 "aabb": AABB(-0.00182855, -0.0636292, -0.451857, 0.00763414, 0.127268, 0.903715),
@@ -7019,7 +7426,7 @@ _surfaces = [{
 }]
 blend_shape_mode = 0
 
-[sub_resource type="ArrayMesh" id="ArrayMesh_53lsi"]
+[sub_resource type="ArrayMesh" id="ArrayMesh_o07yh"]
 resource_name = "TV_Cube_002"
 _surfaces = [{
 "aabb": AABB(-0.75956, -1.23097, -1.27772, 2.13106, 2.30208, 2.55544),
@@ -7064,318 +7471,200 @@ _surfaces = [{
 blend_shape_mode = 0
 shadow_mesh = SubResource("ArrayMesh_ohgl3")
 
-[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_ujsc4"]
-albedo_texture = ExtResource("45_kxox5")
-
-[sub_resource type="PlaneMesh" id="PlaneMesh_vxbcs"]
-
-[sub_resource type="ViewportTexture" id="ViewportTexture_iipc8"]
+[sub_resource type="ViewportTexture" id="ViewportTexture_hfd13"]
 viewport_path = NodePath("TV/Control/SubViewport")
 
-[sub_resource type="ViewportTexture" id="ViewportTexture_bsjnm"]
+[sub_resource type="ViewportTexture" id="ViewportTexture_ukcon"]
 viewport_path = NodePath("TV/Control/SubViewport")
 
-[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_wjlhh"]
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_g2jy4"]
 resource_local_to_scene = true
-albedo_texture = SubResource("ViewportTexture_iipc8")
+albedo_texture = SubResource("ViewportTexture_hfd13")
 emission_enabled = true
-emission_texture = SubResource("ViewportTexture_bsjnm")
+emission_energy_multiplier = 0.0
+emission_texture = SubResource("ViewportTexture_ukcon")
 
-[sub_resource type="ShaderMaterial" id="ShaderMaterial_bsjnm"]
-shader = ExtResource("13_ujsc4")
-shader_parameter/shake = 0.015
-shader_parameter/noiseQuality = 250.0
-shader_parameter/noiseIntensity = 0.001
-shader_parameter/offsetIntensity = 0.0045
-shader_parameter/colorOffsetIntensity = 0.2
-shader_parameter/pixelSize = 200.0
-shader_parameter/grainIntensity = 0.04
-shader_parameter/use_overlay = true
-shader_parameter/use_lens_distortion = true
-shader_parameter/overlay_color = Color(1, 1, 1, 10)
-shader_parameter/lens_distortion_strength = 0.038
+[sub_resource type="PlaneMesh" id="PlaneMesh_l7qay"]
 
-[sub_resource type="Animation" id="Animation_dcl7o"]
-length = 0.001
-tracks/0/type = "bezier"
-tracks/0/imported = false
-tracks/0/enabled = true
-tracks/0/path = NodePath("TV/Cube_001:rotation:x")
-tracks/0/interp = 1
-tracks/0/loop_wrap = true
-tracks/0/keys = {
-"handle_modes": PackedInt32Array(0),
-"points": PackedFloat32Array(0, -0.25, 0, 0.25, 0),
-"times": PackedFloat32Array(0)
-}
-tracks/1/type = "bezier"
-tracks/1/imported = false
-tracks/1/enabled = true
-tracks/1/path = NodePath("TV/Cube_001:rotation:y")
-tracks/1/interp = 1
-tracks/1/loop_wrap = true
-tracks/1/keys = {
-"handle_modes": PackedInt32Array(0),
-"points": PackedFloat32Array(0, -0.25, 0, 0.25, 0),
-"times": PackedFloat32Array(0)
-}
-tracks/2/type = "bezier"
-tracks/2/imported = false
-tracks/2/enabled = true
-tracks/2/path = NodePath("TV/Cube_001:rotation:z")
-tracks/2/interp = 1
-tracks/2/loop_wrap = true
-tracks/2/keys = {
-"handle_modes": PackedInt32Array(0),
-"points": PackedFloat32Array(0, -0.25, 0, 0.25, 0),
-"times": PackedFloat32Array(0)
-}
+[sub_resource type="ViewportTexture" id="ViewportTexture_f18gl"]
+viewport_path = NodePath("TV/Control/SubViewport")
 
-[sub_resource type="Animation" id="Animation_alreo"]
-resource_name = "insert"
-length = 0.4
-tracks/0/type = "bezier"
-tracks/0/imported = false
-tracks/0/enabled = true
-tracks/0/path = NodePath("TV/Cube_001:rotation:x")
-tracks/0/interp = 1
-tracks/0/loop_wrap = true
-tracks/0/keys = {
-"handle_modes": PackedInt32Array(0, 0),
-"points": PackedFloat32Array(0, -0.25, 0, 0.25, 0, 0, -0.25, 0, 0.25, 0),
-"times": PackedFloat32Array(0, 0.4)
-}
-tracks/1/type = "bezier"
-tracks/1/imported = false
-tracks/1/enabled = true
-tracks/1/path = NodePath("TV/Cube_001:rotation:y")
-tracks/1/interp = 1
-tracks/1/loop_wrap = true
-tracks/1/keys = {
-"handle_modes": PackedInt32Array(0, 0),
-"points": PackedFloat32Array(0, -0.25, 0, 0.25, 0, 0, -0.25, 0, 0.25, 0),
-"times": PackedFloat32Array(0, 0.4)
-}
-tracks/2/type = "bezier"
-tracks/2/imported = false
-tracks/2/enabled = true
-tracks/2/path = NodePath("TV/Cube_001:rotation:z")
-tracks/2/interp = 1
-tracks/2/loop_wrap = true
-tracks/2/keys = {
-"handle_modes": PackedInt32Array(0, 0),
-"points": PackedFloat32Array(0, -0.25, 0, 0.25, 0, 1.5708, -0.25, 0, 0.25, 0),
-"times": PackedFloat32Array(0, 0.4)
-}
-tracks/3/type = "bezier"
-tracks/3/imported = false
-tracks/3/enabled = true
-tracks/3/path = NodePath("TV/Cube_001:position:x")
-tracks/3/interp = 1
-tracks/3/loop_wrap = true
-tracks/3/keys = {
-"handle_modes": PackedInt32Array(0, 0),
-"points": PackedFloat32Array(-1.06572, -0.25, 0, 0.25, 0, -0.992265, -0.25, 0, 0.25, 0),
-"times": PackedFloat32Array(0, 0.4)
-}
-tracks/4/type = "bezier"
-tracks/4/imported = false
-tracks/4/enabled = true
-tracks/4/path = NodePath("TV/Cube_001:position:y")
-tracks/4/interp = 1
-tracks/4/loop_wrap = true
-tracks/4/keys = {
-"handle_modes": PackedInt32Array(0, 0),
-"points": PackedFloat32Array(0.204957, -0.25, 0, 0.25, 0, 0.257524, -0.25, 0, 0.25, 0),
-"times": PackedFloat32Array(0, 0.4)
-}
-tracks/5/type = "bezier"
-tracks/5/imported = false
-tracks/5/enabled = true
-tracks/5/path = NodePath("TV/Cube_001:position:z")
-tracks/5/interp = 1
-tracks/5/loop_wrap = true
-tracks/5/keys = {
-"handle_modes": PackedInt32Array(0, 0),
-"points": PackedFloat32Array(-0.327462, -0.25, 0, 0.25, 0, -0.327462, -0.25, 0, 0.25, 0),
-"times": PackedFloat32Array(0, 0.4)
-}
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_x3k52"]
+resource_local_to_scene = true
+albedo_texture = SubResource("ViewportTexture_f18gl")
 
-[sub_resource type="Animation" id="Animation_uli2l"]
-resource_name = "not_insert"
-length = 0.4
-tracks/0/type = "bezier"
-tracks/0/imported = false
-tracks/0/enabled = true
-tracks/0/path = NodePath("TV/Cube_001:position:x")
-tracks/0/interp = 1
-tracks/0/loop_wrap = true
-tracks/0/keys = {
-"handle_modes": PackedInt32Array(0, 0),
-"points": PackedFloat32Array(-0.992265, -0.25, 0, 0.25, 0, -1.066, -0.25, 0, 0.25, 0),
-"times": PackedFloat32Array(0, 0.4)
-}
-tracks/1/type = "bezier"
-tracks/1/imported = false
-tracks/1/enabled = true
-tracks/1/path = NodePath("TV/Cube_001:position:y")
-tracks/1/interp = 1
-tracks/1/loop_wrap = true
-tracks/1/keys = {
-"handle_modes": PackedInt32Array(0, 0),
-"points": PackedFloat32Array(0.257524, -0.25, 0, 0.25, 0, 0.205, -0.25, 0, 0.25, 0),
-"times": PackedFloat32Array(0, 0.4)
-}
-tracks/2/type = "bezier"
-tracks/2/imported = false
-tracks/2/enabled = true
-tracks/2/path = NodePath("TV/Cube_001:position:z")
-tracks/2/interp = 1
-tracks/2/loop_wrap = true
-tracks/2/keys = {
-"handle_modes": PackedInt32Array(0, 0),
-"points": PackedFloat32Array(-0.327462, -0.25, 0, 0.25, 0, -0.327462, -0.25, 0, 0.25, 0),
-"times": PackedFloat32Array(0, 0.4)
-}
-tracks/3/type = "bezier"
-tracks/3/imported = false
-tracks/3/enabled = true
-tracks/3/path = NodePath("TV/Cube_001:rotation:x")
-tracks/3/interp = 1
-tracks/3/loop_wrap = true
-tracks/3/keys = {
-"handle_modes": PackedInt32Array(0, 0),
-"points": PackedFloat32Array(0, -0.25, 0, 0.25, 0, 0, -0.25, 0, 0.25, 0),
-"times": PackedFloat32Array(0, 0.4)
-}
-tracks/4/type = "bezier"
-tracks/4/imported = false
-tracks/4/enabled = true
-tracks/4/path = NodePath("TV/Cube_001:rotation:y")
-tracks/4/interp = 1
-tracks/4/loop_wrap = true
-tracks/4/keys = {
-"handle_modes": PackedInt32Array(0, 0),
-"points": PackedFloat32Array(0, -0.25, 0, 0.25, 0, 0, -0.25, 0, 0.25, 0),
-"times": PackedFloat32Array(0, 0.4)
-}
-tracks/5/type = "bezier"
-tracks/5/imported = false
-tracks/5/enabled = true
-tracks/5/path = NodePath("TV/Cube_001:rotation:z")
-tracks/5/interp = 1
-tracks/5/loop_wrap = true
-tracks/5/keys = {
-"handle_modes": PackedInt32Array(0, 0),
-"points": PackedFloat32Array(1.5708, -0.25, 0, 0.25, 0, 0, -0.25, 0, 0.25, 0),
-"times": PackedFloat32Array(0, 0.4)
-}
-
-[sub_resource type="AnimationLibrary" id="AnimationLibrary_ypbwu"]
-_data = {
-&"RESET": SubResource("Animation_dcl7o"),
-&"insert": SubResource("Animation_alreo"),
-&"not_insert": SubResource("Animation_uli2l")
-}
-
-[sub_resource type="ShaderMaterial" id="ShaderMaterial_ig2ph"]
-render_priority = 0
-shader = ExtResource("17_nx1ql")
-shader_parameter/outline_color = Color(1, 1, 1, 1)
-shader_parameter/outline_width = 2.0
-
-[sub_resource type="Animation" id="Animation_2ksjd"]
+[sub_resource type="Animation" id="Animation_606he"]
+resource_name = "off"
 length = 0.001
 tracks/0/type = "value"
 tracks/0/imported = false
 tracks/0/enabled = true
-tracks/0/path = NodePath("TV/Cube:surface_material_override/0:next_pass")
+tracks/0/path = NodePath(".:material_override:emission_energy_multiplier")
 tracks/0/interp = 1
 tracks/0/loop_wrap = true
 tracks/0/keys = {
 "times": PackedFloat32Array(0),
 "transitions": PackedFloat32Array(1),
-"update": 1,
-"values": [SubResource("ShaderMaterial_ig2ph")]
+"update": 0,
+"values": [0.0]
 }
 
-[sub_resource type="Animation" id="Animation_2gnta"]
-resource_name = "focus"
-length = 0.1
+[sub_resource type="Animation" id="Animation_fw7lb"]
+resource_name = "on"
+length = 0.001
 tracks/0/type = "value"
 tracks/0/imported = false
 tracks/0/enabled = true
-tracks/0/path = NodePath("TV/Cube:surface_material_override/0:next_pass")
+tracks/0/path = NodePath(".:material_override:emission_energy_multiplier")
 tracks/0/interp = 1
 tracks/0/loop_wrap = true
 tracks/0/keys = {
 "times": PackedFloat32Array(0),
 "transitions": PackedFloat32Array(1),
-"update": 1,
-"values": [SubResource("ShaderMaterial_ig2ph")]
+"update": 0,
+"values": [1.0]
 }
 
-[sub_resource type="Animation" id="Animation_xlne8"]
-resource_name = "unfocus"
-length = 0.1
-tracks/0/type = "value"
-tracks/0/imported = false
-tracks/0/enabled = true
-tracks/0/path = NodePath("TV/Cube:surface_material_override/0:next_pass")
-tracks/0/interp = 1
-tracks/0/loop_wrap = true
-tracks/0/keys = {
-"times": PackedFloat32Array(0),
-"transitions": PackedFloat32Array(1),
-"update": 1,
-"values": [null]
-}
-
-[sub_resource type="AnimationLibrary" id="AnimationLibrary_65sad"]
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_606he"]
 _data = {
-&"RESET": SubResource("Animation_2ksjd"),
-&"focus": SubResource("Animation_2gnta"),
-&"unfocus": SubResource("Animation_xlne8")
+&"off": SubResource("Animation_606he"),
+&"on": SubResource("Animation_fw7lb")
 }
 
-[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_8wrrn"]
-resource_name = "Material.064"
-transparency = 4
-cull_mode = 2
-albedo_color = Color(1, 1, 1, 0.821875)
-albedo_texture = ExtResource("47_i77jo")
+[sub_resource type="VideoStreamTheora" id="VideoStreamTheora_g1ljn"]
+file = "res://video/lv_0_20250330092337.ogg"
 
-[sub_resource type="ArrayMesh" id="ArrayMesh_vseky"]
-_surfaces = [{
-"aabb": AABB(-0.00838115, -16.3059, -0.220643, 0.00838115, 32.6118, 0.441286),
-"format": 34896613377,
-"index_count": 36,
-"index_data": PackedByteArray("AAABAAIAAQADAAIAAAAEAAEAAgADAAUAAgAFAAAAAAAGAAQAAAAFAAYABAAHAAEAAQAHAAMABAAGAAcABQADAAcABQAHAAYA"),
-"name": "Material.064",
-"primitive": 3,
-"uv_scale": Vector4(0, 0, 0, 0),
-"vertex_count": 8,
-"vertex_data": PackedByteArray("/////wAAAAD//wAA//8AAP///////wAAAAD/////AAD//wAAAAAAAAAA//8AAAAAAAAAAAAAAAAAAAAA//8AAA==")
+[sub_resource type="Animation" id="Animation_bsjnm"]
+resource_name = "video"
+length = 50.98
+tracks/0/type = "method"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("..")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(48, 50.9333, 50.9667, 50.9673),
+"transitions": PackedFloat32Array(1, 1, 1, 1),
+"values": [{
+"args": [],
+"method": &"try_open_door"
+}, {
+"args": [],
+"method": &"after_video"
+}, {
+"args": [],
+"method": &"off"
+}, {
+"args": [],
+"method": &"after_video"
 }]
-blend_shape_mode = 0
+}
 
-[sub_resource type="ArrayMesh" id="ArrayMesh_2roao"]
-resource_name = "window_room_001"
-_surfaces = [{
-"aabb": AABB(-0.00838115, -16.3059, -0.220643, 0.00838115, 32.6118, 0.441286),
-"attribute_data": PackedByteArray("mf0SBAMHv/yZ/b/8AwcSBJn9EgQDB7/8AwcSBJn9v/wDBxIEAwe//AMHv/wDBxIEmf2//Jn9EgSZ/RIEmf2//Jn9EgQDBxIEAwcSBJn9EgQDB7/8mf2//Jn9v/wDB7/8"),
-"format": 34896613399,
-"index_count": 36,
-"index_data": PackedByteArray("AAABAAIAAAADAAEABAAFAAYABAAHAAUACAAJAAoACAALAAkADAANAA4ADAAPAA0AEAARABIAEAATABEAFAAVABYAFAAXABUA"),
-"material": SubResource("StandardMaterial3D_8wrrn"),
-"name": "Material.064",
-"primitive": 3,
-"uv_scale": Vector4(0, 0, 0, 0),
-"vertex_count": 24,
-"vertex_data": PackedByteArray("/////wAAqir//wAA//+qKv///////6oq//8AAAAAqioAAP//AABU1QAAAAD//1TVAAAAAAAAVNUAAP////9U1f//AAAAAP+/AAAAAP///7///wAA////vwAAAAAAAP+//////////78AAP//AAD/v/////8AAP+/AAD//////7//////AAD//wAAAAAAAP////8AAAAA//8AAP//AAD/////AAD///5/AAD//////n/////////+fwAAAAD///5/qiqqKqoqqiqqKqoqqiqqKlTVVNVU1VTVVNVU1VTVVNUAAP9/AAD/fwAA/38AAP9/////f////3////9/////f////3////9/////f////3//f////3////9/////f///")
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_bws0a"]
+_data = {
+&"video": SubResource("Animation_bsjnm")
+}
+
+[sub_resource type="Animation" id="Animation_ujsc4"]
+resource_name = "events_after_video"
+length = 37.0
+tracks/0/type = "method"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("knock_door")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(4, 7.03333, 10, 13.9667, 17, 18.9667, 25, 27.0333, 29, 31.0333, 32.9993, 35.019, 36.7667),
+"transitions": PackedFloat32Array(1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1),
+"values": [{
+"args": [],
+"method": &"lite_knock"
+}, {
+"args": [],
+"method": &"lite_knock2"
+}, {
+"args": [],
+"method": &"lite_knock4"
+}, {
+"args": [],
+"method": &"lite_knock3"
+}, {
+"args": [],
+"method": &"lite_knoc5"
+}, {
+"args": [],
+"method": &"hard_knock"
+}, {
+"args": [],
+"method": &"mad_punch"
+}, {
+"args": [],
+"method": &"mad_punch"
+}, {
+"args": [],
+"method": &"mad_punch"
+}, {
+"args": [],
+"method": &"mad_punch"
+}, {
+"args": [],
+"method": &"mad_punch"
+}, {
+"args": [],
+"method": &"mad_punch"
+}, {
+"args": [],
+"method": &"mad_punch2"
 }]
-blend_shape_mode = 0
-shadow_mesh = SubResource("ArrayMesh_vseky")
+}
+tracks/1/type = "method"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath(".")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0, 15.2, 20, 24, 25),
+"transitions": PackedFloat32Array(1, 1, 1, 1, 1),
+"values": [{
+"args": [],
+"method": &"amb_after_vid"
+}, {
+"args": [],
+"method": &"try_open_door"
+}, {
+"args": [],
+"method": &"dark_end"
+}, {
+"args": [],
+"method": &"break_door"
+}, {
+"args": [],
+"method": &"shake1_camera"
+}]
+}
+tracks/2/type = "audio"
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/path = NodePath("try_open_door2")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/keys = {
+"clips": [{
+"end_offset": 0.0,
+"start_offset": 0.0,
+"stream": ExtResource("51_bsjnm")
+}],
+"times": PackedFloat32Array(12.0333)
+}
+tracks/2/use_blend = true
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_bsjnm"]
+_data = {
+&"events_after_video": SubResource("Animation_ujsc4")
+}
 
 [node name="room_nightmare" instance=ExtResource("1_h88ac")]
 script = ExtResource("2_iipc8")
@@ -7399,12 +7688,10 @@ shape = SubResource("BoxShape3D_m088h")
 
 [node name="down_door" type="Node3D" parent="holodilnik" index="1"]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.315266, 3.10926, -1.26732)
-script = ExtResource("5_bsjnm")
 
 [node name="down_door" type="MeshInstance3D" parent="holodilnik/down_door" index="0"]
 mesh = SubResource("ArrayMesh_5iyks")
 skeleton = NodePath("")
-surface_material_override/0 = SubResource("StandardMaterial3D_606he")
 
 [node name="StaticBody3D" type="StaticBody3D" parent="holodilnik/down_door/down_door" index="0"]
 
@@ -7412,69 +7699,18 @@ surface_material_override/0 = SubResource("StandardMaterial3D_606he")
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.98687, -1.1507, -0.106873)
 shape = SubResource("BoxShape3D_atth1")
 
-[node name="Area3D" type="Area3D" parent="holodilnik/down_door/down_door" index="1"]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.91218, -0.00227356, -0.018743)
-collision_layer = 2
-collision_mask = 0
-script = ExtResource("15_cnloo")
-
-[node name="CollisionShape3D" type="CollisionShape3D" parent="holodilnik/down_door/down_door/Area3D" index="0"]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.0105972, -1.09155, -0.0852814)
-shape = SubResource("BoxShape3D_t8aqj")
-
-[node name="sound" type="AudioStreamPlayer3D" parent="holodilnik/down_door" index="1"]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.79102, 0, -0.729917)
-max_distance = 10.0
-
-[node name="AnimationPlayer" type="AnimationPlayer" parent="holodilnik/down_door" index="2"]
-libraries = {
-&"": SubResource("AnimationLibrary_ukcon")
-}
-
 [node name="up_door" type="Node3D" parent="holodilnik" index="2"]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.310777, 5.01542, -1.27428)
-script = ExtResource("8_bws0a")
 
 [node name="up_door" type="MeshInstance3D" parent="holodilnik/up_door" index="0"]
 mesh = SubResource("ArrayMesh_8y22h")
 skeleton = NodePath("")
-surface_material_override/0 = SubResource("StandardMaterial3D_l7qay")
 
 [node name="StaticBody3D" type="StaticBody3D" parent="holodilnik/up_door/up_door" index="0"]
 
 [node name="CollisionShape3D" type="CollisionShape3D" parent="holodilnik/up_door/up_door/StaticBody3D" index="0"]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.99822, 0.320129, -0.106506)
 shape = SubResource("BoxShape3D_x3k52")
-
-[node name="sound" type="AudioStreamPlayer3D" parent="holodilnik/up_door" index="1"]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.82515, 0.351851, -0.692853)
-max_distance = 10.0
-
-[node name="Area3D" type="Area3D" parent="holodilnik/up_door" index="2"]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.349233, -0.576117, 1.29073)
-collision_layer = 2
-collision_mask = 0
-script = ExtResource("15_cnloo")
-
-[node name="CollisionShape3D" type="CollisionShape3D" parent="holodilnik/up_door/Area3D" index="0"]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.6389, 0.900589, -1.37078)
-shape = SubResource("BoxShape3D_86rvv")
-
-[node name="AnimationPlayer" type="AnimationPlayer" parent="holodilnik/up_door" index="3"]
-libraries = {
-&"": SubResource("AnimationLibrary_aw03c")
-}
-
-[node name="sound" type="AudioStreamPlayer3D" parent="holodilnik" index="3"]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -0.258193)
-stream = ExtResource("9_fw7lb")
-volume_db = -10.0
-max_distance = 10.0
-
-[node name="sound" type="AnimationPlayer" parent="holodilnik/sound" index="0"]
-libraries = {
-&"": SubResource("AnimationLibrary_8mj6r")
-}
 
 [node name="door" type="Node3D" parent="." index="15"]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -8.85324, 5.20236, 0.0533795)
@@ -7490,6 +7726,11 @@ skeleton = NodePath("")
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.00805664, 0.054213, 2.137)
 shape = SubResource("BoxShape3D_8xa1o")
 
+[node name="AnimationPlayer" type="AnimationPlayer" parent="door" index="2"]
+libraries = {
+&"": SubResource("AnimationLibrary_ukcon")
+}
+
 [node name="monster_with_skeleton" type="Node3D" parent="." index="16"]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 11.5845, 1.52995, 0.512547)
 
@@ -7501,7 +7742,7 @@ bones/0/name = "mixamorig_Hips"
 bones/0/parent = -1
 bones/0/rest = Transform3D(-1, 7.12766e-08, -7.97192e-08, 7.12766e-08, 1, 3.14194e-15, 7.97192e-08, -2.54018e-15, -1, -0.0479207, -0.650915, 0.0204249)
 bones/0/enabled = true
-bones/0/position = Vector3(-0.0523938, 0.572712, 0.242374)
+bones/0/position = Vector3(-0.0523823, -1.70942, -0.138945)
 bones/0/rotation = Quaternion(-2.73973e-06, 1, -6.94303e-05, -1.35116e-06)
 bones/0/scale = Vector3(1, 1, 1)
 bones/1/name = "mixamorig_Spine"
@@ -7516,7 +7757,7 @@ bones/2/parent = 1
 bones/2/rest = Transform3D(1, -8.47256e-09, -9.02554e-09, 8.47256e-09, 1, 6.70552e-08, 9.02554e-09, -6.70552e-08, 1, 9.96133e-08, 0.384729, -3.70608e-07)
 bones/2/enabled = true
 bones/2/position = Vector3(9.96133e-08, 0.384729, -3.70608e-07)
-bones/2/rotation = Quaternion(-3.0268e-08, -3.58509e-09, 1.17157e-08, 1)
+bones/2/rotation = Quaternion(-3.5653e-08, -0.00845244, 0.1336, 0.990999)
 bones/2/scale = Vector3(1, 1, 1)
 bones/3/name = "mixamorig_Spine2"
 bones/3/parent = 2
@@ -7530,7 +7771,7 @@ bones/4/parent = 3
 bones/4/rest = Transform3D(1, -8.62797e-09, -3.37676e-09, 8.39754e-09, 0.998005, -0.0631407, 3.9148e-09, 0.0631407, 0.998005, 7.76566e-09, 0.49465, 1.79276e-07)
 bones/4/enabled = true
 bones/4/position = Vector3(-1.27189e-07, 0.494692, 3.78414e-08)
-bones/4/rotation = Quaternion(0.0306003, 0.00577655, 0.0859952, 0.995809)
+bones/4/rotation = Quaternion(0.0324825, 0.0142479, -0.184556, 0.982182)
 bones/4/scale = Vector3(1, 1, 1)
 bones/5/name = "mixamorig_Head"
 bones/5/parent = 4
@@ -7544,7 +7785,7 @@ bones/6/parent = 5
 bones/6/rest = Transform3D(1, 1.42093e-14, 7.10755e-15, -1.42093e-14, 1, -3.30877e-24, -7.10755e-15, 3.30867e-24, 1, -6.2674e-08, 1.7043, 0.334061)
 bones/6/enabled = true
 bones/6/position = Vector3(-1.84415e-06, 1.70436, 0.334061)
-bones/6/rotation = Quaternion(1.65436e-24, 3.55377e-15, -7.10464e-15, 1)
+bones/6/rotation = Quaternion(1.65436e-24, 3.55378e-15, -7.10465e-15, 1)
 bones/6/scale = Vector3(1, 1, 1)
 bones/7/name = "mixamorig_LeftShoulder"
 bones/7/parent = 3
@@ -7558,14 +7799,14 @@ bones/8/parent = 7
 bones/8/rest = Transform3D(0.99793, 0.0618181, 0.0177044, -0.0643033, 0.959362, 0.274754, -1.2666e-07, -0.275324, 0.961352, 7.07805e-07, 0.34322, -5.06639e-07)
 bones/8/enabled = true
 bones/8/position = Vector3(7.07805e-07, 0.34322, -5.06639e-07)
-bones/8/rotation = Quaternion(0.246626, -0.00700653, 0.380165, 0.891404)
+bones/8/rotation = Quaternion(0.259179, 0.00899899, -0.0323888, 0.965244)
 bones/8/scale = Vector3(1, 1, 1)
 bones/9/name = "mixamorig_LeftForeArm"
 bones/9/parent = 8
 bones/9/rest = Transform3D(0.999529, -0.0306351, 0.00152148, 0.0306728, 0.998299, -0.0495855, 1.62574e-07, 0.0496089, 0.998769, -3.09199e-07, 1.66138, 1.9744e-07)
 bones/9/enabled = true
 bones/9/position = Vector3(-3.09199e-07, 1.66138, 1.9744e-07)
-bones/9/rotation = Quaternion(-0.561954, 0.156117, 0.520662, 0.623495)
+bones/9/rotation = Quaternion(-0.562393, 0.118857, 0.583783, 0.573397)
 bones/9/scale = Vector3(1, 1, 1)
 bones/10/name = "mixamorig_LeftHand"
 bones/10/parent = 9
@@ -7586,7 +7827,7 @@ bones/12/parent = 11
 bones/12/rest = Transform3D(1, -1.12455e-06, 7.28186e-07, 1.28245e-06, 0.960729, -0.27749, -3.87538e-07, 0.27749, 0.960729, -0.0381482, 0.0863542, -2.38419e-07)
 bones/12/enabled = true
 bones/12/position = Vector3(-0.0381476, 0.086297, 4.93139e-05)
-bones/12/rotation = Quaternion(0.190107, -0.0783829, 0.0750227, 0.975749)
+bones/12/rotation = Quaternion(0.190107, -0.0783828, 0.0750227, 0.975749)
 bones/12/scale = Vector3(1, 1, 1)
 bones/13/name = "mixamorig_LeftHandThumb3"
 bones/13/parent = 12
@@ -7600,7 +7841,7 @@ bones/14/parent = 13
 bones/14/rest = Transform3D(1, 9.24338e-08, 1.39698e-08, -9.24338e-08, 1, -3.44589e-08, -1.39698e-08, 3.44589e-08, 1, 0.0278714, 0.121851, -1.20699e-06)
 bones/14/enabled = true
 bones/14/position = Vector3(0.0278664, 0.121876, 0.000128442)
-bones/14/rotation = Quaternion(1.72295e-08, 6.98492e-09, -4.62169e-08, 1)
+bones/14/rotation = Quaternion(1.72294e-08, 6.9849e-09, -4.62169e-08, 1)
 bones/14/scale = Vector3(1, 1, 1)
 bones/15/name = "mixamorig_LeftHandIndex1"
 bones/15/parent = 10
@@ -7614,21 +7855,21 @@ bones/16/parent = 15
 bones/16/rest = Transform3D(1, 5.80462e-07, -3.46822e-07, -5.87417e-07, 0.999792, -0.0204027, 3.34907e-07, 0.0204027, 0.999792, -0.000114366, 0.170392, -1.19209e-07)
 bones/16/enabled = true
 bones/16/position = Vector3(-0.000123695, 0.170373, -1.26814e-05)
-bones/16/rotation = Quaternion(0.637661, -0.209078, -0.135204, 0.728968)
+bones/16/rotation = Quaternion(0.0402918, -0.152657, 0.0659659, 0.985252)
 bones/16/scale = Vector3(1, 1, 1)
 bones/17/name = "mixamorig_LeftHandIndex3"
 bones/17/parent = 16
 bones/17/rest = Transform3D(1, -1.58777e-06, 8.12278e-07, 1.52564e-06, 0.997441, 0.0714879, -9.23707e-07, -0.0714879, 0.997441, -0.000346519, 0.157391, -1.78814e-07)
 bones/17/enabled = true
 bones/17/position = Vector3(-0.000325683, 0.157391, 1.61922e-05)
-bones/17/rotation = Quaternion(-5.35178e-07, -1.74316e-05, 0.00270864, 0.999996)
+bones/17/rotation = Quaternion(-5.12826e-07, -1.74569e-05, 0.00270864, 0.999996)
 bones/17/scale = Vector3(1, 1, 1)
 bones/18/name = "mixamorig_LeftHandIndex4"
 bones/18/parent = 17
 bones/18/rest = Transform3D(1, 7.4436e-07, 1.81608e-07, -7.4436e-07, 1, -5.88596e-07, -1.81608e-07, 5.88596e-07, 1, 0.000461705, 0.144116, 3.8743e-07)
 bones/18/enabled = true
 bones/18/position = Vector3(0.000454307, 0.144105, -4.57941e-05)
-bones/18/rotation = Quaternion(2.94298e-07, 9.0804e-08, -3.7218e-07, 1)
+bones/18/rotation = Quaternion(2.94298e-07, 9.08039e-08, -3.7218e-07, 1)
 bones/18/scale = Vector3(1, 1, 1)
 bones/19/name = "mixamorig_LeftHandMiddle1"
 bones/19/parent = 10
@@ -7642,21 +7883,21 @@ bones/20/parent = 19
 bones/20/rest = Transform3D(1, -1.47244e-07, 3.24083e-07, 1.38672e-07, 0.999654, 0.0262901, -3.27842e-07, -0.0262902, 0.999654, 9.05246e-05, 0.196001, 7.15256e-07)
 bones/20/enabled = true
 bones/20/position = Vector3(8.81031e-05, 0.195981, -3.23155e-05)
-bones/20/rotation = Quaternion(0.42985, -0.0534487, -0.0830067, 0.897487)
+bones/20/rotation = Quaternion(0.0389036, -0.00999693, 0.0037256, 0.999186)
 bones/20/scale = Vector3(1, 1, 1)
 bones/21/name = "mixamorig_LeftHandMiddle3"
 bones/21/parent = 20
 bones/21/rest = Transform3D(1, 2.61756e-07, -2.07664e-08, -2.62578e-07, 0.996784, -0.0801392, -2.77318e-10, 0.0801392, 0.996784, 0.000363402, 0.19063, -8.34465e-07)
 bones/21/enabled = true
 bones/21/position = Vector3(0.000355309, 0.190622, 0.000148874)
-bones/21/rotation = Quaternion(0.543073, -0.0656502, -0.078247, 0.83345)
+bones/21/rotation = Quaternion(0.256211, 0.059857, -0.178751, 0.948062)
 bones/21/scale = Vector3(1, 1, 1)
 bones/22/name = "mixamorig_LeftHandMiddle4"
 bones/22/parent = 21
 bones/22/rest = Transform3D(1, -3.66475e-07, 2.14205e-08, 3.66475e-07, 1, -5.59259e-07, -2.14203e-08, 5.59259e-07, 1, -0.00045418, 0.179707, 1.3113e-06)
 bones/22/enabled = true
 bones/22/position = Vector3(-0.000455494, 0.179712, -0.000129292)
-bones/22/rotation = Quaternion(2.7963e-07, 1.07102e-08, 1.83238e-07, 1)
+bones/22/rotation = Quaternion(2.79629e-07, 1.07102e-08, 1.83238e-07, 1)
 bones/22/scale = Vector3(1, 1, 1)
 bones/23/name = "mixamorig_LeftHandRing1"
 bones/23/parent = 10
@@ -7670,21 +7911,21 @@ bones/24/parent = 23
 bones/24/rest = Transform3D(1, 2.56368e-07, 2.31829e-09, -2.55859e-07, 0.998509, -0.054583, -1.63082e-08, 0.054583, 0.998509, 0.000244752, 0.16784, 4.76837e-07)
 bones/24/enabled = true
 bones/24/position = Vector3(0.000251532, 0.167839, -1.07662e-05)
-bones/24/rotation = Quaternion(0.496621, -0.0613197, -0.0995511, 0.860056)
+bones/24/rotation = Quaternion(0.114694, -0.0202527, -0.0138935, 0.993097)
 bones/24/scale = Vector3(1, 1, 1)
 bones/25/name = "mixamorig_LeftHandRing3"
 bones/25/parent = 24
 bones/25/rest = Transform3D(1, -1.81482e-07, 1.45797e-07, 1.80803e-07, 0.999989, 0.00464596, -1.46638e-07, -0.00464596, 0.999989, -0.000142351, 0.158297, -5.96046e-07)
 bones/25/enabled = true
 bones/25/position = Vector3(-0.000142781, 0.158314, 3.85985e-05)
-bones/25/rotation = Quaternion(0.38852, -0.047549, -0.0769812, 0.916987)
+bones/25/rotation = Quaternion(0.103905, -0.00931475, -0.0123174, 0.994467)
 bones/25/scale = Vector3(1, 1, 1)
 bones/26/name = "mixamorig_LeftHandRing4"
 bones/26/parent = 25
 bones/26/rest = Transform3D(1, -4.56348e-08, 3.72529e-09, 4.56348e-08, 1, -1.33878e-08, -3.72529e-09, 1.33878e-08, 1, -0.000103444, 0.148502, 8.34465e-07)
 bones/26/enabled = true
 bones/26/position = Vector3(-9.95173e-05, 0.148491, -0.000100038)
-bones/26/rotation = Quaternion(6.69388e-09, 1.86265e-09, 2.28174e-08, 1)
+bones/26/rotation = Quaternion(6.6939e-09, 1.86265e-09, 2.28174e-08, 1)
 bones/26/scale = Vector3(1, 1, 1)
 bones/27/name = "mixamorig_LeftHandPinky1"
 bones/27/parent = 10
@@ -7698,7 +7939,7 @@ bones/28/parent = 27
 bones/28/rest = Transform3D(1, -2.9455e-08, 1.37439e-07, 1.80424e-08, 0.996607, 0.0823107, -1.39397e-07, -0.0823107, 0.996607, -0.000189818, 0.144366, 2.98023e-08)
 bones/28/enabled = true
 bones/28/position = Vector3(-0.000191718, 0.144408, -8.9659e-06)
-bones/28/rotation = Quaternion(0.400956, -0.0535177, -0.0238737, 0.914221)
+bones/28/rotation = Quaternion(0.0093717, 0.0120108, 0.0654887, 0.997737)
 bones/28/scale = Vector3(1, 1, 1)
 bones/29/name = "mixamorig_LeftHandPinky3"
 bones/29/parent = 28
@@ -7706,7 +7947,7 @@ bones/29/rest = Transform3D(1, -2.85867e-07, 1.31634e-07, 2.8387e-07, 0.999889, 
 bones/29/enabled = true
 bones/29/position = Vector3(8.24602e-05, 0.116543, 1.0276e-05)
 bones/29/rotation = Quaternion(0.144971, -0.0475096, -0.0852831, 0.984608)
-bones/29/scale = Vector3(1, 1, 1)
+bones/29/scale = Vector3(1, 1, 0.999999)
 bones/30/name = "mixamorig_LeftHandPinky4"
 bones/30/parent = 29
 bones/30/rest = Transform3D(1, 3.04077e-07, -8.3819e-09, -3.04077e-07, 1, -8.84756e-09, 8.3819e-09, 8.84757e-09, 1, 0.000108138, 0.0986248, 8.9407e-08)
@@ -7726,14 +7967,14 @@ bones/32/parent = 31
 bones/32/rest = Transform3D(0.993221, 0.112135, 0.0306113, -0.116239, 0.958161, 0.261565, 1.68569e-07, -0.26335, 0.9647, 7.22241e-07, 0.34322, 1.11759e-08)
 bones/32/enabled = true
 bones/32/position = Vector3(7.22241e-07, 0.34322, 1.11759e-08)
-bones/32/rotation = Quaternion(0.0118635, -0.257277, -0.405006, 0.87729)
+bones/32/rotation = Quaternion(-0.025525, -0.0785231, -0.248404, 0.965131)
 bones/32/scale = Vector3(1, 1, 1)
 bones/33/name = "mixamorig_RightForeArm"
 bones/33/parent = 32
 bones/33/rest = Transform3D(0.999964, -0.00851808, 0.000405689, 0.00852774, 0.998831, -0.0475826, 9.76725e-08, 0.0475843, 0.998867, -1.37836e-07, 1.66182, 4.47035e-08)
 bones/33/enabled = true
 bones/33/position = Vector3(-1.37836e-07, 1.66182, 4.47035e-08)
-bones/33/rotation = Quaternion(-0.68976, 0.0387338, -0.287871, 0.663221)
+bones/33/rotation = Quaternion(-0.448413, -0.379335, -0.191794, 0.786286)
 bones/33/scale = Vector3(1, 1, 1)
 bones/34/name = "mixamorig_RightHand"
 bones/34/parent = 33
@@ -7755,7 +7996,7 @@ bones/36/rest = Transform3D(1, -1.18164e-06, 3.45309e-07, 1.22991e-06, 0.971098,
 bones/36/enabled = true
 bones/36/position = Vector3(0.0119744, 0.139071, -0.000113536)
 bones/36/rotation = Quaternion(3.65568e-06, 0.000684323, -0.0799908, 0.996795)
-bones/36/scale = Vector3(1, 1, 1)
+bones/36/scale = Vector3(1, 0.999999, 0.999999)
 bones/37/name = "mixamorig_RightHandThumb3"
 bones/37/parent = 36
 bones/37/rest = Transform3D(1, 1.69744e-06, -4.72126e-07, -1.70445e-06, 0.999883, -0.0152664, 4.46158e-07, 0.0152664, 0.999883, -0.0104575, 0.140216, -6.25849e-07)
@@ -7768,56 +8009,56 @@ bones/38/parent = 37
 bones/38/rest = Transform3D(1, -1.90537e-06, 1.6764e-08, 1.90537e-06, 1, -1.95112e-07, -1.67636e-08, 1.95112e-07, 1, -0.00148737, 0.12461, 1.19209e-07)
 bones/38/enabled = true
 bones/38/position = Vector3(-0.0015223, 0.124652, 3.12738e-05)
-bones/38/rotation = Quaternion(9.7556e-08, 8.3819e-09, 9.52685e-07, 1)
+bones/38/rotation = Quaternion(9.7556e-08, 8.38189e-09, 9.52685e-07, 1)
 bones/38/scale = Vector3(1, 1, 1)
 bones/39/name = "mixamorig_RightHandIndex1"
 bones/39/parent = 34
 bones/39/rest = Transform3D(0.965387, 0.253773, -0.0602264, -0.260822, 0.939298, -0.222916, 3.94881e-07, 0.230908, 0.972975, 0.117224, 0.452519, -0.0171004)
 bones/39/enabled = true
 bones/39/position = Vector3(0.117227, 0.452564, -0.0170953)
-bones/39/rotation = Quaternion(0.145759, -0.0123728, -0.00287691, 0.989239)
+bones/39/rotation = Quaternion(0.145759, -0.0123728, -0.00287692, 0.989239)
 bones/39/scale = Vector3(1, 1, 1)
 bones/40/name = "mixamorig_RightHandIndex2"
 bones/40/parent = 39
 bones/40/rest = Transform3D(1, 5.07009e-07, 1.69137e-07, -5.11975e-07, 0.999526, 0.0307811, -1.5345e-07, -0.0307811, 0.999526, 0.000406116, 0.175527, 1.04308e-06)
 bones/40/enabled = true
 bones/40/position = Vector3(0.000411674, 0.175446, -8.86991e-05)
-bones/40/rotation = Quaternion(0.595319, -0.101339, 0.122002, 0.787681)
+bones/40/rotation = Quaternion(0.0535904, -0.173873, 0.0274122, 0.982927)
 bones/40/scale = Vector3(1, 1, 1)
 bones/41/name = "mixamorig_RightHandIndex3"
 bones/41/parent = 40
 bones/41/rest = Transform3D(1, -3.2491e-07, 1.47417e-07, 3.17586e-07, 0.998884, 0.0472245, -1.62597e-07, -0.0472245, 0.998884, 3.95775e-05, 0.162192, -1.22935e-06)
 bones/41/enabled = true
 bones/41/position = Vector3(4.51086e-05, 0.16218, 0.000124213)
-bones/41/rotation = Quaternion(-1.5927e-06, 3.23301e-05, -0.00159624, 0.999999)
+bones/41/rotation = Quaternion(-1.59456e-06, 3.23412e-05, -0.00159625, 0.999999)
 bones/41/scale = Vector3(1, 1, 1)
 bones/42/name = "mixamorig_RightHandIndex4"
 bones/42/parent = 41
 bones/42/rest = Transform3D(1, 3.24799e-08, -7.49715e-08, -3.24799e-08, 1, -3.94881e-07, 7.49715e-08, 3.94881e-07, 1, -0.000442713, 0.149509, 9.53674e-07)
 bones/42/enabled = true
 bones/42/position = Vector3(-0.000453855, 0.149484, -7.15747e-05)
-bones/42/rotation = Quaternion(1.9744e-07, -3.74857e-08, -1.62399e-08, 1)
+bones/42/rotation = Quaternion(1.9744e-07, -3.74858e-08, -1.62399e-08, 1)
 bones/42/scale = Vector3(1, 1, 1)
 bones/43/name = "mixamorig_RightHandMiddle1"
 bones/43/parent = 34
 bones/43/rest = Transform3D(0.990887, 0.13125, -0.030259, -0.134692, 0.965559, -0.222606, -1.7602e-07, 0.224654, 0.974439, 0.0424651, 0.460737, -0.0193089)
 bones/43/enabled = true
 bones/43/position = Vector3(0.0424645, 0.460776, -0.0193393)
-bones/43/rotation = Quaternion(0.145797, -0.00612762, -0.00336945, 0.98929)
-bones/43/scale = Vector3(1, 1, 1)
+bones/43/rotation = Quaternion(0.145797, -0.00612762, -0.00336944, 0.98929)
+bones/43/scale = Vector3(0.999999, 1, 1)
 bones/44/name = "mixamorig_RightHandMiddle2"
 bones/44/parent = 43
 bones/44/rest = Transform3D(1, -5.11117e-08, -1.6572e-07, 5.26143e-08, 0.999959, 0.00907983, 1.65249e-07, -0.00907983, 0.999959, -9.49502e-05, 0.196954, 8.9407e-08)
 bones/44/enabled = true
 bones/44/position = Vector3(-9.04091e-05, 0.196915, 4.74764e-06)
-bones/44/rotation = Quaternion(0.593964, -0.100176, 0.129965, 0.787579)
+bones/44/rotation = Quaternion(0.0535716, -0.173747, 0.028925, 0.982907)
 bones/44/scale = Vector3(1, 1, 1)
 bones/45/name = "mixamorig_RightHandMiddle3"
 bones/45/parent = 44
 bones/45/rest = Transform3D(1, -9.23173e-08, -1.43607e-07, 8.40519e-08, 0.998401, -0.0565283, 1.48596e-07, 0.0565283, 0.998401, -0.000153497, 0.18807, 3.50177e-07)
 bones/45/enabled = true
 bones/45/position = Vector3(-0.00015955, 0.188143, 2.94335e-05)
-bones/45/rotation = Quaternion(5.06555e-07, 8.84762e-06, 0.00113697, 0.999999)
+bones/45/rotation = Quaternion(5.04692e-07, 8.83545e-06, 0.00113696, 0.999999)
 bones/45/scale = Vector3(1, 1, 1)
 bones/46/name = "mixamorig_RightHandMiddle4"
 bones/46/parent = 45
@@ -7831,56 +8072,56 @@ bones/47/parent = 34
 bones/47/rest = Transform3D(0.994443, 0.103015, -0.0217121, -0.105278, 0.973064, -0.205091, -1.11759e-07, 0.206237, 0.978502, -0.039929, 0.489127, -0.00950551)
 bones/47/enabled = true
 bones/47/position = Vector3(-0.039928, 0.489166, -0.00951922)
-bones/47/rotation = Quaternion(0.145799, -0.00470369, -0.00279258, 0.989299)
+bones/47/rotation = Quaternion(0.145799, -0.0047037, -0.0027926, 0.989299)
 bones/47/scale = Vector3(1, 1, 1)
 bones/48/name = "mixamorig_RightHandRing2"
 bones/48/parent = 47
 bones/48/rest = Transform3D(1, 1.82534e-08, -1.65355e-07, -2.07457e-08, 0.999886, -0.0150854, 1.65061e-07, 0.0150854, 0.999886, 3.69623e-05, 0.15899, -1.34856e-06)
 bones/48/enabled = true
 bones/48/position = Vector3(4.01046e-05, 0.158979, 8.964e-05)
-bones/48/rotation = Quaternion(0.593456, -0.100865, 0.13208, 0.787522)
+bones/48/rotation = Quaternion(0.0532822, -0.173809, 0.029511, 0.982894)
 bones/48/scale = Vector3(1, 1, 1)
 bones/49/name = "mixamorig_RightHandRing3"
 bones/49/parent = 48
 bones/49/rest = Transform3D(1, -1.0584e-07, 1.76948e-07, 9.61991e-08, 0.998561, 0.0536222, -1.82368e-07, -0.0536222, 0.998561, 0.000110053, 0.141906, 2.06381e-06)
 bones/49/enabled = true
 bones/49/position = Vector3(0.000109255, 0.141735, -0.000226748)
-bones/49/rotation = Quaternion(-1.41647e-07, 4.61968e-06, -0.000943341, 1)
+bones/49/rotation = Quaternion(-1.4351e-07, 4.60902e-06, -0.00094335, 1)
 bones/49/scale = Vector3(1, 1, 1)
 bones/50/name = "mixamorig_RightHandRing4"
 bones/50/parent = 49
 bones/50/rest = Transform3D(1, -2.22761e-07, -5.23868e-10, 2.22761e-07, 1, -3.89991e-09, 5.23869e-10, 3.89991e-09, 1, -0.00014732, 0.132577, -7.45058e-08)
 bones/50/enabled = true
 bones/50/position = Vector3(-0.000143372, 0.132789, 7.8348e-05)
-bones/50/rotation = Quaternion(1.94996e-09, -2.61934e-10, 1.1138e-07, 1)
+bones/50/rotation = Quaternion(1.94996e-09, -2.61934e-10, 1.11381e-07, 1)
 bones/50/scale = Vector3(1, 1, 1)
 bones/51/name = "mixamorig_RightHandPinky1"
 bones/51/parent = 34
 bones/51/rest = Transform3D(0.998942, -0.0454476, 0.00707233, 0.0459945, 0.987062, -0.1536, -1.01048e-07, 0.153762, 0.988108, -0.119767, 0.392851, -0.0137868)
 bones/51/enabled = true
 bones/51/position = Vector3(-0.119767, 0.39288, -0.0137925)
-bones/51/rotation = Quaternion(0.14581, -0.000269897, -0.00236082, 0.98931)
+bones/51/rotation = Quaternion(0.14581, -0.000269907, -0.00236081, 0.98931)
 bones/51/scale = Vector3(1, 1, 1)
 bones/52/name = "mixamorig_RightHandPinky2"
 bones/52/parent = 51
 bones/52/rest = Transform3D(1, 3.6384e-08, -2.78918e-07, -5.52567e-08, 0.997688, -0.0679654, 2.75801e-07, 0.0679654, 0.997688, -3.07281e-05, 0.154542, 7.45058e-07)
 bones/52/enabled = true
 bones/52/position = Vector3(-2.40035e-05, 0.15452, -4.23543e-05)
-bones/52/rotation = Quaternion(0.165599, 0.00640963, 0.0271301, 0.985799)
+bones/52/rotation = Quaternion(0.165599, 0.00640962, 0.0271301, 0.985799)
 bones/52/scale = Vector3(1, 1, 1)
 bones/53/name = "mixamorig_RightHandPinky3"
 bones/53/parent = 52
 bones/53/rest = Transform3D(1, 3.18613e-07, 2.10453e-07, -3.10823e-07, 0.999351, -0.0360318, -2.21797e-07, 0.0360318, 0.999351, 7.88877e-06, 0.12655, -3.50177e-07)
 bones/53/enabled = true
 bones/53/position = Vector3(8.69866e-07, 0.126546, 5.24329e-05)
-bones/53/rotation = Quaternion(0.592299, -0.100638, 0.137196, 0.787547)
+bones/53/rotation = Quaternion(0.0484741, -0.194868, 0.0656494, 0.977429)
 bones/53/scale = Vector3(1, 1, 1)
 bones/54/name = "mixamorig_RightHandPinky4"
 bones/54/parent = 53
 bones/54/rest = Transform3D(1, -2.68163e-07, -2.32844e-09, 2.68163e-07, 1, 1.03004e-06, 2.32817e-09, -1.03004e-06, 1, 2.33473e-05, 0.114599, -2.30968e-07)
 bones/54/enabled = true
 bones/54/position = Vector3(2.31352e-05, 0.114613, -8.12091e-06)
-bones/54/rotation = Quaternion(-5.15021e-07, -1.16415e-09, 1.34081e-07, 1)
+bones/54/rotation = Quaternion(-5.1502e-07, -1.16415e-09, 1.34082e-07, 1)
 bones/54/scale = Vector3(1, 1, 1)
 bones/55/name = "mixamorig_LeftUpLeg"
 bones/55/parent = 0
@@ -7944,13 +8185,13 @@ bones/63/rest = Transform3D(0.946357, 0.183925, 0.265667, 1.27405e-06, 0.822188,
 bones/63/enabled = true
 bones/63/position = Vector3(-1.94728e-05, 0.333345, 1.38017e-05)
 bones/63/rotation = Quaternion(0.294145, 0.156323, -0.0488314, 0.941625)
-bones/63/scale = Vector3(1, 1, 1)
+bones/63/scale = Vector3(0.999999, 1, 1)
 bones/64/name = "mixamorig_RightToe_End"
 bones/64/parent = 63
 bones/64/rest = Transform3D(1, 1.07713e-07, -3.45486e-06, -1.07713e-07, 1, -7.54369e-08, 3.45486e-06, 7.54373e-08, 1, -1.6822e-08, 0.193515, 1.90295e-07)
 bones/64/enabled = true
 bones/64/position = Vector3(1.0672e-05, 0.193524, 1.6394e-06)
-bones/64/rotation = Quaternion(3.77186e-08, -1.72743e-06, -5.38566e-08, 1)
+bones/64/rotation = Quaternion(3.77186e-08, -1.72743e-06, -5.38564e-08, 1)
 bones/64/scale = Vector3(1, 1, 1)
 
 [node name="monster_002" type="MeshInstance3D" parent="monster_with_skeleton/monster/Skeleton3D" index="0"]
@@ -7963,20 +8204,20 @@ surface_material_override/2 = SubResource("StandardMaterial3D_nyyp0")
 libraries = {
 &"": SubResource("AnimationLibrary_fndje")
 }
+speed_scale = 1.5
 
 [node name="knock" type="AudioStreamPlayer3D" parent="monster_with_skeleton" index="2"]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 2.02703, -2.35095)
 stream = ExtResource("9_pc2cm")
+volume_db = 10.0
 pitch_scale = 0.8
 max_distance = 20.0
 
-[node name="view_area" type="Area3D" parent="monster_with_skeleton" index="3" groups=["view_monster"]]
-collision_layer = 64
-collision_mask = 64
-
-[node name="CollisionShape3D" type="CollisionShape3D" parent="monster_with_skeleton/view_area" index="0"]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.64256, 6.17366, 0.112702)
-shape = SubResource("BoxShape3D_bsjnm")
+[node name="hide_m" type="AnimationPlayer" parent="monster_with_skeleton" index="3"]
+root_node = NodePath("../AnimationPlayer")
+libraries = {
+&"": SubResource("AnimationLibrary_fw7lb")
+}
 
 [node name="environment_light" type="Node" parent="." index="17"]
 
@@ -7986,6 +8227,12 @@ environment = SubResource("Environment_nx1ql")
 [node name="OmniLight3D" type="OmniLight3D" parent="environment_light" index="1"]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.453232, 9.08503, 0)
 omni_range = 4096.0
+omni_attenuation = 1.5
+
+[node name="dark" type="AnimationPlayer" parent="environment_light/OmniLight3D" index="0"]
+libraries = {
+&"": SubResource("AnimationLibrary_g2jy4")
+}
 
 [node name="collision" type="Node3D" parent="." index="18"]
 
@@ -8472,22 +8719,22 @@ bones/0/name = "UpperArm.R"
 bones/0/parent = -1
 bones/0/rest = Transform3D(0, -1, 0, 1, 0, 3.42727e-07, -3.42727e-07, 0, 1, -0.0521164, 8.00988e-07, -1.31731e-07)
 bones/0/enabled = true
-bones/0/position = Vector3(-2.52247, -0.760232, -2.39955)
-bones/0/rotation = Quaternion(-0.526492, -0.0929673, 0.80339, 0.262161)
+bones/0/position = Vector3(-0.0521164, 8.00988e-07, -1.31731e-07)
+bones/0/rotation = Quaternion(-1.21172e-07, 1.21172e-07, 0.707107, 0.707107)
 bones/0/scale = Vector3(1, 1, 1)
 bones/1/name = "LowArm.R"
 bones/1/parent = 0
 bones/1/rest = Transform3D(0.999924, 0.0107292, -0.00611128, -0.010778, 0.99991, -0.0080062, 0.00602483, 0.00807145, 0.999949, -1.45274e-07, 5.10981, -1.05894e-06)
 bones/1/enabled = true
 bones/1/position = Vector3(-1.45274e-07, 5.10981, -1.05894e-06)
-bones/1/rotation = Quaternion(-0.159518, -0.0253581, 0.587925, 0.792625)
+bones/1/rotation = Quaternion(0.00401952, -0.00303411, -0.00537695, 0.999973)
 bones/1/scale = Vector3(1, 1, 1)
 bones/2/name = "Wrist.R"
 bones/2/parent = 1
 bones/2/rest = Transform3D(0.998912, -0.0451412, 0.0117099, 0.0448533, 0.99871, 0.0237865, -0.0127685, -0.0232354, 0.999648, -1.04308e-07, 4.50457, -1.5134e-06)
 bones/2/enabled = true
 bones/2/position = Vector3(-1.04308e-07, 4.50457, -1.5134e-06)
-bones/2/rotation = Quaternion(-0.0117595, 0.00612167, 0.0225063, 0.999659)
+bones/2/rotation = Quaternion(-0.0117595, 0.00612168, 0.0225063, 0.999659)
 bones/2/scale = Vector3(1, 1, 0.999999)
 bones/3/name = "Little1.R"
 bones/3/parent = 2
@@ -8501,21 +8748,21 @@ bones/4/parent = 3
 bones/4/rest = Transform3D(0.994282, 0.0373419, -0.100046, -0.0654165, 0.953491, -0.294238, 0.0844054, 0.2991, 0.950481, 2.98023e-07, 3.51943, 2.01166e-07)
 bones/4/enabled = true
 bones/4/position = Vector3(2.98023e-07, 3.51943, 2.01166e-07)
-bones/4/rotation = Quaternion(0.198661, -0.171634, 0.496686, 0.827272)
+bones/4/rotation = Quaternion(0.150258, -0.0467107, -0.0260227, 0.9872)
 bones/4/scale = Vector3(1, 1, 1)
 bones/5/name = "Little3.R"
 bones/5/parent = 4
 bones/5/rest = Transform3D(0.987171, -0.106268, 0.119165, 0.111019, 0.993238, -0.0339518, -0.114752, 0.0467459, 0.992294, 1.01328e-06, 0.929183, 1.74344e-06)
 bones/5/enabled = true
 bones/5/position = Vector3(1.01328e-06, 0.929183, 1.74344e-06)
-bones/5/rotation = Quaternion(0.149962, -0.00670658, 0.565566, 0.810927)
+bones/5/rotation = Quaternion(0.0202436, 0.05868, 0.0545079, 0.996582)
 bones/5/scale = Vector3(1, 1, 1)
 bones/6/name = "Little4.R"
 bones/6/parent = 5
 bones/6/rest = Transform3D(0.99973, 0.0232267, 0.000979729, -0.0232473, 0.99885, 0.0419426, -4.41633e-06, -0.041954, 0.99912, -2.08616e-07, 0.841548, -3.72529e-08)
 bones/6/enabled = true
 bones/6/position = Vector3(-2.08616e-07, 0.841548, -3.72529e-08)
-bones/6/rotation = Quaternion(0.0813318, -0.0408429, 0.519478, 0.849623)
+bones/6/rotation = Quaternion(-0.0209802, 0.000246107, -0.0116218, 0.999712)
 bones/6/scale = Vector3(1, 1, 1)
 bones/7/name = "Ring1.R"
 bones/7/parent = 2
@@ -8529,21 +8776,21 @@ bones/8/parent = 7
 bones/8/rest = Transform3D(0.994201, -0.107055, 0.0101918, 0.107511, 0.987315, -0.116837, 0.00244545, 0.117255, 0.993099, 3.27826e-07, 3.53373, -1.2666e-07)
 bones/8/enabled = true
 bones/8/position = Vector3(3.27826e-07, 3.53373, -1.2666e-07)
-bones/8/rotation = Quaternion(0.0765302, -0.0742299, 0.638826, 0.761928)
+bones/8/rotation = Quaternion(0.0587095, 0.00194275, 0.0538125, 0.996822)
 bones/8/scale = Vector3(1, 1, 1)
 bones/9/name = "Ring3.R"
 bones/9/parent = 8
 bones/9/rest = Transform3D(0.997004, -0.0773473, 0.000271024, 0.0773393, 0.996941, 0.011307, -0.00114476, -0.0112521, 0.999936, -2.38419e-07, 1.40481, -6.4075e-07)
 bones/9/enabled = true
 bones/9/position = Vector3(-2.38419e-07, 1.40481, -6.4075e-07)
-bones/9/rotation = Quaternion(0.023635, -0.0373656, 0.630962, 0.774553)
+bones/9/rotation = Quaternion(-0.00564408, 0.000354218, 0.0387013, 0.999235)
 bones/9/scale = Vector3(1, 1, 1)
 bones/10/name = "Ring4.R"
 bones/10/parent = 9
 bones/10/rest = Transform3D(0.995151, 0.0983431, -0.00162702, -0.0983565, 0.995021, -0.0161115, 3.4467e-05, 0.0161934, 0.999869, 1.78814e-07, 0.916714, -3.76254e-07)
 bones/10/enabled = true
 bones/10/position = Vector3(1.78814e-07, 0.916714, -3.76254e-07)
-bones/10/rotation = Quaternion(0.0304191, -0.048517, 0.559922, 0.826564)
+bones/10/rotation = Quaternion(0.00808629, -0.00041589, -0.0492362, 0.998754)
 bones/10/scale = Vector3(1, 1, 1)
 bones/11/name = "Middle1.R"
 bones/11/parent = 2
@@ -8557,21 +8804,21 @@ bones/12/parent = 11
 bones/12/rest = Transform3D(0.993827, -0.11089, -0.00343371, 0.110942, 0.993167, 0.0362129, -0.00060542, -0.0363703, 0.999338, -7.45058e-08, 3.51101, -9.0152e-07)
 bones/12/enabled = true
 bones/12/position = Vector3(-7.45058e-08, 3.51101, -9.0152e-07)
-bones/12/rotation = Quaternion(0.0121992, -0.0266166, 0.692978, 0.720364)
+bones/12/rotation = Quaternion(-0.0181769, -0.000708284, 0.0555531, 0.99829)
 bones/12/scale = Vector3(1, 1, 1)
 bones/13/name = "Middle3.R"
 bones/13/parent = 12
 bones/13/rest = Transform3D(0.997233, -0.0743417, -1.10587e-05, 0.0743415, 0.99723, -0.00242077, 0.000190992, 0.00241325, 0.999997, 7.15256e-07, 1.70018, 1.55717e-06)
 bones/13/enabled = true
 bones/13/position = Vector3(7.15256e-07, 1.70018, 1.55717e-06)
-bones/13/rotation = Quaternion(0.0266139, -0.0392302, 0.678958, 0.732645)
+bones/13/rotation = Quaternion(0.00120934, -5.05476e-05, 0.0371966, 0.999307)
 bones/13/scale = Vector3(1, 1, 1)
 bones/14/name = "Middle4.R"
 bones/14/parent = 13
 bones/14/rest = Transform3D(0.99579, 0.0916614, 0.000399027, -0.0916622, 0.995779, 0.00468856, 3.24173e-05, -0.0047054, 0.999989, 1.41561e-07, 0.982113, -1.00024e-06)
 bones/14/enabled = true
 bones/14/position = Vector3(1.41561e-07, 0.982113, -1.00024e-06)
-bones/14/rotation = Quaternion(0.0207333, -0.0388068, 0.615935, 0.786568)
+bones/14/rotation = Quaternion(-0.00235097, 9.17493e-05, -0.0458793, 0.998944)
 bones/14/scale = Vector3(1, 1, 1)
 bones/15/name = "Index1.R"
 bones/15/parent = 2
@@ -8585,196 +8832,196 @@ bones/16/parent = 15
 bones/16/rest = Transform3D(0.993577, -0.111486, -0.0193745, 0.113007, 0.968808, 0.220546, -0.00581751, -0.221319, 0.975184, 2.98023e-07, 3.61486, 2.68221e-07)
 bones/16/enabled = true
 bones/16/position = Vector3(2.98023e-07, 3.61486, 2.68221e-07)
-bones/16/rotation = Quaternion(-0.0619705, 0.0198386, 0.632711, 0.771649)
+bones/16/rotation = Quaternion(-0.111339, -0.00341602, 0.0565663, 0.992166)
 bones/16/scale = Vector3(1, 1, 1)
 bones/17/name = "Index3.R"
 bones/17/parent = 16
 bones/17/rest = Transform3D(0.996484, -0.083778, 2.99706e-05, 0.083778, 0.996484, -0.000711697, 2.97594e-05, 0.000711706, 1, -8.9407e-08, 1.16203, 6.79167e-07)
 bones/17/enabled = true
 bones/17/position = Vector3(-8.9407e-08, 1.16203, 6.79167e-07)
-bones/17/rotation = Quaternion(0.0298471, -0.0436282, 0.61988, 0.782914)
+bones/17/rotation = Quaternion(0.000356164, 5.28322e-08, 0.0419259, 0.999121)
 bones/17/scale = Vector3(1, 1, 1)
 bones/18/name = "Index4.R"
 bones/18/parent = 17
 bones/18/rest = Transform3D(0.99402, 0.109193, -0.00102973, -0.109198, 0.99398, -0.00891415, 5.01623e-05, 0.00897328, 0.99996, -7.07805e-08, 0.825302, 1.05053e-06)
 bones/18/enabled = true
 bones/18/position = Vector3(-7.07805e-08, 0.825302, 1.05053e-06)
-bones/18/rotation = Quaternion(0.0286924, -0.0489139, 0.541256, 0.838944)
+bones/18/rotation = Quaternion(0.0044786, -0.000270379, -0.0546801, 0.998494)
 bones/18/scale = Vector3(1, 1, 1)
 bones/19/name = "Thumb1.R"
 bones/19/parent = 2
 bones/19/rest = Transform3D(0.993137, 0.109666, -0.0406561, -0.102657, 0.650753, -0.752318, -0.056047, 0.751328, 0.657544, 2.58908e-07, 2.35405, 1.4808e-07)
 bones/19/enabled = true
 bones/19/position = Vector3(2.58908e-07, 2.35405, 1.4808e-07)
-bones/19/rotation = Quaternion(0.413775, 0.00423528, -0.0584273, 0.908492)
+bones/19/rotation = Quaternion(0.413775, 0.00423522, -0.0584275, 0.908492)
 bones/19/scale = Vector3(1, 1, 1)
 bones/20/name = "Thumb2.R"
 bones/20/parent = 19
 bones/20/rest = Transform3D(0.988981, -0.143549, 0.0361957, 0.145873, 0.903228, -0.403609, 0.0252447, 0.404442, 0.914215, 1.63913e-07, 2.10945, -7.93487e-07)
 bones/20/enabled = true
 bones/20/position = Vector3(1.63913e-07, 2.10945, -7.93487e-07)
-bones/20/rotation = Quaternion(0.42492, -0.445577, 0.3289, 0.716051)
+bones/20/rotation = Quaternion(0.207086, 0.00280644, 0.0741723, 0.975503)
 bones/20/scale = Vector3(1, 1, 1)
 bones/21/name = "Thumb3.R"
 bones/21/parent = 20
 bones/21/rest = Transform3D(0.998167, 0.0560119, 0.0229294, -0.0605188, 0.928378, 0.366676, -0.00074893, -0.367391, 0.930066, 1.78814e-07, 0.422194, 9.46224e-07)
 bones/21/enabled = true
 bones/21/position = Vector3(1.78814e-07, 0.422194, 9.46224e-07)
-bones/21/rotation = Quaternion(0.0670395, -0.327345, 0.404015, 0.851542)
+bones/21/rotation = Quaternion(-0.186897, 0.00602861, -0.0296693, 0.981913)
 bones/21/scale = Vector3(1, 1, 1)
 bones/22/name = "UpperArm.L"
 bones/22/parent = -1
 bones/22/rest = Transform3D(0, 1, 0, -1, 0, 3.42727e-07, 3.42727e-07, 0, 1, 4.05212, -5.28721e-07, 1.79633e-07)
 bones/22/enabled = true
-bones/22/position = Vector3(3.5712, 1.24251, -3.67389)
-bones/22/rotation = Quaternion(-0.347816, 0.126896, -0.812866, 0.449634)
+bones/22/position = Vector3(4.05212, -5.28721e-07, 1.79633e-07)
+bones/22/rotation = Quaternion(-1.21172e-07, -1.21172e-07, -0.707107, 0.707107)
 bones/22/scale = Vector3(1, 1, 1)
 bones/23/name = "LowArm.L"
 bones/23/parent = 22
 bones/23/rest = Transform3D(0.999924, -0.0107292, 0.00611127, 0.010778, 0.99991, -0.00800619, -0.00602482, 0.00807145, 0.999949, -4.88464e-08, 5.10981, -7.47579e-07)
 bones/23/enabled = true
 bones/23/position = Vector3(-4.88464e-08, 5.10981, -7.47579e-07)
-bones/23/rotation = Quaternion(0.591745, 0.60433, -0.0736531, 0.528391)
+bones/23/rotation = Quaternion(0.00401952, 0.0030341, 0.00537695, 0.999973)
 bones/23/scale = Vector3(1, 1, 1)
 bones/24/name = "Wrist.L"
 bones/24/parent = 23
 bones/24/rest = Transform3D(0.998912, 0.0451412, -0.0117098, -0.0448533, 0.99871, 0.0237865, 0.0127685, -0.0232354, 0.999648, 1.19209e-07, 4.50457, -6.33299e-07)
 bones/24/enabled = true
 bones/24/position = Vector3(1.19209e-07, 4.50457, -6.33299e-07)
-bones/24/rotation = Quaternion(0.00686034, -0.00558032, -0.101747, 0.994771)
+bones/24/rotation = Quaternion(-0.0117595, -0.00612168, -0.0225063, 0.999659)
 bones/24/scale = Vector3(1, 1, 0.999999)
 bones/25/name = "Little1.L"
 bones/25/parent = 24
 bones/25/rest = Transform3D(0.994923, -0.100596, 0.00306662, 0.0961681, 0.959232, 0.265754, -0.0296753, -0.264109, 0.964036, -2.38419e-07, 2.35405, 4.33531e-07)
 bones/25/enabled = true
 bones/25/position = Vector3(-2.38419e-07, 2.35405, 4.33531e-07)
-bones/25/rotation = Quaternion(-0.153046, 0.0446335, -0.0378588, 0.986484)
+bones/25/rotation = Quaternion(-0.133841, 0.00827049, 0.0497019, 0.989721)
 bones/25/scale = Vector3(1, 1, 1)
 bones/26/name = "Little2.L"
 bones/26/parent = 25
 bones/26/rest = Transform3D(0.999695, 0.0150807, -0.0195641, -0.0202579, 0.95373, -0.299982, 0.0141349, 0.300286, 0.953744, 1.78814e-07, 3.52179, 3.94881e-07)
 bones/26/enabled = true
 bones/26/position = Vector3(1.78814e-07, 3.52179, 3.94881e-07)
-bones/26/rotation = Quaternion(-0.0794902, 0.134632, -0.853541, 0.497014)
+bones/26/rotation = Quaternion(0.151839, -0.00852423, -0.00893897, 0.988328)
 bones/26/scale = Vector3(1, 1, 1)
 bones/27/name = "Little3.L"
 bones/27/parent = 26
 bones/27/rest = Transform3D(0.997596, 0.0692769, -0.00154799, -0.0692896, 0.997025, -0.0337723, -0.000796255, 0.0337984, 0.999428, 2.08616e-07, 0.926572, 5.88596e-07)
 bones/27/enabled = true
 bones/27/position = Vector3(2.08616e-07, 0.926572, 5.88596e-07)
-bones/27/rotation = Quaternion(-0.153774, 0.0270423, -0.87501, 0.458236)
+bones/27/rotation = Quaternion(0.0169053, -0.000188074, -0.0346674, 0.999256)
 bones/27/scale = Vector3(1, 1, 1)
 bones/28/name = "Little4.L"
 bones/28/parent = 27
 bones/28/rest = Transform3D(0.99973, -0.0232267, -0.000979721, 0.0232473, 0.99885, 0.0419425, 4.40824e-06, -0.041954, 0.999119, 0, 0.841549, 5.43892e-07)
 bones/28/enabled = true
 bones/28/position = Vector3(0, 0.841549, 5.43892e-07)
-bones/28/rotation = Quaternion(-0.172519, -0.0130449, -0.853196, 0.49206)
+bones/28/rotation = Quaternion(-0.0209802, -0.000246103, 0.0116218, 0.999712)
 bones/28/scale = Vector3(1, 1, 0.999999)
 bones/29/name = "Ring1.L"
 bones/29/parent = 24
 bones/29/rest = Transform3D(0.992478, -0.122037, 0.00967711, 0.120529, 0.987929, 0.0973077, -0.0214355, -0.0954095, 0.995207, -2.38419e-07, 2.35405, 4.33531e-07)
 bones/29/enabled = true
 bones/29/position = Vector3(-2.38419e-07, 2.35405, 4.33531e-07)
-bones/29/rotation = Quaternion(-0.0678733, 0.0367807, -0.0294302, 0.996581)
+bones/29/rotation = Quaternion(-0.0483269, 0.00780198, 0.0608273, 0.996947)
 bones/29/scale = Vector3(1, 1, 1)
 bones/30/name = "Ring2.L"
 bones/30/parent = 29
 bones/30/rest = Transform3D(0.994201, 0.107055, -0.0101918, -0.107511, 0.987315, -0.116837, -0.00244539, 0.117255, 0.993099, -4.17233e-07, 3.53373, 6.78003e-07)
 bones/30/enabled = true
 bones/30/position = Vector3(-4.17233e-07, 3.53373, 6.78003e-07)
-bones/30/rotation = Quaternion(-0.0686638, 0.0793387, -0.813642, 0.57182)
+bones/30/rotation = Quaternion(0.0587095, -0.00194278, -0.0538125, 0.996822)
 bones/30/scale = Vector3(1, 1, 1)
 bones/31/name = "Ring3.L"
 bones/31/parent = 30
 bones/31/rest = Transform3D(0.997004, 0.0773473, -0.000271, -0.0773393, 0.996941, 0.011307, 0.00114474, -0.0112522, 0.999936, 8.9407e-08, 1.40481, -6.63102e-07)
 bones/31/enabled = true
 bones/31/position = Vector3(8.9407e-08, 1.40481, -6.63102e-07)
-bones/31/rotation = Quaternion(-0.109835, 0.0282411, -0.808001, 0.578163)
+bones/31/rotation = Quaternion(-0.00564413, -0.000354206, -0.0387013, 0.999235)
 bones/31/scale = Vector3(1, 1, 1)
 bones/32/name = "Ring4.L"
 bones/32/parent = 31
 bones/32/rest = Transform3D(0.995151, -0.0983431, 0.00162678, 0.0983565, 0.995021, -0.0161115, -3.4226e-05, 0.0161934, 0.999869, 1.49012e-08, 0.916712, -1.17347e-06)
 bones/32/enabled = true
 bones/32/position = Vector3(1.49012e-08, 0.916712, -1.17347e-06)
-bones/32/rotation = Quaternion(-0.104544, 0.0299869, -0.75354, 0.648343)
+bones/32/rotation = Quaternion(0.0080863, 0.00041577, 0.0492362, 0.998754)
 bones/32/scale = Vector3(1, 1, 1)
 bones/33/name = "Middle1.L"
 bones/33/parent = 24
 bones/33/rest = Transform3D(0.991778, -0.126989, 0.0158066, 0.127741, 0.989791, -0.0632089, -0.00761848, 0.0647084, 0.997875, -2.38419e-07, 2.35405, 4.33531e-07)
 bones/33/enabled = true
 bones/33/position = Vector3(-2.38419e-07, 2.35405, 4.33531e-07)
-bones/33/rotation = Quaternion(0.0120227, 0.0276046, -0.0283028, 0.999146)
+bones/33/rotation = Quaternion(0.0320618, 0.00587138, 0.0638465, 0.997427)
 bones/33/scale = Vector3(1, 1, 1)
 bones/34/name = "Middle2.L"
 bones/34/parent = 33
 bones/34/rest = Transform3D(0.993827, 0.11089, 0.00343374, -0.110942, 0.993167, 0.0362129, 0.000605386, -0.0363703, 0.999338, -5.36442e-07, 3.51101, 1.62423e-06)
 bones/34/enabled = true
 bones/34/position = Vector3(-5.36442e-07, 3.51101, 1.62423e-06)
-bones/34/rotation = Quaternion(-0.191324, -0.0134762, -0.900386, 0.390537)
+bones/34/rotation = Quaternion(-0.0181769, 0.000708301, -0.0555531, 0.99829)
 bones/34/scale = Vector3(1, 1, 1)
 bones/35/name = "Middle3.L"
 bones/35/parent = 34
 bones/35/rest = Transform3D(0.997233, 0.074342, 1.1102e-05, -0.0743417, 0.99723, -0.00242081, -0.000191039, 0.00241329, 0.999997, -4.32134e-07, 1.70019, 5.28991e-07)
 bones/35/enabled = true
 bones/35/position = Vector3(-4.32134e-07, 1.70019, 5.28991e-07)
-bones/35/rotation = Quaternion(-0.18219, -0.000114154, -0.893415, 0.410629)
+bones/35/rotation = Quaternion(0.00120936, 5.05702e-05, -0.0371967, 0.999307)
 bones/35/scale = Vector3(1, 1, 1)
 bones/36/name = "Middle4.L"
 bones/36/parent = 35
 bones/36/rest = Transform3D(0.99579, -0.0916616, -0.000399058, 0.0916625, 0.995779, 0.00468859, -3.239e-05, -0.00470543, 0.999989, -5.06639e-07, 0.982113, 8.99658e-07)
 bones/36/enabled = true
 bones/36/position = Vector3(-5.06639e-07, 0.982113, 8.99658e-07)
-bones/36/rotation = Quaternion(-0.182914, -0.018461, -0.856262, 0.482719)
+bones/36/rotation = Quaternion(-0.00235099, -9.1764e-05, 0.0458795, 0.998944)
 bones/36/scale = Vector3(1, 1, 1)
 bones/37/name = "Index1.L"
 bones/37/parent = 24
 bones/37/rest = Transform3D(0.992744, -0.118171, 0.0222625, 0.120077, 0.964252, -0.23622, 0.00644758, 0.237179, 0.971445, -2.38419e-07, 2.35405, 4.33531e-07)
 bones/37/enabled = true
 bones/37/position = Vector3(-2.38419e-07, 2.35405, 4.33531e-07)
-bones/37/rotation = Quaternion(0.0988562, 0.0175316, -0.0334431, 0.994385)
+bones/37/rotation = Quaternion(0.119423, 0.00398961, 0.0601021, 0.991015)
 bones/37/scale = Vector3(1, 1, 1)
 bones/38/name = "Index2.L"
 bones/38/parent = 37
 bones/38/rest = Transform3D(0.993577, 0.111486, 0.0193748, -0.113007, 0.968808, 0.220546, 0.00581725, -0.221319, 0.975184, -2.45869e-07, 3.61486, -2.29105e-07)
 bones/38/enabled = true
 bones/38/position = Vector3(-2.45869e-07, 3.61486, -2.29105e-07)
-bones/38/rotation = Quaternion(-0.176528, -0.0495449, -0.815857, 0.548416)
+bones/38/rotation = Quaternion(-0.111339, 0.00341615, -0.0565663, 0.992166)
 bones/38/scale = Vector3(1, 1, 1)
 bones/39/name = "Index3.L"
 bones/39/parent = 38
 bones/39/rest = Transform3D(0.996484, 0.083778, -3.02232e-05, -0.083778, 0.996484, -0.000711677, -2.9506e-05, 0.000711707, 1, -2.90573e-07, 1.16202, 9.93256e-07)
 bones/39/enabled = true
 bones/39/position = Vector3(-2.90573e-07, 1.16202, 9.93256e-07)
-bones/39/rotation = Quaternion(-0.106932, 0.0346225, -0.809427, 0.576364)
+bones/39/rotation = Quaternion(0.000356159, -1.79442e-07, -0.0419259, 0.999121)
 bones/39/scale = Vector3(1, 1, 1)
 bones/40/name = "Index4.L"
 bones/40/parent = 39
 bones/40/rest = Transform3D(0.99402, -0.109194, 0.00102996, 0.109198, 0.99398, -0.00891414, -5.03904e-05, 0.00897331, 0.99996, -7.45058e-09, 0.825304, 4.61005e-08)
 bones/40/enabled = true
 bones/40/position = Vector3(-7.45058e-09, 0.825304, 4.61005e-08)
-bones/40/rotation = Quaternion(-0.107444, 0.0275218, -0.749877, 0.652214)
+bones/40/rotation = Quaternion(0.00447861, 0.000270494, 0.0546802, 0.998494)
 bones/40/scale = Vector3(1, 1, 1)
 bones/41/name = "Thumb1.L"
 bones/41/parent = 24
 bones/41/rest = Transform3D(0.993137, -0.109667, 0.0406557, 0.102656, 0.650753, -0.752318, 0.0560473, 0.751328, 0.657544, -2.38419e-07, 2.35405, 4.33531e-07)
 bones/41/enabled = true
 bones/41/position = Vector3(-2.38419e-07, 2.35405, 4.33531e-07)
-bones/41/rotation = Quaternion(0.413775, -0.00423545, 0.0584273, 0.908492)
+bones/41/rotation = Quaternion(0.413775, -0.00423557, 0.0584271, 0.908492)
 bones/41/scale = Vector3(1, 1, 1)
 bones/42/name = "Thumb2.L"
 bones/42/parent = 41
 bones/42/rest = Transform3D(0.973829, 0.224353, -0.0363621, -0.219636, 0.887809, -0.40442, -0.0584504, 0.401822, 0.91385, -1.3411e-07, 2.10945, -8.60542e-07)
 bones/42/enabled = true
 bones/42/position = Vector3(-1.3411e-07, 2.10945, -8.60542e-07)
-bones/42/rotation = Quaternion(-0.0817808, -0.0913368, -0.174152, 0.977057)
+bones/42/rotation = Quaternion(0.207467, 0.00568397, -0.11425, 0.971531)
 bones/42/scale = Vector3(1, 1, 1)
 bones/43/name = "Thumb3.L"
 bones/43/parent = 42
 bones/43/rest = Transform3D(0.98981, -0.132149, -0.053038, 0.142393, 0.920296, 0.364388, 0.000657313, -0.368227, 0.929735, 0, 0.4259, 1.6652e-06)
 bones/43/enabled = true
 bones/43/position = Vector3(0, 0.4259, 1.6652e-06)
-bones/43/rotation = Quaternion(-0.432829, -0.176247, 0.0507925, 0.882619)
+bones/43/rotation = Quaternion(-0.186934, -0.0137009, 0.0700521, 0.979776)
 bones/43/scale = Vector3(1, 1, 0.999999)
 
 [node name="Cube_001" type="MeshInstance3D" parent="player/head/eyes/Hands/arms/arms/Skeleton3D" index="0"]
@@ -8862,6 +9109,7 @@ collision_mask = 65536
 trauma_amount = 0.2
 
 [node name="CollisionShape3D" type="CollisionShape3D" parent="player/trauma_causer" index="0"]
+transform = Transform3D(1, 2.91038e-11, 0, 0, 1, 0, 0, 0, 1, 0.0115001, -0.000181198, -0.0103522)
 shape = SubResource("SphereShape3D_h077w")
 
 [node name="MeshInstance3D" type="MeshInstance3D" parent="player" index="10"]
@@ -8871,6 +9119,11 @@ mesh = SubResource("SphereMesh_m8x66")
 
 [node name="sounds" type="AudioStreamPlayer" parent="player" index="11"]
 
+[node name="legs" type="AudioStreamPlayer3D" parent="player" index="12"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.86265e-09, -0.8113, 1.86265e-09)
+max_distance = 10.0
+attenuation_filter_db = -2.2
+
 [node name="Cube_010" type="MeshInstance3D" parent="." index="20"]
 transform = Transform3D(0.587073, 0, 0, 0, 0.587073, 0, 0, 0, 0.587073, 0.295184, 10.6516, 0.333798)
 mesh = ExtResource("10_cdm84")
@@ -8878,55 +9131,82 @@ skeleton = NodePath("")
 surface_material_override/0 = SubResource("StandardMaterial3D_epb1f")
 surface_material_override/1 = SubResource("StandardMaterial3D_yyjpl")
 
-[node name="TV" type="Area3D" parent="." index="21"]
+[node name="room_001" type="MeshInstance3D" parent="." index="21"]
+transform = Transform3D(-9.94861, 0, -3.24167e-06, 0, 0.198972, 0, 3.24167e-06, 0, -9.94861, 9.44458, 7.16106, -2.16911)
+mesh = SubResource("ArrayMesh_2roao")
+skeleton = NodePath("")
+
+[node name="Timer" type="Timer" parent="." index="22"]
+wait_time = 33.0
+one_shot = true
+autostart = true
+
+[node name="Marker3D" type="Marker3D" parent="." index="23"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 10.647, 4.47385, -0.803298)
+
+[node name="Timer2" type="Timer" parent="." index="24"]
+
+[node name="ambient" type="AudioStreamPlayer" parent="." index="25"]
+stream = ExtResource("53_bws0a")
+volume_db = -20.0
+pitch_scale = 0.4
+autoplay = true
+
+[node name="darkness" type="AudioStreamPlayer" parent="." index="26"]
+stream = ExtResource("54_fw7lb")
+
+[node name="horror_sound" type="AudioStreamPlayer" parent="." index="27"]
+stream = ExtResource("55_606he")
+
+[node name="TV" type="Area3D" parent="." index="28"]
 transform = Transform3D(0.872862, 0, -0.487966, 0, 1, 0, 0.487966, 0, 0.872862, 7.371, 5.441, 5.376)
 
 [node name="CollisionShape3D" type="CollisionShape3D" parent="TV" index="0"]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.0322876, 0.692352, -0.0126648)
-visible = false
-shape = SubResource("BoxShape3D_5tk0i")
+shape = SubResource("BoxShape3D_606he")
 
 [node name="TV" type="Node3D" parent="TV" index="1"]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.0940967, -0.495699, 0)
 
 [node name="Cube_009" type="MeshInstance3D" parent="TV/TV" index="0"]
 transform = Transform3D(0.0130406, 0, 0, 0, 0.0130406, 0, 0, 0, 0.0130406, -1.07297, 0.063048, -0.440331)
-mesh = SubResource("ArrayMesh_qybcx")
+mesh = SubResource("ArrayMesh_atth1")
 skeleton = NodePath("")
 
 [node name="Cube_006" type="MeshInstance3D" parent="TV/TV" index="1"]
 transform = Transform3D(0.0130406, 0, 0, 0, 0.0130406, 0, 0, 0, 0.0130406, -1.07297, 0.063048, -0.603516)
-mesh = SubResource("ArrayMesh_jq5mg")
+mesh = SubResource("ArrayMesh_t8aqj")
 skeleton = NodePath("")
 
 [node name="Cube_001" type="MeshInstance3D" parent="TV/TV" index="2"]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.06572, 0.204957, -0.327462)
-mesh = SubResource("ArrayMesh_secho")
+mesh = SubResource("ArrayMesh_6m0iy")
 skeleton = NodePath("")
 
 [node name="Cube" type="MeshInstance3D" parent="TV/TV" index="3"]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.352257, 1.23022, -0.0210937)
-mesh = SubResource("ArrayMesh_53lsi")
+mesh = SubResource("ArrayMesh_o07yh")
 skeleton = NodePath("")
-surface_material_override/2 = SubResource("StandardMaterial3D_ujsc4")
 
 [node name="screen" type="MeshInstance3D" parent="TV/TV" index="4"]
-transform = Transform3D(-4.83508e-08, -1, 0, -4.83508e-08, 1.91069e-15, -0.849893, 1.10614, -4.37114e-08, -3.715e-08, -1.06901, 1.31267, -0.0469194)
-mesh = SubResource("PlaneMesh_vxbcs")
+transform = Transform3D(-4.22656e-08, -1, 0, -4.22656e-08, 1.91069e-15, -0.849893, 0.966922, -4.37114e-08, -3.715e-08, -1.06901, 1.31267, 0.0168626)
+material_override = SubResource("StandardMaterial3D_g2jy4")
+mesh = SubResource("PlaneMesh_l7qay")
 skeleton = NodePath("../..")
-surface_material_override/0 = SubResource("StandardMaterial3D_wjlhh")
+surface_material_override/0 = SubResource("StandardMaterial3D_x3k52")
 
-[node name="sound" type="AudioStreamPlayer3D" parent="TV/TV" index="5"]
-transform = Transform3D(1, 0, 1.19209e-07, 0, 1, 0, -1.49012e-07, 0, 1, -0.724682, 1.04546, -0.0577033)
-stream = ExtResource("50_bsjnm")
-autoplay = true
-max_distance = 30.0
+[node name="switch" type="AnimationPlayer" parent="TV/TV/screen" index="0"]
+libraries = {
+&"": SubResource("AnimationLibrary_606he")
+}
 
 [node name="Control" type="Control" parent="TV" index="2"]
 layout_mode = 3
 anchors_preset = 15
 anchor_right = 1.0
 anchor_bottom = 1.0
+offset_right = 106.0
+offset_bottom = 240.0
 grow_horizontal = 2
 grow_vertical = 2
 size_flags_horizontal = 4
@@ -8935,60 +9215,61 @@ size_flags_vertical = 4
 [node name="SubViewport" type="SubViewport" parent="TV/Control" index="0"]
 disable_3d = true
 handle_input_locally = false
-size = Vector2i(640, 480)
+size = Vector2i(960, 720)
 render_target_update_mode = 4
 
-[node name="TextureRect" type="TextureRect" parent="TV/Control/SubViewport" index="0"]
-anchors_preset = 15
-anchor_right = 1.0
-anchor_bottom = 1.0
-offset_left = 45.0
-offset_top = -3.0
-offset_right = 4961.0
-offset_bottom = 4377.0
-grow_horizontal = 2
-grow_vertical = 2
-scale = Vector2(0.1, 0.1)
-texture = ExtResource("50_ujsc4")
-
-[node name="ColorRect" type="ColorRect" parent="TV/Control/SubViewport/TextureRect" index="0"]
-material = SubResource("ShaderMaterial_bsjnm")
-layout_mode = 1
+[node name="VideoStreamPlayer" type="VideoStreamPlayer" parent="TV/Control/SubViewport" index="0"]
 anchors_preset = 15
 anchor_right = 1.0
 anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
+stream = SubResource("VideoStreamTheora_g1ljn")
+volume_db = -80.0
+expand = true
 
-[node name="insert" type="AnimationPlayer" parent="TV" index="3"]
+[node name="attention" type="AnimationPlayer" parent="TV" index="3"]
 libraries = {
-&"": SubResource("AnimationLibrary_ypbwu")
+&"": SubResource("AnimationLibrary_bws0a")
 }
 
-[node name="focus_unfocus" type="AnimationPlayer" parent="TV" index="4"]
+[node name="sound" type="AudioStreamPlayer3D" parent="TV" index="4"]
+transform = Transform3D(0.0551419, 0, 0.998479, 0, 1, 0, -0.998479, 0, 0.0551419, -1.07506, 0.239657, 0)
+stream = ExtResource("53_fw7lb")
+max_distance = 50.0
+emission_angle_degrees = 76.0
+attenuation_filter_db = -5.0
+
+[node name="try_open_door" type="AudioStreamPlayer3D" parent="." index="29"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -8.92683, 5.4533, 3.54261)
+stream = ExtResource("54_606he")
+volume_db = 5.0
+pitch_scale = 0.7
+max_distance = 30.0
+attenuation_filter_db = 0.0
+
+[node name="knock_door" type="AudioStreamPlayer3D" parent="." index="30"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -9.12805, 6.24406, 1.93877)
+volume_db = 80.0
+max_distance = 20.0
+attenuation_filter_db = 0.0
+script = ExtResource("51_ujsc4")
+
+[node name="after_video" type="AnimationPlayer" parent="." index="31"]
 libraries = {
-&"": SubResource("AnimationLibrary_65sad")
+&"": SubResource("AnimationLibrary_bsjnm")
 }
 
-[node name="room_001" type="MeshInstance3D" parent="." index="22"]
-transform = Transform3D(-9.94861, 0, -3.24167e-06, 0, 0.198972, 0, 3.24167e-06, 0, -9.94861, 9.44458, 7.16106, -2.16911)
-mesh = SubResource("ArrayMesh_2roao")
-skeleton = NodePath("")
+[node name="try_open_door2" type="AudioStreamPlayer3D" parent="." index="32"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -8.98449, 5.41532, 3.69919)
+volume_db = 5.0
+pitch_scale = 0.7
+max_distance = 30.0
+attenuation_filter_db = 0.0
 
-[node name="Timer" type="Timer" parent="." index="23"]
-wait_time = 30.0
-one_shot = true
-autostart = true
+[node name="ambient_after" type="AudioStreamPlayer" parent="." index="33"]
+stream = ExtResource("53_606he")
 
-[node name="Marker3D" type="Marker3D" parent="." index="24"]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 10.647, 4.47385, -0.803298)
-
-[connection signal="focused" from="holodilnik/down_door/down_door/Area3D" to="holodilnik/down_door" method="_on_area_3d_focused"]
-[connection signal="interacted" from="holodilnik/down_door/down_door/Area3D" to="holodilnik/down_door" method="_on_area_3d_interacted"]
-[connection signal="unfocused" from="holodilnik/down_door/down_door/Area3D" to="holodilnik/down_door" method="_on_area_3d_unfocused"]
-[connection signal="focused" from="holodilnik/up_door/Area3D" to="holodilnik/up_door" method="_on_area_3d_focused"]
-[connection signal="interacted" from="holodilnik/up_door/Area3D" to="holodilnik/up_door" method="_on_area_3d_interacted"]
-[connection signal="unfocused" from="holodilnik/up_door/Area3D" to="holodilnik/up_door" method="_on_area_3d_unfocused"]
 [connection signal="area_exited" from="player/head/eyes/shake_camera/Camera3D/PlayerInteractor" to="player/head/eyes/shake_camera/Camera3D/PlayerInteractor" method="_on_area_exited"]
 [connection signal="timeout" from="player/head/eyes/shake_camera/Camera3D/crosshair/CanvasLayer/Stamina/Timer" to="player/head/eyes/shake_camera/Camera3D/crosshair/CanvasLayer/Stamina" method="_on_timer_timeout"]
 [connection signal="timeout" from="player/head/eyes/shake_camera/Camera3D/crosshair/timer/timers/Timer" to="player/head/eyes/shake_camera/Camera3D/crosshair/timer/timers" method="_on_timer_timeout"]

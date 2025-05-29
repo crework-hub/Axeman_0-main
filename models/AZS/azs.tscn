@@ -4,10 +4,10 @@
 [ext_resource type="Script" uid="uid://b4mlj5jid1ids" path="res://scripts/azs.gd" id="2_u5w7j"]
 [ext_resource type="Texture2D" uid="uid://d26pgc0bem0yn" path="res://models/AZS/textures/tablica.png" id="3_glaik"]
 [ext_resource type="Texture2D" uid="uid://dunqbemhc2rqw" path="res://models/AZS/textures/grass.png" id="3_kmuvv"]
-[ext_resource type="Script" uid="uid://co3n0ujf21p2c" path="res://models/AZS/cube_036.gd" id="4_xaqon"]
+[ext_resource type="Script" path="res://models/AZS/cube_036.gd" id="4_xaqon"]
 [ext_resource type="Texture2D" uid="uid://b86m5kxnanksh" path="res://models/all_assets/vending_machine/textures/vending_m_baseColor.jpeg" id="5_7v2a5"]
 [ext_resource type="Shader" uid="uid://c6u4ef8x7e81a" path="res://shaders/outline.gdshader" id="6_87nho"]
-[ext_resource type="PackedScene" uid="uid://ck8lhroyjcpfs" path="res://models/AZS/door_azs.tscn" id="7_uyogs"]
+[ext_resource type="PackedScene" path="res://models/AZS/door_azs.tscn" id="7_uyogs"]
 [ext_resource type="AudioStream" uid="uid://ol5th5f67kas" path="res://sounds/legkiy-veter-35885.mp3" id="8_324oo"]
 [ext_resource type="Script" uid="uid://bgggly2yweudm" path="res://scripts/player.gd" id="8_peoff"]
 [ext_resource type="Script" uid="uid://c70v0sf05pmvk" path="res://scripts/shake_camera.gd" id="9_3udfu"]
@@ -6412,9 +6412,6 @@ transform = Transform3D(1.05263, 0, 0, 0, 1.05263, 0, 0, 0, 1.05263, 0, 4.55562,
 [node name="COP2" parent="." index="37" instance=ExtResource("26_h8c2r")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -16.0061, 0.665572, -71.426)
 
-[connection signal="focused" from="Cube_036/Area3D" to="Cube_036" method="_on_area_3d_focused"]
-[connection signal="interacted" from="Cube_036/Area3D" to="Cube_036" method="_on_area_3d_interacted"]
-[connection signal="unfocused" from="Cube_036/Area3D" to="Cube_036" method="_on_area_3d_unfocused"]
 [connection signal="focused" from="exit/Area3D" to="." method="_on_area_3d_focused"]
 [connection signal="interacted" from="exit/Area3D" to="." method="_on_area_3d_interacted"]
 [connection signal="unfocused" from="exit/Area3D" to="." method="_on_area_3d_unfocused"]
